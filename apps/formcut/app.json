@@ -3,7 +3,7 @@
   "name": "FormCut",
   "repo": "formcut",
   "licence": "Apache-2.0",
-  "version": "2.20.1",
+  "version": "2.20.2",
   "items": [
     {
       "file": "demos/deliver.zip",

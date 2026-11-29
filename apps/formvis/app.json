@@ -3,7 +3,7 @@
   "name": "FormVis",
   "repo": "formvis",
   "licence": "Apache-2.0",
-  "version": "2.8.1",
+  "version": "2.8.2",
   "items": [
     {
       "file": "demos/design.zip",

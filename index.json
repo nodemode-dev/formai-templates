@@ -1,7 +1,7 @@
 {
   "format": "formai-templates",
   "format_version": 1,
-  "generated": "2026-11-26T03:52:24Z",
+  "generated": "2026-11-30T01:39:25Z",
   "apps": [
     {
       "id": "format",
@@ -166,7 +166,7 @@
       "id": "formcut",
       "name": "FormCut",
       "licence": "Apache-2.0",
-      "version": "2.20.1",
+      "version": "2.20.2",
       "items": [
         {
           "id": "formcut/demos/deliver",
@@ -1054,7 +1054,7 @@
       "id": "formext",
       "name": "form.ext",
       "licence": "GPL-3.0",
-      "version": "0.11.0",
+      "version": "0.12.2",
       "items": [
         {
           "id": "formext/templates/formdeck-command",
@@ -1913,7 +1913,7 @@
       "id": "formvis",
       "name": "FormVis",
       "licence": "Apache-2.0",
-      "version": "2.8.1",
+      "version": "2.8.4",
       "items": [
         {
           "id": "formvis/demos/design",
@@ -1995,7 +1995,7 @@
       "id": "formweb",
       "name": "FormWeb",
       "licence": "Apache-2.0",
-      "version": "0.31.2",
+      "version": "0.36.0",
       "items": [
         {
           "id": "formweb/templates/develop-frame",

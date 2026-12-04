@@ -3,7 +3,7 @@
   "name": "FormDesign",
   "repo": "formdesign",
   "licence": "Apache-2.0",
-  "version": "0.93.1",
+  "version": "0.94.0",
   "items": [
     {
       "file": "templates/ad-banner-leaderboard.json",

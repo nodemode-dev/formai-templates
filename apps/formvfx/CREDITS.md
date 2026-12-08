@@ -1,6 +1,6 @@
 # FormVFX: credits for its templates and demos
 
-Copied unchanged from the formVFX repository at its release 0.60.0. Each part below is one credits file of that repository, named by its path there.
+Copied unchanged from the formVFX repository at its release 0.61.1. Each part below is one credits file of that repository, named by its path there.
 
 ## From `demo/CREDITS.md`
 

@@ -1,6 +1,6 @@
 # FormWav: credits for its templates and demos
 
-Copied unchanged from the formwav repository at its release 2.31.1. Each part below is one credits file of that repository, named by its path there.
+Copied unchanged from the formwav repository at its release 2.33.0. Each part below is one credits file of that repository, named by its path there.
 
 ## From `frontend/public/demos/CREDITS.md`
 

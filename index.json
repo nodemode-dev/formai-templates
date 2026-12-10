@@ -1,13 +1,13 @@
 {
   "format": "formai-templates",
   "format_version": 1,
-  "generated": "2026-11-30T01:39:25Z",
+  "generated": "2026-12-10T05:01:48Z",
   "apps": [
     {
       "id": "format",
       "name": "FormAT",
       "licence": "Apache-2.0",
-      "version": "0.32.0",
+      "version": "0.33.1",
       "items": [
         {
           "id": "format/demos/harbour-ferries",
@@ -48,7 +48,7 @@
       "id": "formcel",
       "name": "FormCel",
       "licence": "Apache-2.0",
-      "version": "0.48.0",
+      "version": "0.49.0",
       "items": [
         {
           "id": "formcel/templates/conformance",
@@ -166,7 +166,7 @@
       "id": "formcut",
       "name": "FormCut",
       "licence": "Apache-2.0",
-      "version": "2.20.2",
+      "version": "2.34.1",
       "items": [
         {
           "id": "formcut/demos/deliver",
@@ -224,7 +224,7 @@
       "id": "formdesign",
       "name": "FormDesign",
       "licence": "Apache-2.0",
-      "version": "0.93.1",
+      "version": "0.94.0",
       "items": [
         {
           "id": "formdesign/templates/report-annual-review",
@@ -1013,7 +1013,7 @@
       "id": "formencoder",
       "name": "FormEncoder",
       "licence": "Apache-2.0",
-      "version": "0.13.1",
+      "version": "0.14.0",
       "items": [
         {
           "id": "formencoder/demos/broadcast",
@@ -1054,7 +1054,7 @@
       "id": "formext",
       "name": "form.ext",
       "licence": "GPL-3.0",
-      "version": "0.12.2",
+      "version": "0.13.0",
       "items": [
         {
           "id": "formext/templates/formdeck-command",
@@ -1601,7 +1601,7 @@
       "id": "formfabric",
       "name": "FormFabric",
       "licence": "Apache-2.0",
-      "version": "0.31.0",
+      "version": "0.33.0",
       "items": [
         {
           "id": "formfabric/demos/dress",
@@ -1661,7 +1661,7 @@
       "id": "formlit",
       "name": "FormLit",
       "licence": "Apache-2.0",
-      "version": "0.56.0",
+      "version": "0.57.1",
       "items": [
         {
           "id": "formlit/demos/develop",
@@ -1702,7 +1702,7 @@
       "id": "formpdf",
       "name": "FormPDF",
       "licence": "Apache-2.0",
-      "version": "0.66.0",
+      "version": "0.67.0",
       "items": [
         {
           "id": "formpdf/demos/alice-in-wonderland",
@@ -1743,7 +1743,7 @@
       "id": "formref",
       "name": "FormRef",
       "licence": "Apache-2.0",
-      "version": "0.46.1",
+      "version": "0.47.1",
       "items": [
         {
           "id": "formref/demos/colour",
@@ -1790,7 +1790,7 @@
       "id": "formslide",
       "name": "FormDeck",
       "licence": "Apache-2.0",
-      "version": "0.46.3",
+      "version": "0.49.0",
       "items": [
         {
           "id": "formslide/demos/build",
@@ -1820,7 +1820,7 @@
       "id": "formtxt",
       "name": "FormTxt",
       "licence": "Apache-2.0",
-      "version": "0.38.0",
+      "version": "0.39.1",
       "items": [
         {
           "id": "formtxt/demos/harbour-trust-annual-report",
@@ -1861,7 +1861,7 @@
       "id": "formvfx",
       "name": "FormVFX",
       "licence": "Apache-2.0",
-      "version": "0.60.0",
+      "version": "0.64.1",
       "items": [
         {
           "id": "formvfx/templates/text-animators",
@@ -1913,7 +1913,7 @@
       "id": "formvis",
       "name": "FormVis",
       "licence": "Apache-2.0",
-      "version": "2.8.4",
+      "version": "2.10.0",
       "items": [
         {
           "id": "formvis/demos/design",
@@ -1954,7 +1954,7 @@
       "id": "formwav",
       "name": "FormWav",
       "licence": "Apache-2.0",
-      "version": "2.31.1",
+      "version": "2.42.0",
       "items": [
         {
           "id": "formwav/demos/mix",
@@ -1995,7 +1995,7 @@
       "id": "formweb",
       "name": "FormWeb",
       "licence": "Apache-2.0",
-      "version": "0.36.0",
+      "version": "0.42.1",
       "items": [
         {
           "id": "formweb/templates/develop-frame",

@@ -3,7 +3,7 @@
   "name": "FormLit",
   "repo": "formlit",
   "licence": "Apache-2.0",
-  "version": "0.56.0",
+  "version": "0.57.1",
   "items": [
     {
       "file": "demos/develop.zip",

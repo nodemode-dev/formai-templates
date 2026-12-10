@@ -1,6 +1,6 @@
 # FormPDF: credits for its templates and demos
 
-Copied unchanged from the formPDF repository at its release 0.66.0. Each part below is one credits file of that repository, named by its path there.
+Copied unchanged from the formPDF repository at its release 0.67.0. Each part below is one credits file of that repository, named by its path there.
 
 ## From `demo/CREDITS.md`
 

@@ -3,7 +3,7 @@
   "name": "FormAT",
   "repo": "formAT",
   "licence": "Apache-2.0",
-  "version": "0.32.0",
+  "version": "0.33.1",
   "items": [
     {
       "file": "demos/harbour-ferries.zip",

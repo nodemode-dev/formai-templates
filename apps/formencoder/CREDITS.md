@@ -1,6 +1,6 @@
 # FormEncoder: credits for its templates and demos
 
-Copied unchanged from the formencoder repository at its release 0.13.1. Each part below is one credits file of that repository, named by its path there.
+Copied unchanged from the formencoder repository at its release 0.15.1. Each part below is one credits file of that repository, named by its path there.
 
 ## From `frontend/public/demos/CREDITS.md`
 

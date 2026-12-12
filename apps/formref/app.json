@@ -3,7 +3,7 @@
   "name": "FormRef",
   "repo": "formref",
   "licence": "Apache-2.0",
-  "version": "0.46.1",
+  "version": "0.48.0",
   "items": [
     {
       "file": "demos/colour.formref",

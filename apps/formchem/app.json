@@ -1,0 +1,108 @@
+{
+  "id": "formchem",
+  "name": "FormChem",
+  "repo": "formchem",
+  "licence": "Apache-2.0",
+  "version": "0.16.0",
+  "items": [
+    {
+      "file": "templates/amino-acids.json",
+      "kind": "template",
+      "name": "Amino acids",
+      "description": "Holds 26 structures.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "backend/app/data/templates/amino-acids.json"
+    },
+    {
+      "file": "templates/drugs.json",
+      "kind": "template",
+      "name": "Common drugs",
+      "description": "Holds 27 structures.",
+      "licence": "Apache-2.0; public domain (PubChem)",
+      "credit": "Morphine and codeine start from PubChem's 2D depiction coordinates (NCBI, public domain), as FormChem's NOTICE.md says",
+      "source": "backend/app/data/templates/drugs.json"
+    },
+    {
+      "file": "templates/glassware.json",
+      "kind": "template",
+      "name": "Glassware",
+      "description": "Holds 11 structures.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "backend/app/data/templates/glassware/glassware.json"
+    },
+    {
+      "file": "templates/heterocycles.json",
+      "kind": "template",
+      "name": "Heterocycles",
+      "description": "Holds 45 structures.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "backend/app/data/templates/heterocycles.json"
+    },
+    {
+      "file": "templates/natural-products.json",
+      "kind": "template",
+      "name": "Natural products",
+      "description": "Holds 22 structures.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "backend/app/data/templates/natural-products.json"
+    },
+    {
+      "file": "templates/nucleosides.json",
+      "kind": "template",
+      "name": "Nucleobases and nucleosides",
+      "description": "Holds 18 structures.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "backend/app/data/templates/nucleosides.json"
+    },
+    {
+      "file": "templates/polycyclic-aromatics.json",
+      "kind": "template",
+      "name": "Polycyclic aromatics",
+      "description": "Holds 15 structures.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "backend/app/data/templates/polycyclic-aromatics.json"
+    },
+    {
+      "file": "templates/reagents-catalysts.json",
+      "kind": "template",
+      "name": "Reagents and catalysts",
+      "description": "Holds 30 structures.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "backend/app/data/templates/reagents-catalysts.json"
+    },
+    {
+      "file": "templates/solvents.json",
+      "kind": "template",
+      "name": "Solvents",
+      "description": "Holds 23 structures.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "backend/app/data/templates/solvents.json"
+    },
+    {
+      "file": "templates/starters.json",
+      "kind": "template",
+      "name": "Starter structures",
+      "description": "Holds 36 structures.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "backend/app/data/templates/starters.json"
+    },
+    {
+      "file": "templates/sugars.json",
+      "kind": "template",
+      "name": "Sugars",
+      "description": "Holds 18 structures.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "backend/app/data/templates/sugars.json"
+    }
+  ]
+}

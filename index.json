@@ -1,7 +1,7 @@
 {
   "format": "formai-templates",
   "format_version": 1,
-  "generated": "2026-11-30T01:39:25Z",
+  "generated": "2026-12-15T04:10:36Z",
   "apps": [
     {
       "id": "format",
@@ -157,6 +157,135 @@
           "path": "apps/formcel/demos/demos.json",
           "bytes": 582154,
           "sha256": "60dbedb8e979d428035154af8cc1d92e8b16d5047965f21aa691d3a051d3a898",
+          "licence": "Apache-2.0",
+          "credit": ""
+        }
+      ]
+    },
+    {
+      "id": "formchem",
+      "name": "FormChem",
+      "licence": "Apache-2.0",
+      "version": "0.16.0",
+      "items": [
+        {
+          "id": "formchem/templates/amino-acids",
+          "kind": "template",
+          "name": "Amino acids",
+          "description": "Holds 26 structures.",
+          "path": "apps/formchem/templates/amino-acids.json",
+          "bytes": 4895,
+          "sha256": "662ab0e5892a66afa29a1a64537ec3318b181f6e2042be281f5d37f37e3e20a2",
+          "licence": "Apache-2.0",
+          "credit": ""
+        },
+        {
+          "id": "formchem/templates/drugs",
+          "kind": "template",
+          "name": "Common drugs",
+          "description": "Holds 27 structures.",
+          "path": "apps/formchem/templates/drugs.json",
+          "bytes": 5791,
+          "sha256": "bda524ef5f22b264dc51278ea624b4f2b37c06c4b06e2cdfb655fab10f93fa5e",
+          "licence": "Apache-2.0; public domain (PubChem)",
+          "credit": "Morphine and codeine start from PubChem's 2D depiction coordinates (NCBI, public domain), as FormChem's NOTICE.md says"
+        },
+        {
+          "id": "formchem/templates/glassware",
+          "kind": "template",
+          "name": "Glassware",
+          "description": "Holds 11 structures.",
+          "path": "apps/formchem/templates/glassware.json",
+          "bytes": 9005,
+          "sha256": "79d9f61cbfcd1e2c98763c24620591e368a9c148e2dfbbed122aea88dbd6555e",
+          "licence": "Apache-2.0",
+          "credit": ""
+        },
+        {
+          "id": "formchem/templates/heterocycles",
+          "kind": "template",
+          "name": "Heterocycles",
+          "description": "Holds 45 structures.",
+          "path": "apps/formchem/templates/heterocycles.json",
+          "bytes": 9184,
+          "sha256": "bb642a83961cefabd20d6aed071208e907ad62d448a42f2f16c5c5a27f7555f3",
+          "licence": "Apache-2.0",
+          "credit": ""
+        },
+        {
+          "id": "formchem/templates/natural-products",
+          "kind": "template",
+          "name": "Natural products",
+          "description": "Holds 22 structures.",
+          "path": "apps/formchem/templates/natural-products.json",
+          "bytes": 4585,
+          "sha256": "bf0e695d89495d687f33dc5b352c286ad02a64a4933b46b4d4a2b912229a7a91",
+          "licence": "Apache-2.0",
+          "credit": ""
+        },
+        {
+          "id": "formchem/templates/nucleosides",
+          "kind": "template",
+          "name": "Nucleobases and nucleosides",
+          "description": "Holds 18 structures.",
+          "path": "apps/formchem/templates/nucleosides.json",
+          "bytes": 3603,
+          "sha256": "a3709665dca129a97f1dfd625c843000b198a10045c1c93789d653b35126885a",
+          "licence": "Apache-2.0",
+          "credit": ""
+        },
+        {
+          "id": "formchem/templates/polycyclic-aromatics",
+          "kind": "template",
+          "name": "Polycyclic aromatics",
+          "description": "Holds 15 structures.",
+          "path": "apps/formchem/templates/polycyclic-aromatics.json",
+          "bytes": 2585,
+          "sha256": "b3f88ed625e1796609df599c9c68595a483b1e1ea67a52bcf969c76f23901cf0",
+          "licence": "Apache-2.0",
+          "credit": ""
+        },
+        {
+          "id": "formchem/templates/reagents-catalysts",
+          "kind": "template",
+          "name": "Reagents and catalysts",
+          "description": "Holds 30 structures.",
+          "path": "apps/formchem/templates/reagents-catalysts.json",
+          "bytes": 5190,
+          "sha256": "b337061def5ab980d78d40f1a5f7a4d0d1938e1d630ef846416a5128df48cfe3",
+          "licence": "Apache-2.0",
+          "credit": ""
+        },
+        {
+          "id": "formchem/templates/solvents",
+          "kind": "template",
+          "name": "Solvents",
+          "description": "Holds 23 structures.",
+          "path": "apps/formchem/templates/solvents.json",
+          "bytes": 3720,
+          "sha256": "9bfa6870f02c80f56059f49736e90beed4c77629130d44a0a0b4bf2bf682b6e5",
+          "licence": "Apache-2.0",
+          "credit": ""
+        },
+        {
+          "id": "formchem/templates/starters",
+          "kind": "template",
+          "name": "Starter structures",
+          "description": "Holds 36 structures.",
+          "path": "apps/formchem/templates/starters.json",
+          "bytes": 10129,
+          "sha256": "055422babb1b6ec336d6baa75392c68d5353294264026e1764b5e9c590d52708",
+          "licence": "Apache-2.0",
+          "credit": ""
+        },
+        {
+          "id": "formchem/templates/sugars",
+          "kind": "template",
+          "name": "Sugars",
+          "description": "Holds 18 structures.",
+          "path": "apps/formchem/templates/sugars.json",
+          "bytes": 16311,
+          "sha256": "228a4782cf20d5c6c962179c952fab1cdc3c307a1d24821881cdf776d6e17b77",
           "licence": "Apache-2.0",
           "credit": ""
         }

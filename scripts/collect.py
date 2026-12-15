@@ -112,12 +112,27 @@ def first_text(data: dict, keys: tuple[str, ...]) -> str:
     return ""
 
 
-def list_count(item: Path) -> int:
+def list_count(item: Path, key: str | None = None) -> int:
     try:
         data = load_json(item)
     except (ValueError, UnicodeDecodeError):
         return 0
+    if key and isinstance(data, dict):
+        data = data.get(key)
     return len(data) if isinstance(data, list) else 0
+
+
+def index_meta(app_id: str, checkout: Path, spec: dict | None) -> dict[str, dict]:
+    if not spec:
+        return {}
+    path = checkout / spec["file"]
+    if not path.is_file():
+        fail(f"{app_id}: meta_index {spec['file']} is not in the checkout")
+    entries = load_json(path).get(spec.get("list", "items"), [])
+    base = path.parent.relative_to(checkout)
+    key = spec.get("key", "file")
+    return {(base / e[key]).as_posix(): e for e in entries
+            if isinstance(e, dict) and isinstance(e.get(key), str)}
 
 
 def folder_files(folder: Path) -> list[Path]:
@@ -234,6 +249,7 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path, android: dic
         if kind not in ("template", "demo"):
             fail(f"{app['id']}: kind must be template or demo, not {kind}")
         folder = "templates" if kind == "template" else "demos"
+        listed = index_meta(app["id"], checkout, pattern.get("meta_index"))
         for item in match(checkout, pattern):
             is_dir = item.is_dir()
             default_store = "{name}.zip" if is_dir else "{name}{ext}"
@@ -250,14 +266,14 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path, android: dic
                 shutil.copyfile(item, target)
             if target.stat().st_size > MAX_BYTES:
                 fail(f"{app['id']}: {rel_store} is over 50 MB")
-            meta = read_meta(item, pattern.get("meta"), checkout)
+            meta = read_meta(item, pattern.get("meta"), checkout) or listed.get(item.relative_to(checkout).as_posix(), {})
             if pattern.get("name_from") == "parent":
                 name = title_case(item.parent.name)
             else:
                 name = first_text(meta, ("name", "title")) or title_case(item.name if is_dir else item.stem)
             description = first_text(meta, ("description", "summary", "blurb"))
             if not description and pattern.get("describe_list"):
-                count = list_count(item)
+                count = list_count(item, pattern.get("list_key"))
                 if count:
                     noun = pattern["describe_list"]
                     if count == 1:
@@ -274,6 +290,9 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path, android: dic
             }
             if meta.get("type") in SITE_TYPES:
                 record["type"] = meta["type"]
+            for key in ("desktop_only", "android_note"):
+                if pattern.get(key):
+                    record[key] = pattern[key]
             if pattern.get("preview"):
                 picture = checkout / fill(pattern["preview"], item, checkout)
                 if picture.is_file():

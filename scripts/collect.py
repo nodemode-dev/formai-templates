@@ -128,7 +128,12 @@ def index_meta(app_id: str, checkout: Path, spec: dict | None) -> dict[str, dict
     path = checkout / spec["file"]
     if not path.is_file():
         fail(f"{app_id}: meta_index {spec['file']} is not in the checkout")
-    entries = load_json(path).get(spec.get("list", "items"), [])
+    data = load_json(path)
+    if not isinstance(data, dict):
+        fail(f"{app_id}: meta_index {spec['file']} is not a JSON object")
+    entries = data.get(spec.get("list", "items"), [])
+    if not isinstance(entries, list):
+        fail(f"{app_id}: meta_index {spec['file']} has no list of entries")
     base = path.parent.relative_to(checkout)
     key = spec.get("key", "file")
     return {(base / e[key]).as_posix(): e for e in entries
@@ -208,10 +213,14 @@ def android_of(app_id: str, family: dict | None) -> dict | None:
     if not isinstance(block, dict) or not isinstance(block.get("available"), bool):
         fail(f"{app_id}: the spec's android block has no true or false available")
     out: dict = {"available": block["available"]}
-    if isinstance(block.get("min_sdk"), int):
+    if "min_sdk" in block:
+        if not isinstance(block["min_sdk"], int) or isinstance(block["min_sdk"], bool):
+            fail(f"{app_id}: the spec's android min_sdk is not an integer")
         out["min_sdk"] = block["min_sdk"]
     forms = block.get("form_factors")
-    if isinstance(forms, list):
+    if forms is not None:
+        if not isinstance(forms, list) or any(f not in FORM_FACTORS for f in forms):
+            fail(f"{app_id}: the spec's android form_factors must list only desktop, tablet and phone")
         out["form_factors"] = [f for f in FORM_FACTORS if f in forms]
     return out
 
@@ -291,6 +300,8 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path, android: dic
             if meta.get("type") in SITE_TYPES:
                 record["type"] = meta["type"]
             for key in ("desktop_only", "android_note"):
+                if key in pattern and (not isinstance(pattern[key], str) or not pattern[key].strip()):
+                    fail(f"{app['id']}: {key} must be a sentence saying why")
                 if pattern.get(key):
                     record[key] = pattern[key]
             if pattern.get("preview"):

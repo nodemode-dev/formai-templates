@@ -69,6 +69,9 @@ def build(root: Path) -> dict:
             }
             if record.get("type"):
                 item["type"] = record["type"]
+            for key in ("desktop_only", "android_note"):
+                if key in record and (not isinstance(record[key], str) or not record[key].strip()):
+                    raise SystemExit(f"build_index: {meta['id']}: {record['file']}: {key} must be a sentence saying why")
             if android is not None:
                 item["android"] = android["available"] and not record.get("desktop_only")
                 if not android["available"]:

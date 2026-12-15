@@ -8,8 +8,8 @@ Fails (exit 1, one line per problem) when:
   a plain relative path under apps/; a preview without a preview_sha256, or
   with one its file does not match;
 - an item's type is given and is not business, portfolio, blog, event or shop;
-- an app's android block has no true or false available, or an unknown form
-  factor; an item has android when its app has no android block, or the other
+- an app's android block has no true or false available, form_factors that
+  are not a list of known form factors, or a min_sdk that is not an integer; an item has android when its app has no android block, or the other
   way round, or does not open on Android without an android_note saying why;
 - a file under apps/ is not in the index (other than an app's app.json,
   LICENSE, LICENSE-* and CREDITS.md), or an app has no LICENSE;
@@ -135,9 +135,14 @@ def main() -> int:
         if not (root / "apps" / app_id / "LICENSE").is_file():
             problems.append(f"apps/{app_id}: no LICENSE")
         android = app.get("android")
-        if android is not None and (not isinstance(android, dict) or not isinstance(android.get("available"), bool)
-                                    or any(f not in FORM_FACTORS for f in android.get("form_factors", []))):
-            problems.append(f"index.json: app {app_id}: android needs available true or false and known form_factors")
+        if android is not None:
+            forms = android.get("form_factors", []) if isinstance(android, dict) else None
+            sdk = android.get("min_sdk", 0) if isinstance(android, dict) else None
+            if (not isinstance(android, dict) or not isinstance(android.get("available"), bool)
+                    or not isinstance(forms, list) or any(f not in FORM_FACTORS for f in forms)
+                    or not isinstance(sdk, int) or isinstance(sdk, bool)):
+                problems.append(f"index.json: app {app_id}: android needs available true or false, "
+                                "a list of known form_factors and an integer min_sdk")
         for item in app.get("items", []):
             item_id = item.get("id", "?")
             if item_id in ids:

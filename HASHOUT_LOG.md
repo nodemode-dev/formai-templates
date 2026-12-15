@@ -7,9 +7,9 @@ Why things are the way they are. Current version: 0.3.0. Last updated: 2026-12-1
 - refers-to: scripts/collect.py :: android_of, main
 - logged: v0.3.0 · 2026-12-14
 
-The copy is formadaptor's generator contract: byte for byte the spec the collection was last run with, rewritten only by `collect.py --family` when the output changes. It is not edited by hand, because its `content_sha256` and `source.registry_version` would then name a spec that never existed. When 0.3.0 was made, formadaptor had not yet written a spec with the per-app Android, MCP, skills, providers, assistant, agents, menus and formslot fields, so the collector learned to read them and the copy stays at registry 0.25.1. formadaptor's next proposal brings the new spec, and with it each item's `android`.
+The copy is formadaptor's generator contract: byte for byte the spec the collection was last run with, rewritten only by `collect.py --family` when the output changes. It is not edited by hand, because its `content_sha256` and `source.registry_version` would then name a spec that never existed. When 0.3.0 was made, formadaptor 0.5.0, which adds the per-app Android, MCP, skills, providers, assistant, menus and formslot fields, was not yet merged or run against GitHub, so the collector learned to read them and the copy stays at registry 0.25.1. formadaptor's next proposal brings the new spec, and with it each item's `android`.
 
-The newer spec reuses the name `agents` for `{"desktop": [...], "android": [...]}` where the older one has `{"mcp": bool, "skills": path}`. `collect.py` reads neither, so both work here; formMCP and formskills read `agents.mcp` and `agents.skills` today.
+formadaptor 0.5.0 puts the agent dock's lists inside `agents` (`desktop`, `android`) beside the `mcp` and `skills` that formMCP and formskills read. `collect.py` reads none of `agents`, so either shape works here.
 
 ### index.json · android only from the spec
 

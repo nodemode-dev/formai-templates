@@ -128,10 +128,10 @@ nothing and names each file that would change. `check.py` fails when a file is m
 hash, outside `apps/` or without a licence, when a file is over 50 MB, when a text file (also inside a `.zip`)
 holds an emoji or a path from a person's machine, or when the Android fields above disagree with each other.
 
-The family spec may carry, per app, formadaptor's newer fields: `android`, `mcp`, `skills`, `providers`,
-`assistant`, `agents` (as `{"desktop": [...], "android": [...]}`), `menus` and `formslot`. `collect.py` reads
-`android` and leaves the others as they are; an older spec, with `agents` as `{"mcp": ..., "skills": ...}` and no
-`android`, is read as before. A spec whose `android` block has no `true` or `false` `available` stops the run,
+The family spec may carry, per app, the fields formadaptor added in 0.5.0: `android`, `mcp`, `skills`, `providers`,
+`assistant`, `menus`, `formslot`, and the agent dock's lists `agents.desktop` and `agents.android` beside
+`agents.mcp` and `agents.skills`. `collect.py` reads `android` and leaves the others as they are; an older spec,
+without them, is read as before. A spec whose `android` block has no `true` or `false` `available` stops the run,
 naming the app.
 
 A pattern in `sources.json` can also take `meta_index` (one file in the app that describes many items, as FormCite's

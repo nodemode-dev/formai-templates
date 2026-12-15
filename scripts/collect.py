@@ -13,6 +13,11 @@ from `git describe --tags --exact-match` in the checkout.
 With --family, only apps the spec lists as public with a published release
 are collected, and the spec is kept at scripts/family.spec.json, rewritten
 only when the collected files change (formadaptor's generator contract).
+A spec with the per-app Android, MCP, skills, providers, assistant, agents,
+menus and formslot fields is read as well as an older one without them. An
+app's `android` block (`available`, `min_sdk`, `form_factors`) goes into its
+app.json, and from it each item says whether it opens on Android; a spec
+without the block leaves that out, as before.
 
 The copy is deterministic: a folder is stored as one .zip with sorted
 entries and fixed times, so the same inputs give the same bytes; hidden
@@ -50,6 +55,7 @@ STORED = {
 }
 META_FILES = ("app.json", "LICENSE", "CREDITS.md")
 SITE_TYPES = ("business", "portfolio", "blog", "event", "shop")
+FORM_FACTORS = ("desktop", "tablet", "phone")
 
 
 class CollectError(Exception):
@@ -179,7 +185,23 @@ def release_version(app: dict, checkout: Path, apps_root: Path, family: dict | N
     return ""
 
 
-def collect_app(app: dict, checkout: Path, version: str, out: Path) -> None:
+def android_of(app_id: str, family: dict | None) -> dict | None:
+    entry = (family or {}).get(app_id) or {}
+    if "android" not in entry:
+        return None
+    block = entry["android"]
+    if not isinstance(block, dict) or not isinstance(block.get("available"), bool):
+        fail(f"{app_id}: the spec's android block has no true or false available")
+    out: dict = {"available": block["available"]}
+    if isinstance(block.get("min_sdk"), int):
+        out["min_sdk"] = block["min_sdk"]
+    forms = block.get("form_factors")
+    if isinstance(forms, list):
+        out["form_factors"] = [f for f in FORM_FACTORS if f in forms]
+    return out
+
+
+def collect_app(app: dict, checkout: Path, version: str, out: Path, android: dict | None) -> None:
     if not checkout.is_dir():
         fail(f"{app['id']}: no checkout at {checkout}")
     dest = out / app["id"]
@@ -271,6 +293,8 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path) -> None:
         "version": version,
         "items": sorted(items, key=lambda r: r["file"]),
     }
+    if android is not None:
+        meta_out["android"] = android
     with (dest / "app.json").open("w", encoding="utf-8") as handle:
         json.dump(meta_out, handle, indent=2, ensure_ascii=False)
         handle.write("\n")
@@ -334,7 +358,7 @@ def main() -> int:
             for app in apps:
                 checkout = checkout_of(args.apps_root, app["repo"])
                 version = release_version(app, checkout, args.apps_root, family)
-                collect_app(app, checkout, version, stage_apps)
+                collect_app(app, checkout, version, stage_apps, android_of(app["id"], family))
                 print(f"collect: {app['id']} {version}")
         except CollectError as error:
             print(f"collect: {error}", file=sys.stderr)

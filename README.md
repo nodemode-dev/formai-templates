@@ -2,32 +2,43 @@
 
 Every public Form app's templates and demos, gathered in one place, so that FormPortal can offer them per app as an
 optional download. Each file is a copy of what the app ships in its own repository at its newest release, under that
-app's own licence. FormSculpt's are not gathered for now.
+app's own licence. FormSculpt's are not gathered for now. Each item also says whether it opens in the app's Android
+build, so FormPortal and the apps can show it ([Android](#android)).
 
 ## What is here
 
 | App | Version | Templates | Demos | Size |
 | --- | --- | ---: | ---: | ---: |
-| FormAT | 0.32.0 | 0 | 3 | 756 KB |
+| FormAT | 0.32.0 | 0 | 3 | 745 KB |
 | FormCel | 0.48.0 | 9 | 1 | 9.0 MB |
-| FormCut | 2.20.1 | 0 | 4 | 72.4 MB |
+| FormChem | 0.16.0 | 11 | 0 | 75 KB |
+| FormCite | 0.18.0 | 51 | 0 | 1.2 MB |
+| FormCut | 2.20.2 | 0 | 4 | 72.4 MB |
 | FormDesign | 0.93.1 | 71 | 0 | 529 KB |
 | FormEncoder | 0.13.1 | 0 | 3 | 35.3 MB |
-| form.ext | 0.10.0 | 36 | 13 | 417 KB |
-| FormFabric | 0.30.0 | 0 | 4 | 1.7 MB |
+| form.ext | 0.12.2 | 36 | 13 | 417 KB |
+| FormFabric | 0.31.0 | 0 | 4 | 1.7 MB |
+| FormLedger | 0.18.0 | 48 | 0 | 30 KB |
 | FormLit | 0.56.0 | 0 | 3 | 14.9 MB |
 | FormPDF | 0.66.0 | 0 | 3 | 2.4 MB |
+| FormPromo | 2.13.0 | 76 | 0 | 1.0 MB |
 | FormRef | 0.46.1 | 0 | 3 | 3.8 MB |
+| FormShot | 0.23.0 | 2 | 0 | 24 KB |
 | FormDeck | 0.46.3 | 0 | 2 | 2.6 MB |
+| FormSubstrate | 0.28.0 | 5 | 0 | 6 KB |
 | FormTxt | 0.38.0 | 0 | 3 | 62 KB |
 | FormVFX | 0.60.0 | 1 | 3 | 12.3 MB |
-| FormVis | 2.8.1 | 0 | 3 | 3.5 MB |
+| FormVis | 2.8.4 | 0 | 3 | 3.5 MB |
 | FormWav | 2.31.1 | 0 | 3 | 7.8 MB |
-| FormWeb | 0.28.0 | 50 | 8 | 14.2 MB |
-| **All 16 apps** | | **167** | **59** | **181.5 MB** |
+| FormWeb | 0.36.0 | 50 | 8 | 14.2 MB |
+| **All 22 apps** | | **360** | **59** | **183.9 MB** |
 
-Some files hold many: FormCel's nine template files hold 90 workbook templates and its demo file three demos, and
-FormVFX's text animators file holds 169 presets. `python3 -I scripts/build_index.py --table` prints this table.
+Some files hold many: FormCel's nine template files hold 90 workbook templates and its demo file three demos,
+FormChem's eleven template files hold 271 structures, and FormVFX's text animators file holds 169 presets.
+`python3 -I scripts/build_index.py --table` prints this table.
+
+Apps with no templates folder of their own are not listed; the CHANGELOG names them for each version. FormREC has
+one but its repository is private, so it is not gathered.
 
 ```text
 index.json                      every file, its size and SHA-256 (below)
@@ -61,12 +72,14 @@ FormPortal keeps it only when its size and SHA-256 match the index. A mismatch k
   "generated": "2026-11-22T02:04:32Z",
   "apps": [
     { "id": "formweb", "name": "FormWeb", "licence": "Apache-2.0", "version": "0.28.0",
+      "android": { "available": true, "min_sdk": 34, "form_factors": ["desktop", "tablet", "phone"] },
       "items": [
         { "id": "formweb/demos/wenlow-type-day", "kind": "demo", "name": "Wenlow Type Day",
           "description": "A one-day conference with a programme, speakers from the CMS, ...",
           "path": "apps/formweb/demos/wenlow-type-day.fweb", "bytes": 702960, "sha256": "64 hex characters",
           "licence": "Apache-2.0; OFL-1.1 (fonts)", "credit": "...", "type": "event",
-          "preview": "apps/formweb/previews/wenlow-type-day.webp", "preview_sha256": "64 hex characters" }
+          "preview": "apps/formweb/previews/wenlow-type-day.webp", "preview_sha256": "64 hex characters",
+          "android": true }
       ] }
   ]
 }
@@ -80,6 +93,16 @@ empty. `licence` and `credit` are the item's own: its metadata's where it gives 
 item, and then `preview_sha256` is the SHA-256 of that picture. Both fields came in 0.2.0 and leave `format_version` at
 1: a reader that does not know them ignores them. Apps are sorted by id, items by kind, then name. `generated` (a
 timestamp for machines) is the only field that changes between two runs on the same files.
+
+### Android
+
+An app's `android` is its Android block from the family spec (below): `available`, `min_sdk` and `form_factors`.
+Each of its items then has `android`, `true` when it opens in the Android app, and `false` when the app has no
+Android build or the item needs a feature the app has on the desktop only. `android_note` says why it does not open,
+or, for an item that opens, what does not work there (FormPromo's film export, say, or FormSubstrate's agent steps,
+which need Claude Code through Termux). FormPortal and the apps show the note beside the item. An app collected from
+a spec without the block has neither field, nor do its items: a reader then knows nothing about Android for it, and
+the index stays as it was before 0.3.0. Both fields leave `format_version` at 1.
 
 ## How a template gets here
 
@@ -102,8 +125,20 @@ longer in the source and writes each folder as a `.zip` with sorted entries and 
 gives the same bytes. With `--family` it gathers only apps the spec lists as public with a release, and keeps the
 spec it was run with at `scripts/family.spec.json`, rewritten only when the gathered files change. `--check` writes
 nothing and names each file that would change. `check.py` fails when a file is missing, extra, of another size or
-hash, outside `apps/` or without a licence, when a file is over 50 MB, or when a text file (also inside a `.zip`)
-holds an emoji or a path from a person's machine.
+hash, outside `apps/` or without a licence, when a file is over 50 MB, when a text file (also inside a `.zip`)
+holds an emoji or a path from a person's machine, or when the Android fields above disagree with each other.
+
+The family spec may carry, per app, formadaptor's newer fields: `android`, `mcp`, `skills`, `providers`,
+`assistant`, `agents` (as `{"desktop": [...], "android": [...]}`), `menus` and `formslot`. `collect.py` reads
+`android` and leaves the others as they are; an older spec, with `agents` as `{"mcp": ..., "skills": ...}` and no
+`android`, is read as before. A spec whose `android` block has no `true` or `false` `available` stops the run,
+naming the app.
+
+A pattern in `sources.json` can also take `meta_index` (one file in the app that describes many items, as FormCite's
+`templates/index.json` does), `list_key` (the list to count when the file is an object, as FormChem's are),
+`desktop_only` (what the item needs that only the desktop app has, so it does not open on Android) and
+`android_note` (what does not work on Android although the item opens). The `notes` field at the top of
+`sources.json` describes every field.
 
 ## Licences
 

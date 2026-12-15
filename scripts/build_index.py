@@ -5,7 +5,10 @@
 
 Each apps/[id]/app.json (written by scripts/collect.py) names the app, its
 licence and version, and each item's file, kind, name, description, licence,
-credit, site type and preview. This script adds each file's size and SHA-256,
+credit, site type and preview, and, when the family spec gave the app's
+Android block, that block and what each item needs that Android lacks; each
+item then says whether it opens on Android (`android`) and why not, or what
+does not work there (`android_note`). This script adds each file's size and SHA-256,
 and each preview's SHA-256, and writes index.json at the root. Apps are sorted
 by id, items by kind, then name.
 
@@ -45,6 +48,7 @@ def build(root: Path) -> dict:
         if not meta_path.is_file():
             raise SystemExit(f"build_index: {app_dir.name} has no app.json")
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        android = meta.get("android")
         items = []
         for record in meta["items"]:
             path = app_dir / record["file"]
@@ -65,6 +69,17 @@ def build(root: Path) -> dict:
             }
             if record.get("type"):
                 item["type"] = record["type"]
+            for key in ("desktop_only", "android_note"):
+                if key in record and (not isinstance(record[key], str) or not record[key].strip()):
+                    raise SystemExit(f"build_index: {meta['id']}: {record['file']}: {key} must be a sentence saying why")
+            if android is not None:
+                item["android"] = android["available"] and not record.get("desktop_only")
+                if not android["available"]:
+                    note = "The app has no Android build."
+                else:
+                    note = record.get("desktop_only") or record.get("android_note") or ""
+                if note:
+                    item["android_note"] = note
             if record.get("preview"):
                 picture = app_dir / record["preview"]
                 if not picture.is_file():
@@ -73,13 +88,16 @@ def build(root: Path) -> dict:
                 item["preview_sha256"] = sha256(picture)
             items.append(item)
         items.sort(key=lambda i: (i["kind"] != "template", i["name"].casefold(), i["id"]))
-        apps.append({
+        entry = {
             "id": meta["id"],
             "name": meta["name"],
             "licence": meta["licence"],
             "version": meta["version"],
-            "items": items,
-        })
+        }
+        if android is not None:
+            entry["android"] = android
+        entry["items"] = items
+        apps.append(entry)
     return {"format": "formai-templates", "format_version": 1, "generated": "", "apps": apps}
 
 

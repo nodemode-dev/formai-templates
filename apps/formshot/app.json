@@ -1,0 +1,27 @@
+{
+  "id": "formshot",
+  "name": "FormShot",
+  "repo": "formshot",
+  "licence": "Apache-2.0",
+  "version": "0.23.0",
+  "items": [
+    {
+      "file": "templates/cad-materials.json",
+      "kind": "template",
+      "name": "CAD and engineering materials",
+      "description": "Dresses parts by the engineering material names CAD programs export (AL6061, SS304, ABS_black, PC_clear, PA66, POM, EPDM, ...). Matches the material name the part came in with; finishes and colours in the name choose the finish or colour, otherwise a neutral machined or moulded look is used.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "assets/library/templates/cad-materials.json"
+    },
+    {
+      "file": "templates/colour-plastics.json",
+      "kind": "template",
+      "name": "Colour words to plastics",
+      "description": "Dresses parts as moulded plastics by the colour word in their material name, then in their part name (Housing_black, Cover-White, Lens clear): black, white, grey or gray, red, blue, yellow, orange, clear or transparent, frosted, smoke, amber, natural or translucent. Short words such as red only count between separators, so Covered is not red.",
+      "licence": "Apache-2.0",
+      "credit": "",
+      "source": "assets/library/templates/colour-plastics.json"
+    }
+  ]
+}

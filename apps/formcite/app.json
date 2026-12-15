@@ -1,0 +1,468 @@
+{
+  "id": "formcite",
+  "name": "FormCite",
+  "repo": "formcite",
+  "licence": "GPL-3.0-only",
+  "version": "0.18.0",
+  "items": [
+    {
+      "file": "templates/american-anthropological-association.csl",
+      "kind": "template",
+      "name": "American Anthropological Association",
+      "description": "A author-date citation style. Citation style for the American Anthropological Association - Support from the Society for Cultural Anthropology is thankfully acknowledged.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/american-anthropological-association.csl"
+    },
+    {
+      "file": "templates/american-chemical-society.csl",
+      "kind": "template",
+      "name": "ACS Guide 2026 revision",
+      "description": "A numbered citation style. The American Chemical Society style.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/american-chemical-society.csl"
+    },
+    {
+      "file": "templates/american-geophysical-union.csl",
+      "kind": "template",
+      "name": "American Geophysical Union",
+      "description": "A author-date citation style. The American Geophysical Union generic style.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/american-geophysical-union.csl"
+    },
+    {
+      "file": "templates/american-institute-of-physics.csl",
+      "kind": "template",
+      "name": "AIP Style Manual 4th edition",
+      "description": "A numbered citation style. Common style used by AIP publications.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/american-institute-of-physics.csl"
+    },
+    {
+      "file": "templates/american-medical-association.csl",
+      "kind": "template",
+      "name": "AMA Manual of Style 11th edition",
+      "description": "A numbered citation style. AMA Manual of Style: A Guide for Authors and Editors (11th ed.).",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/american-medical-association.csl"
+    },
+    {
+      "file": "templates/american-physics-society.csl",
+      "kind": "template",
+      "name": "American Physical Society",
+      "description": "A numbered citation style. Common style use by APS publications.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/american-physics-society.csl"
+    },
+    {
+      "file": "templates/american-political-science-association.csl",
+      "kind": "template",
+      "name": "APSA Style Manual revised 2018 edition",
+      "description": "A author-date citation style. The American Political Science Association style. Et al rules based on published APSR articles.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/american-political-science-association.csl"
+    },
+    {
+      "file": "templates/american-society-for-microbiology.csl",
+      "kind": "template",
+      "name": "American Society for Microbiology",
+      "description": "A numbered citation style. Style for all American Society for Microbiology journals.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/american-society-for-microbiology.csl"
+    },
+    {
+      "file": "templates/american-society-of-civil-engineers.csl",
+      "kind": "template",
+      "name": "American Society of Civil Engineers",
+      "description": "A author-date citation style. A style for American Society of Civil Engineers publications.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/american-society-of-civil-engineers.csl"
+    },
+    {
+      "file": "templates/american-sociological-association.csl",
+      "kind": "template",
+      "name": "ASA Style Guide 6th/7th edition",
+      "description": "A author-date citation style. The ASA style following the 6th/7th edition of the Style Guide (reference formatting is the same for both editions).",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/american-sociological-association.csl"
+    },
+    {
+      "file": "templates/annual-reviews.csl",
+      "kind": "template",
+      "name": "Annual Reviews (sorted by order of appearance)",
+      "description": "A numbered citation style. Annual Reviews (sorted by order of appearance).",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/annual-reviews.csl"
+    },
+    {
+      "file": "templates/apa-6th-edition.csl",
+      "kind": "template",
+      "name": "APA Style 6th edition",
+      "description": "A author-date citation style. APA Style 6th edition.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/apa-6th-edition.csl"
+    },
+    {
+      "file": "templates/apa-annotated-bibliography.csl",
+      "kind": "template",
+      "name": "APA Style 7th edition (annotated bibliography)",
+      "description": "A author-date citation style. APA Style, with annotated bibliography.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/apa-annotated-bibliography.csl"
+    },
+    {
+      "file": "templates/apa.csl",
+      "kind": "template",
+      "name": "APA Style 7th edition",
+      "description": "A author-date citation style. Author-date system of the Publication Manual of the American Psychological Association (2020).",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/apa.csl"
+    },
+    {
+      "file": "templates/association-for-computing-machinery.csl",
+      "kind": "template",
+      "name": "Association for Computing Machinery",
+      "description": "A numbered citation style. Association for Computing Machinery.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/association-for-computing-machinery.csl"
+    },
+    {
+      "file": "templates/bmj.csl",
+      "kind": "template",
+      "name": "BMJ",
+      "description": "A numbered citation style. Vancouver style adapted for BMJ journals.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/bmj.csl"
+    },
+    {
+      "file": "templates/book-project.zip",
+      "kind": "template",
+      "name": "Book project",
+      "description": "Collections for a book by part and chapter, with permissions and archive material.",
+      "licence": "GPL-3.0-only",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/starters/book-project"
+    },
+    {
+      "file": "templates/cambridge-university-press-author-date.csl",
+      "kind": "template",
+      "name": "Cambridge University Press, CambridgeB (author-date)",
+      "description": "A author-date citation style. Cambridge University Press, CambridgeB (author-date).",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/cambridge-university-press-author-date.csl"
+    },
+    {
+      "file": "templates/cell.csl",
+      "kind": "template",
+      "name": "Cell",
+      "description": "A numbered citation style. The Cell journal style, switched to numeric superscript as per the Cell editorial office in Sept. 2022.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/cell.csl"
+    },
+    {
+      "file": "templates/chicago-author-date.csl",
+      "kind": "template",
+      "name": "Chicago Manual of Style 18th edition (author-date)",
+      "description": "A author-date citation style. Chicago-style source citations (with Bluebook for legal citations), author-date system.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/chicago-author-date.csl"
+    },
+    {
+      "file": "templates/chicago-notes-bibliography.csl",
+      "kind": "template",
+      "name": "Chicago Manual of Style 18th edition (notes and bibliography)",
+      "description": "A footnote citation style. Chicago-style source citations (with Bluebook for legal citations), notes and bibliography system.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/chicago-notes-bibliography.csl"
+    },
+    {
+      "file": "templates/conference-talk.zip",
+      "kind": "template",
+      "name": "Conference talk or poster",
+      "description": "Collections for a talk or poster: the slides' sources, the abstract and the venue's earlier work.",
+      "licence": "GPL-3.0-only",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/starters/conference-talk"
+    },
+    {
+      "file": "templates/course.zip",
+      "kind": "template",
+      "name": "Course reading list",
+      "description": "Collections for a twelve-week course, a core shelf and further reading.",
+      "licence": "GPL-3.0-only",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/starters/course"
+    },
+    {
+      "file": "templates/din-1505-2.csl",
+      "kind": "template",
+      "name": "DIN 1505-2 (author-date, Deutsch) - standard superseded by ISO-690",
+      "description": "A author-date citation style. Style following DIN 1505-2, for other media types on additional standards Hinweise zur Benutzung: * Zitieren von Gesetzen: - hier müssen manuell §, Abs und S. zur Seitenangabe beim Zitieren eingetragen werden - im Kurzbeleg wird der Kurztitel verwendet, dafür keine Autoren eintragen! - als Jahresangabe wird 'Datum des Inkrafttretens' herangezogen, Verwenden nur bei Verweis auf nicht z.Z. gültige Gesetze, z.B. (idF. v. 12.12.1972) * Zitieren von Normen und Standards - nicht vollständig nach DIN 1505 - Nutzen Sie den Typ 'Bericht' - als Abhilfe, da es keinen Typ 'Standard' gibt. - als Autor die Kurzbezeichnung inkl. Nummer und Jahr eingeben (z.B. VDI 2222-1997), Vorname leer, Jahr leer - als Titel den ausführlichen Titel bei Bedarf (z.B. VDI Richtlinie 2222 Blatt 1 - Konstruktionsmethodik - Methodisches Entwickeln von Lösungsprinzipien).",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/din-1505-2.csl"
+    },
+    {
+      "file": "templates/elsevier-harvard.csl",
+      "kind": "template",
+      "name": "Elsevier (author-date/Harvard, with titles)",
+      "description": "A author-date citation style. Elsevier (author-date/Harvard, with titles).",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/elsevier-harvard.csl"
+    },
+    {
+      "file": "templates/elsevier-vancouver.csl",
+      "kind": "template",
+      "name": "Elsevier - NLM/Vancouver (citation-sequence)",
+      "description": "A numbered citation style. A style for some Elsevier journals, resembles Vancouver style.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/elsevier-vancouver.csl"
+    },
+    {
+      "file": "templates/elsevier-with-titles.csl",
+      "kind": "template",
+      "name": "Elsevier (numeric, with titles)",
+      "description": "A numbered citation style. A style for many of Elsevier's journals that includes article titles in the reference list.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/elsevier-with-titles.csl"
+    },
+    {
+      "file": "templates/formcite-plain-author-date.csl",
+      "kind": "template",
+      "name": "FormCite Plain Author-Date",
+      "description": "A author-date citation style. FormCite Plain Author-Date.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/styles/formcite-plain-author-date.csl"
+    },
+    {
+      "file": "templates/frontiers.csl",
+      "kind": "template",
+      "name": "Frontiers journals",
+      "description": "A author-date citation style. Style for the Open Access Frontiers in .. Journals.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/frontiers.csl"
+    },
+    {
+      "file": "templates/grant.zip",
+      "kind": "template",
+      "name": "Grant proposal",
+      "description": "Collections for a research grant: case for support, prior work, methods, impact and the team's own papers.",
+      "licence": "GPL-3.0-only",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/starters/grant"
+    },
+    {
+      "file": "templates/harvard-cite-them-right.csl",
+      "kind": "template",
+      "name": "Cite Them Right 12th edition (author-date/Harvard)",
+      "description": "A author-date citation style. Harvard according to Cite Them Right, 11th edition.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/harvard-cite-them-right.csl"
+    },
+    {
+      "file": "templates/ieee.csl",
+      "kind": "template",
+      "name": "IEEE Reference Guide version 11.29.2023",
+      "description": "A numbered citation style. IEEE style as per the 2023 guidelines.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/ieee.csl"
+    },
+    {
+      "file": "templates/institute-of-physics-numeric.csl",
+      "kind": "template",
+      "name": "Institute of Physics (numeric)",
+      "description": "A numbered citation style. Institute of Physics (numeric).",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/institute-of-physics-numeric.csl"
+    },
+    {
+      "file": "templates/iso690-author-date-en.csl",
+      "kind": "template",
+      "name": "ISO-690 (author-date, English)",
+      "description": "A author-date citation style. Style based on ISO 690:2021(E).",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/iso690-author-date-en.csl"
+    },
+    {
+      "file": "templates/journal-article.zip",
+      "kind": "template",
+      "name": "Journal article",
+      "description": "Collections for one paper: introduction, methods, results, discussion and the target journal's guidance.",
+      "licence": "GPL-3.0-only",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/starters/journal-article"
+    },
+    {
+      "file": "templates/lab-group.zip",
+      "kind": "template",
+      "name": "Lab group library",
+      "description": "Collections for a research group: techniques, protocols, the group's papers and a journal club shelf.",
+      "licence": "GPL-3.0-only",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/starters/lab-group"
+    },
+    {
+      "file": "templates/modern-language-association.csl",
+      "kind": "template",
+      "name": "MLA Handbook 9th edition (in-text citations)",
+      "description": "A author-page citation style. MLA source citations, in-text citations system (chapter 6).",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/modern-language-association.csl"
+    },
+    {
+      "file": "templates/multidisciplinary-digital-publishing-institute.csl",
+      "kind": "template",
+      "name": "Multidisciplinary Digital Publishing Institute",
+      "description": "A numbered citation style. Style for the MDPI Open access journals.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/multidisciplinary-digital-publishing-institute.csl"
+    },
+    {
+      "file": "templates/nature.csl",
+      "kind": "template",
+      "name": "Nature",
+      "description": "A numbered citation style. Nature.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/nature.csl"
+    },
+    {
+      "file": "templates/plos.csl",
+      "kind": "template",
+      "name": "Public Library of Science",
+      "description": "A numbered citation style. Vancouver for PLoS Journals as of January 2015.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/plos.csl"
+    },
+    {
+      "file": "templates/policy-brief.zip",
+      "kind": "template",
+      "name": "Policy brief",
+      "description": "Collections for a policy brief: evidence base, official documents, case studies and press.",
+      "licence": "GPL-3.0-only",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/starters/policy-brief"
+    },
+    {
+      "file": "templates/royal-society-of-chemistry.csl",
+      "kind": "template",
+      "name": "Royal Society of Chemistry",
+      "description": "A numbered citation style. The Royal Society of Chemistry journal style.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/royal-society-of-chemistry.csl"
+    },
+    {
+      "file": "templates/science.csl",
+      "kind": "template",
+      "name": "Science",
+      "description": "A numbered citation style. The Science journal style.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/science.csl"
+    },
+    {
+      "file": "templates/springer-basic-author-date.csl",
+      "kind": "template",
+      "name": "Springer - Basic (author-date)",
+      "description": "A author-date citation style. Springer Author Date Style for the disciplines Medicine, Biomedicine, Life Sciences, Chemistry, Geosciences, Computer Science, Engineering, Economics. This style is based on Harvard style and recommendations of the Council of Biology Editors.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/springer-basic-author-date.csl"
+    },
+    {
+      "file": "templates/springer-basic-brackets.csl",
+      "kind": "template",
+      "name": "Springer - Basic (numeric, brackets)",
+      "description": "A numbered citation style. Springer Numbered Style for the disciplines Medicine, Biomedicine, Life Sciences, Chemistry, Geosciences, Computer Science, Engineering, Economics. This style is based on Harvard style and recommendations of the Council of Biology Editors.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/springer-basic-brackets.csl"
+    },
+    {
+      "file": "templates/springer-lecture-notes-in-computer-science.csl",
+      "kind": "template",
+      "name": "Springer - Lecture Notes in Computer Science",
+      "description": "A numbered citation style. Springer - Lecture Notes in Computer Science.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/springer-lecture-notes-in-computer-science.csl"
+    },
+    {
+      "file": "templates/systematic-review.zip",
+      "kind": "template",
+      "name": "Systematic review",
+      "description": "Collections that follow a review from search results through screening to the included studies.",
+      "licence": "GPL-3.0-only",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/starters/systematic-review"
+    },
+    {
+      "file": "templates/taylor-and-francis-chicago-author-date.csl",
+      "kind": "template",
+      "name": "Taylor & Francis Journals Standard Reference Style Guide: Chicago author-date version 2.0",
+      "description": "A author-date citation style. Taylor & Francis Journals adaptation of Chicago-style source citations (with Bluebook for legal citations), author-date system, 17th edition: with expanded page ranges, no substitution of repeated authors with em dashes.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/taylor-and-francis-chicago-author-date.csl"
+    },
+    {
+      "file": "templates/teaching-portfolio.zip",
+      "kind": "template",
+      "name": "Teaching portfolio",
+      "description": "Collections for teaching practice: pedagogy, assessment, course design and evidence.",
+      "licence": "GPL-3.0-only",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/starters/teaching-portfolio"
+    },
+    {
+      "file": "templates/the-lancet.csl",
+      "kind": "template",
+      "name": "The Lancet",
+      "description": "A numbered citation style. Vancouver style adapted for The Lancet.",
+      "licence": "CC-BY-SA-3.0",
+      "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+      "source": "templates/styles/the-lancet.csl"
+    },
+    {
+      "file": "templates/thesis.zip",
+      "kind": "template",
+      "name": "Thesis or dissertation",
+      "description": "Collections for a thesis by chapter, with front matter, methods, data and a to-read shelf.",
+      "licence": "GPL-3.0-only",
+      "credit": "Written for FormCite by nodemode.ai",
+      "source": "templates/starters/thesis"
+    }
+  ]
+}

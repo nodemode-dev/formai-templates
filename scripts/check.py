@@ -8,6 +8,9 @@ Fails (exit 1, one line per problem) when:
   a plain relative path under apps/; a preview without a preview_sha256, or
   with one its file does not match;
 - an item's type is given and is not business, portfolio, blog, event or shop;
+- an app's android block has no true or false available, form_factors that
+  are not a list of known form factors, or a min_sdk that is not an integer; an item has android when its app has no android block, or the other
+  way round, or does not open on Android without an android_note saying why;
 - a file under apps/ is not in the index (other than an app's app.json,
   LICENSE, LICENSE-* and CREDITS.md), or an app has no LICENSE;
 - an item has no licence, an unknown kind, or an id used twice;
@@ -42,6 +45,7 @@ HOME = re.compile(r"(?:/Users/|/home/|[A-Za-z]:\\\\?Users\\\\?)([A-Za-z0-9._-]+)
 ALLOWED_HOMES = {"user", "runner", "username", "name", "you", "me", "example"}
 META = {"app.json", "LICENSE", "CREDITS.md"}
 SITE_TYPES = {"business", "portfolio", "blog", "event", "shop"}
+FORM_FACTORS = {"desktop", "tablet", "phone"}
 
 
 def sha256(path: Path) -> str:
@@ -130,6 +134,15 @@ def main() -> int:
                 problems.append(f"index.json: app {app_id or '?'} has no {key}")
         if not (root / "apps" / app_id / "LICENSE").is_file():
             problems.append(f"apps/{app_id}: no LICENSE")
+        android = app.get("android")
+        if android is not None:
+            forms = android.get("form_factors", []) if isinstance(android, dict) else None
+            sdk = android.get("min_sdk", 0) if isinstance(android, dict) else None
+            if (not isinstance(android, dict) or not isinstance(android.get("available"), bool)
+                    or not isinstance(forms, list) or any(f not in FORM_FACTORS for f in forms)
+                    or not isinstance(sdk, int) or isinstance(sdk, bool)):
+                problems.append(f"index.json: app {app_id}: android needs available true or false, "
+                                "a list of known form_factors and an integer min_sdk")
         for item in app.get("items", []):
             item_id = item.get("id", "?")
             if item_id in ids:
@@ -141,6 +154,10 @@ def main() -> int:
                 problems.append(f"index.json: {item_id}: no licence")
             if "type" in item and item["type"] not in SITE_TYPES:
                 problems.append(f"index.json: {item_id}: type must be business, portfolio, blog, event or shop")
+            if ("android" in item) != (android is not None) or ("android" in item and not isinstance(item["android"], bool)):
+                problems.append(f"index.json: {item_id}: android must be true or false exactly when its app has an android block")
+            elif item.get("android") is False and not str(item.get("android_note", "")).strip():
+                problems.append(f"index.json: {item_id}: does not open on Android but has no android_note saying why")
             for key in ("path", "preview"):
                 if key == "preview" and key not in item:
                     continue

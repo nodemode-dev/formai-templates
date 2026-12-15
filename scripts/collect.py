@@ -13,6 +13,11 @@ from `git describe --tags --exact-match` in the checkout.
 With --family, only apps the spec lists as public with a published release
 are collected, and the spec is kept at scripts/family.spec.json, rewritten
 only when the collected files change (formadaptor's generator contract).
+A spec with the per-app Android, MCP, skills, providers, assistant, agents,
+menus and formslot fields is read as well as an older one without them. An
+app's `android` block (`available`, `min_sdk`, `form_factors`) goes into its
+app.json, and from it each item says whether it opens on Android; a spec
+without the block leaves that out, as before.
 
 The copy is deterministic: a folder is stored as one .zip with sorted
 entries and fixed times, so the same inputs give the same bytes; hidden
@@ -50,6 +55,7 @@ STORED = {
 }
 META_FILES = ("app.json", "LICENSE", "CREDITS.md")
 SITE_TYPES = ("business", "portfolio", "blog", "event", "shop")
+FORM_FACTORS = ("desktop", "tablet", "phone")
 
 
 class CollectError(Exception):
@@ -106,12 +112,32 @@ def first_text(data: dict, keys: tuple[str, ...]) -> str:
     return ""
 
 
-def list_count(item: Path) -> int:
+def list_count(item: Path, key: str | None = None) -> int:
     try:
         data = load_json(item)
     except (ValueError, UnicodeDecodeError):
         return 0
+    if key and isinstance(data, dict):
+        data = data.get(key)
     return len(data) if isinstance(data, list) else 0
+
+
+def index_meta(app_id: str, checkout: Path, spec: dict | None) -> dict[str, dict]:
+    if not spec:
+        return {}
+    path = checkout / spec["file"]
+    if not path.is_file():
+        fail(f"{app_id}: meta_index {spec['file']} is not in the checkout")
+    data = load_json(path)
+    if not isinstance(data, dict):
+        fail(f"{app_id}: meta_index {spec['file']} is not a JSON object")
+    entries = data.get(spec.get("list", "items"), [])
+    if not isinstance(entries, list):
+        fail(f"{app_id}: meta_index {spec['file']} has no list of entries")
+    base = path.parent.relative_to(checkout)
+    key = spec.get("key", "file")
+    return {(base / e[key]).as_posix(): e for e in entries
+            if isinstance(e, dict) and isinstance(e.get(key), str)}
 
 
 def folder_files(folder: Path) -> list[Path]:
@@ -179,7 +205,27 @@ def release_version(app: dict, checkout: Path, apps_root: Path, family: dict | N
     return ""
 
 
-def collect_app(app: dict, checkout: Path, version: str, out: Path) -> None:
+def android_of(app_id: str, family: dict | None) -> dict | None:
+    entry = (family or {}).get(app_id) or {}
+    if "android" not in entry:
+        return None
+    block = entry["android"]
+    if not isinstance(block, dict) or not isinstance(block.get("available"), bool):
+        fail(f"{app_id}: the spec's android block has no true or false available")
+    out: dict = {"available": block["available"]}
+    if "min_sdk" in block:
+        if not isinstance(block["min_sdk"], int) or isinstance(block["min_sdk"], bool):
+            fail(f"{app_id}: the spec's android min_sdk is not an integer")
+        out["min_sdk"] = block["min_sdk"]
+    forms = block.get("form_factors")
+    if forms is not None:
+        if not isinstance(forms, list) or any(f not in FORM_FACTORS for f in forms):
+            fail(f"{app_id}: the spec's android form_factors must list only desktop, tablet and phone")
+        out["form_factors"] = [f for f in FORM_FACTORS if f in forms]
+    return out
+
+
+def collect_app(app: dict, checkout: Path, version: str, out: Path, android: dict | None) -> None:
     if not checkout.is_dir():
         fail(f"{app['id']}: no checkout at {checkout}")
     dest = out / app["id"]
@@ -212,6 +258,7 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path) -> None:
         if kind not in ("template", "demo"):
             fail(f"{app['id']}: kind must be template or demo, not {kind}")
         folder = "templates" if kind == "template" else "demos"
+        listed = index_meta(app["id"], checkout, pattern.get("meta_index"))
         for item in match(checkout, pattern):
             is_dir = item.is_dir()
             default_store = "{name}.zip" if is_dir else "{name}{ext}"
@@ -228,14 +275,14 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path) -> None:
                 shutil.copyfile(item, target)
             if target.stat().st_size > MAX_BYTES:
                 fail(f"{app['id']}: {rel_store} is over 50 MB")
-            meta = read_meta(item, pattern.get("meta"), checkout)
+            meta = read_meta(item, pattern.get("meta"), checkout) or listed.get(item.relative_to(checkout).as_posix(), {})
             if pattern.get("name_from") == "parent":
                 name = title_case(item.parent.name)
             else:
                 name = first_text(meta, ("name", "title")) or title_case(item.name if is_dir else item.stem)
             description = first_text(meta, ("description", "summary", "blurb"))
             if not description and pattern.get("describe_list"):
-                count = list_count(item)
+                count = list_count(item, pattern.get("list_key"))
                 if count:
                     noun = pattern["describe_list"]
                     if count == 1:
@@ -252,6 +299,11 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path) -> None:
             }
             if meta.get("type") in SITE_TYPES:
                 record["type"] = meta["type"]
+            for key in ("desktop_only", "android_note"):
+                if key in pattern and (not isinstance(pattern[key], str) or not pattern[key].strip()):
+                    fail(f"{app['id']}: {key} must be a sentence saying why")
+                if pattern.get(key):
+                    record[key] = pattern[key]
             if pattern.get("preview"):
                 picture = checkout / fill(pattern["preview"], item, checkout)
                 if picture.is_file():
@@ -271,6 +323,8 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path) -> None:
         "version": version,
         "items": sorted(items, key=lambda r: r["file"]),
     }
+    if android is not None:
+        meta_out["android"] = android
     with (dest / "app.json").open("w", encoding="utf-8") as handle:
         json.dump(meta_out, handle, indent=2, ensure_ascii=False)
         handle.write("\n")
@@ -334,7 +388,7 @@ def main() -> int:
             for app in apps:
                 checkout = checkout_of(args.apps_root, app["repo"])
                 version = release_version(app, checkout, args.apps_root, family)
-                collect_app(app, checkout, version, stage_apps)
+                collect_app(app, checkout, version, stage_apps, android_of(app["id"], family))
                 print(f"collect: {app['id']} {version}")
         except CollectError as error:
             print(f"collect: {error}", file=sys.stderr)

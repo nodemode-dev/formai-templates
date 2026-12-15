@@ -1,7 +1,7 @@
 {
   "format": "formai-templates-sources",
   "format_version": 1,
-  "notes": "One entry per app. Each pattern has a glob, or a list of globs, relative to the root of the app's checkout at its released tag. type file: each matching file is one item. type folder: each matching folder is one item, stored as one deterministic .zip. exclude is a list of globs whose matches are left out. store is the stored file name; {name} is the file or folder name without extension, {stem} the same, {parent} the name of the folder that holds it, {ext} the file extension. meta is a JSON file whose fields are read: relative to the item, or the item itself when it is \".\", or, when it holds a placeholder, relative to the checkout root with the placeholders of preview. Its name (or title) and description (or summary, blurb) become the item's; its type is copied when it is business, portfolio, blog, event or shop; its licence and credit, when it has them, are preferred to the pattern's. name_from parent names the item after the folder that holds it instead. licence and credit are the item's, and licence defaults to the app's. preview is a picture the app itself ships for that item, relative to the checkout root, with the same placeholders plus {dir} (the folder that holds the item) and {path} (the item's own path). describe_list counts the entries of a JSON list and says so in the description.",
+  "notes": "One entry per app. Each pattern has a glob, or a list of globs, relative to the root of the app's checkout at its released tag. type file: each matching file is one item. type folder: each matching folder is one item, stored as one deterministic .zip. exclude is a list of globs whose matches are left out. store is the stored file name; {name} is the file or folder name without extension, {stem} the same, {parent} the name of the folder that holds it, {ext} the file extension. meta is a JSON file whose fields are read: relative to the item, or the item itself when it is \".\", or, when it holds a placeholder, relative to the checkout root with the placeholders of preview. Its name (or title) and description (or summary, blurb) become the item's; its type is copied when it is business, portfolio, blog, event or shop; its licence and credit, when it has them, are preferred to the pattern's. name_from parent names the item after the folder that holds it instead. licence and credit are the item's, and licence defaults to the app's. preview is a picture the app itself ships for that item, relative to the checkout root, with the same placeholders plus {dir} (the folder that holds the item) and {path} (the item's own path). describe_list counts the entries of a JSON list and says so in the description; list_key names the field that holds the list when the file is an object. meta_index is a JSON file in the checkout that lists many items ({\"file\": path, \"list\": the field holding the entries, \"key\": the entry field holding each item's path relative to that file}); an item without its own meta file takes its name, description, licence and credit from its entry there. desktop_only says, in the app's own words, which desktop-only feature the item needs, so it does not open on Android; android_note says what does not work there although the item opens.",
   "apps": [
     {
       "id": "format",
@@ -30,6 +30,40 @@
         { "glob": "backend/app/templates/conformance.json", "type": "file", "kind": "template", "describe_list": "templates" },
         { "glob": "backend/app/templates/formatcheck.json", "type": "file", "kind": "template", "describe_list": "templates" },
         { "glob": "backend/app/templates/demos.json", "type": "file", "kind": "demo", "describe_list": "demos" }
+      ]
+    },
+    {
+      "id": "formchem",
+      "repo": "formchem",
+      "name": "FormChem",
+      "licence": "Apache-2.0",
+      "credits": [],
+      "patterns": [
+        {
+          "glob": ["backend/app/data/templates/*.json", "backend/app/data/templates/glassware/*.json"],
+          "exclude": ["backend/app/data/templates/drugs.json"],
+          "type": "file", "kind": "template", "meta": ".", "describe_list": "structures", "list_key": "templates"
+        },
+        {
+          "glob": "backend/app/data/templates/drugs.json", "type": "file", "kind": "template",
+          "meta": ".", "describe_list": "structures", "list_key": "templates",
+          "licence": "Apache-2.0; public domain (PubChem)",
+          "credit": "Morphine and codeine start from PubChem's 2D depiction coordinates (NCBI, public domain), as FormChem's NOTICE.md says"
+        }
+      ]
+    },
+    {
+      "id": "formcite",
+      "repo": "formcite",
+      "name": "FormCite",
+      "licence": "GPL-3.0-only",
+      "credits": ["templates/CREDITS.md"],
+      "patterns": [
+        {
+          "glob": "templates/styles/*.csl", "type": "file", "kind": "template",
+          "meta_index": { "file": "templates/index.json", "list": "templates", "key": "file" }
+        },
+        { "glob": "templates/starters/*", "type": "folder", "kind": "template", "meta": "about.json" }
       ]
     },
     {
@@ -105,6 +139,16 @@
       ]
     },
     {
+      "id": "formledger",
+      "repo": "formledger",
+      "name": "FormLedger",
+      "licence": "Apache-2.0",
+      "credits": [],
+      "patterns": [
+        { "glob": "templates/*.json", "type": "file", "kind": "template", "meta": ".", "credit": "Written for FormLedger by nodemode.ai" }
+      ]
+    },
+    {
       "id": "formlit",
       "repo": "formlit",
       "name": "FormLit",
@@ -134,6 +178,20 @@
       ]
     },
     {
+      "id": "formpromo",
+      "repo": "formpromo",
+      "name": "FormPromo",
+      "licence": "GPL-3.0-only",
+      "credits": [],
+      "patterns": [
+        {
+          "glob": "templates/builtin/*", "type": "folder", "kind": "template",
+          "meta": "template.json", "preview": "{path}/poster.webp",
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only."
+        }
+      ]
+    },
+    {
       "id": "formref",
       "repo": "formref",
       "name": "FormRef",
@@ -148,6 +206,16 @@
       ]
     },
     {
+      "id": "formshot",
+      "repo": "formshot",
+      "name": "FormShot",
+      "licence": "Apache-2.0",
+      "credits": [],
+      "patterns": [
+        { "glob": "assets/library/templates/*.json", "type": "file", "kind": "template", "meta": "." }
+      ]
+    },
+    {
       "id": "formslide",
       "repo": "formdeck",
       "name": "FormDeck",
@@ -158,6 +226,19 @@
           "glob": "frontend/public/demos/*", "type": "folder", "kind": "demo",
           "licence": "Pexels License; public domain (NASA); CC BY 4.0 (ESA/Hubble)",
           "credit": "Photographs by Pexels photographers and NASA pictures, listed in CREDITS.md"
+        }
+      ]
+    },
+    {
+      "id": "formsubstrate",
+      "repo": "formsubstrate",
+      "name": "FormSubstrate",
+      "licence": "GPL-3.0-only",
+      "credits": [],
+      "patterns": [
+        {
+          "glob": "backend/app/templates/graphs/*.json", "type": "file", "kind": "template", "meta": ".",
+          "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
         }
       ]
     },

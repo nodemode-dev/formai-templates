@@ -71,8 +71,10 @@ def build(root: Path) -> dict:
                 item["type"] = record["type"]
             if android is not None:
                 item["android"] = android["available"] and not record.get("desktop_only")
-                note = record.get("desktop_only") or record.get("android_note") or (
-                    "" if android["available"] else "The app has no Android build.")
+                if not android["available"]:
+                    note = "The app has no Android build."
+                else:
+                    note = record.get("desktop_only") or record.get("android_note") or ""
                 if note:
                     item["android_note"] = note
             if record.get("preview"):

@@ -33,6 +33,40 @@
       ]
     },
     {
+      "id": "formchem",
+      "repo": "formchem",
+      "name": "FormChem",
+      "licence": "Apache-2.0",
+      "credits": [],
+      "patterns": [
+        {
+          "glob": ["backend/app/data/templates/*.json", "backend/app/data/templates/glassware/*.json"],
+          "exclude": ["backend/app/data/templates/drugs.json"],
+          "type": "file", "kind": "template", "meta": ".", "describe_list": "structures", "list_key": "templates"
+        },
+        {
+          "glob": "backend/app/data/templates/drugs.json", "type": "file", "kind": "template",
+          "meta": ".", "describe_list": "structures", "list_key": "templates",
+          "licence": "Apache-2.0; public domain (PubChem)",
+          "credit": "Morphine and codeine start from PubChem's 2D depiction coordinates (NCBI, public domain), as FormChem's NOTICE.md says"
+        }
+      ]
+    },
+    {
+      "id": "formcite",
+      "repo": "formcite",
+      "name": "FormCite",
+      "licence": "GPL-3.0-only",
+      "credits": ["templates/CREDITS.md"],
+      "patterns": [
+        {
+          "glob": "templates/styles/*.csl", "type": "file", "kind": "template",
+          "meta_index": { "file": "templates/index.json", "list": "templates", "key": "file" }
+        },
+        { "glob": "templates/starters/*", "type": "folder", "kind": "template", "meta": "about.json" }
+      ]
+    },
+    {
       "id": "formcut",
       "repo": "formcut",
       "name": "FormCut",
@@ -105,6 +139,16 @@
       ]
     },
     {
+      "id": "formledger",
+      "repo": "formledger",
+      "name": "FormLedger",
+      "licence": "Apache-2.0",
+      "credits": [],
+      "patterns": [
+        { "glob": "templates/*.json", "type": "file", "kind": "template", "meta": ".", "credit": "Written for FormLedger by nodemode.ai" }
+      ]
+    },
+    {
       "id": "formlit",
       "repo": "formlit",
       "name": "FormLit",
@@ -134,6 +178,20 @@
       ]
     },
     {
+      "id": "formpromo",
+      "repo": "formpromo",
+      "name": "FormPromo",
+      "licence": "GPL-3.0-only",
+      "credits": [],
+      "patterns": [
+        {
+          "glob": "templates/builtin/*", "type": "folder", "kind": "template",
+          "meta": "template.json", "preview": "{path}/poster.webp",
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only."
+        }
+      ]
+    },
+    {
       "id": "formref",
       "repo": "formref",
       "name": "FormRef",
@@ -148,6 +206,16 @@
       ]
     },
     {
+      "id": "formshot",
+      "repo": "formshot",
+      "name": "FormShot",
+      "licence": "Apache-2.0",
+      "credits": [],
+      "patterns": [
+        { "glob": "assets/library/templates/*.json", "type": "file", "kind": "template", "meta": "." }
+      ]
+    },
+    {
       "id": "formslide",
       "repo": "formdeck",
       "name": "FormDeck",
@@ -158,6 +226,19 @@
           "glob": "frontend/public/demos/*", "type": "folder", "kind": "demo",
           "licence": "Pexels License; public domain (NASA); CC BY 4.0 (ESA/Hubble)",
           "credit": "Photographs by Pexels photographers and NASA pictures, listed in CREDITS.md"
+        }
+      ]
+    },
+    {
+      "id": "formsubstrate",
+      "repo": "formsubstrate",
+      "name": "FormSubstrate",
+      "licence": "GPL-3.0-only",
+      "credits": [],
+      "patterns": [
+        {
+          "glob": "backend/app/templates/graphs/*.json", "type": "file", "kind": "template", "meta": ".",
+          "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
         }
       ]
     },

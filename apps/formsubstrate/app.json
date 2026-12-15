@@ -1,0 +1,59 @@
+{
+  "id": "formsubstrate",
+  "name": "FormSubstrate",
+  "repo": "formsubstrate",
+  "licence": "GPL-3.0-only",
+  "version": "0.28.0",
+  "items": [
+    {
+      "file": "templates/bench-review.json",
+      "kind": "template",
+      "name": "Bench Review",
+      "description": "A bench pattern: four perspectives fan out, a bench joins them, a chair rules, a writer lands it.",
+      "licence": "GPL-3.0-only",
+      "credit": "",
+      "source": "backend/app/templates/graphs/bench-review.json",
+      "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
+    },
+    {
+      "file": "templates/foreach-review.json",
+      "kind": "template",
+      "name": "Foreach Review",
+      "description": "Flow control: a branch picks the path, a foreach reviews every item in parallel, a transform joins the result.",
+      "licence": "GPL-3.0-only",
+      "credit": "",
+      "source": "backend/app/templates/graphs/foreach-review.json",
+      "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
+    },
+    {
+      "file": "templates/gated-deploy.json",
+      "kind": "template",
+      "name": "Gated Deploy",
+      "description": "Human in the loop: the shell step parks for approval before it executes.",
+      "licence": "GPL-3.0-only",
+      "credit": "",
+      "source": "backend/app/templates/graphs/gated-deploy.json",
+      "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
+    },
+    {
+      "file": "templates/producer-critic-revise.json",
+      "kind": "template",
+      "name": "Producer Critic Revise",
+      "description": "The core loop: a writer produces, a critic verifies with real commands, revise until accepted.",
+      "licence": "GPL-3.0-only",
+      "credit": "",
+      "source": "backend/app/templates/graphs/producer-critic-revise.json",
+      "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
+    },
+    {
+      "file": "templates/watch-pipeline.json",
+      "kind": "template",
+      "name": "Watch Pipeline",
+      "description": "Event driven: parks until a watched file changes, then an agent reacts.",
+      "licence": "GPL-3.0-only",
+      "credit": "",
+      "source": "backend/app/templates/graphs/watch-pipeline.json",
+      "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
+    }
+  ]
+}

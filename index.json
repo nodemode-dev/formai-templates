@@ -1,7 +1,7 @@
 {
   "format": "formai-templates",
   "format_version": 1,
-  "generated": "2026-12-15T04:10:44Z",
+  "generated": "2026-12-15T04:10:45Z",
   "apps": [
     {
       "id": "format",
@@ -4073,6 +4073,69 @@
           "sha256": "bf76049d2ddf443fe42a2e6a5af78bdaa3b122498f35ca1d737ac5ca0e01482e",
           "licence": "Pexels License; public domain (NASA); CC BY 4.0 (ESA/Hubble)",
           "credit": "Photographs by Pexels photographers and NASA pictures, listed in CREDITS.md"
+        }
+      ]
+    },
+    {
+      "id": "formsubstrate",
+      "name": "FormSubstrate",
+      "licence": "GPL-3.0-only",
+      "version": "0.28.0",
+      "items": [
+        {
+          "id": "formsubstrate/templates/bench-review",
+          "kind": "template",
+          "name": "Bench Review",
+          "description": "A bench pattern: four perspectives fan out, a bench joins them, a chair rules, a writer lands it.",
+          "path": "apps/formsubstrate/templates/bench-review.json",
+          "bytes": 2052,
+          "sha256": "7562e5feb8ddfe40b500c3b9aafaecc5a9da01d3a0e82d87a4fe8cd942f2bd95",
+          "licence": "GPL-3.0-only",
+          "credit": ""
+        },
+        {
+          "id": "formsubstrate/templates/foreach-review",
+          "kind": "template",
+          "name": "Foreach Review",
+          "description": "Flow control: a branch picks the path, a foreach reviews every item in parallel, a transform joins the result.",
+          "path": "apps/formsubstrate/templates/foreach-review.json",
+          "bytes": 1452,
+          "sha256": "14b73651dcf0a5083c1124075b93c39d2c40717e8b668d4a1055aa1c8c01d6b1",
+          "licence": "GPL-3.0-only",
+          "credit": ""
+        },
+        {
+          "id": "formsubstrate/templates/gated-deploy",
+          "kind": "template",
+          "name": "Gated Deploy",
+          "description": "Human in the loop: the shell step parks for approval before it executes.",
+          "path": "apps/formsubstrate/templates/gated-deploy.json",
+          "bytes": 793,
+          "sha256": "25f4e677b7d907b3891932a59240f0f9e42b43153b69a0544ebbef0ccdd6d0b3",
+          "licence": "GPL-3.0-only",
+          "credit": ""
+        },
+        {
+          "id": "formsubstrate/templates/producer-critic-revise",
+          "kind": "template",
+          "name": "Producer Critic Revise",
+          "description": "The core loop: a writer produces, a critic verifies with real commands, revise until accepted.",
+          "path": "apps/formsubstrate/templates/producer-critic-revise.json",
+          "bytes": 953,
+          "sha256": "0ef0cd09703aa6eabe2e8d9bead81797b32948a052dff7ff72c0d9f784966af2",
+          "licence": "GPL-3.0-only",
+          "credit": ""
+        },
+        {
+          "id": "formsubstrate/templates/watch-pipeline",
+          "kind": "template",
+          "name": "Watch Pipeline",
+          "description": "Event driven: parks until a watched file changes, then an agent reacts.",
+          "path": "apps/formsubstrate/templates/watch-pipeline.json",
+          "bytes": 773,
+          "sha256": "62dcf43b3b8f3311863af138d71af373a880d10833e1bcccb467c95387b36920",
+          "licence": "GPL-3.0-only",
+          "credit": ""
         }
       ]
     },

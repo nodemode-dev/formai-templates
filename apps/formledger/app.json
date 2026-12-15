@@ -1,0 +1,441 @@
+{
+  "id": "formledger",
+  "name": "FormLedger",
+  "repo": "formledger",
+  "licence": "Apache-2.0",
+  "version": "0.18.0",
+  "items": [
+    {
+      "file": "templates/annual-subscription.json",
+      "kind": "template",
+      "name": "Annual subscription invoice",
+      "description": "A yearly licence or membership billed once, with extra seats on their own line.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/annual-subscription.json"
+    },
+    {
+      "file": "templates/bakery-wholesale.json",
+      "kind": "template",
+      "name": "Bakery wholesale invoice (weekly)",
+      "description": "A week of bread and pastries delivered to a shop or cafe.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bakery-wholesale.json"
+    },
+    {
+      "file": "templates/bill-card-fees.json",
+      "kind": "template",
+      "name": "Supplier bill: card terminal fees",
+      "description": "A monthly statement from a card payment provider, booked to bank charges.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bill-card-fees.json"
+    },
+    {
+      "file": "templates/bill-cleaning.json",
+      "kind": "template",
+      "name": "Supplier bill: premises cleaning",
+      "description": "A contract cleaner's monthly bill for the shop or office.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bill-cleaning.json"
+    },
+    {
+      "file": "templates/bill-equipment-service.json",
+      "kind": "template",
+      "name": "Supplier bill: equipment servicing",
+      "description": "A service visit for machines such as an espresso machine or a compressor.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bill-equipment-service.json"
+    },
+    {
+      "file": "templates/bill-freight.json",
+      "kind": "template",
+      "name": "Supplier bill: inbound freight",
+      "description": "A haulier's bill for goods brought in, booked to freight in.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bill-freight.json"
+    },
+    {
+      "file": "templates/bill-rent.json",
+      "kind": "template",
+      "name": "Supplier bill: monthly rent",
+      "description": "A landlord's monthly rent bill, booked to rent expense.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bill-rent.json"
+    },
+    {
+      "file": "templates/bill-software.json",
+      "kind": "template",
+      "name": "Supplier bill: software subscriptions",
+      "description": "Monthly software seats and storage, booked to office supplies.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bill-software.json"
+    },
+    {
+      "file": "templates/bill-stock-purchase.json",
+      "kind": "template",
+      "name": "Supplier bill: goods for resale",
+      "description": "A supplier's invoice for goods bought to sell, booked to purchases.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bill-stock-purchase.json"
+    },
+    {
+      "file": "templates/bill-subcontractor.json",
+      "kind": "template",
+      "name": "Supplier bill: subcontractor",
+      "description": "A freelancer or subcontractor billing days worked on a client project.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bill-subcontractor.json"
+    },
+    {
+      "file": "templates/bill-utilities.json",
+      "kind": "template",
+      "name": "Supplier bill: utilities",
+      "description": "Electricity, gas and water on one bill, booked to utilities.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bill-utilities.json"
+    },
+    {
+      "file": "templates/bookkeeping-monthly.json",
+      "kind": "template",
+      "name": "Bookkeeping service (monthly)",
+      "description": "A monthly bookkeeping fee with payroll runs and year-end work as extra lines.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/bookkeeping-monthly.json"
+    },
+    {
+      "file": "templates/cleaning-contract-monthly.json",
+      "kind": "template",
+      "name": "Office cleaning contract (monthly)",
+      "description": "Scheduled cleaning visits for a month, with consumables at a fixed charge.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/cleaning-contract-monthly.json"
+    },
+    {
+      "file": "templates/consulting-day-rate.json",
+      "kind": "template",
+      "name": "Consulting invoice (day rate)",
+      "description": "Days of consulting at a day rate, with travel at cost on its own line.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/consulting-day-rate.json"
+    },
+    {
+      "file": "templates/craft-stockist.json",
+      "kind": "template",
+      "name": "Handmade goods to a stockist",
+      "description": "Handmade products sold at trade price to a shop that resells them.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/craft-stockist.json"
+    },
+    {
+      "file": "templates/design-milestone.json",
+      "kind": "template",
+      "name": "Design project milestone invoice",
+      "description": "One stage of a fixed-price design project, named by milestone.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/design-milestone.json"
+    },
+    {
+      "file": "templates/electrical-job.json",
+      "kind": "template",
+      "name": "Electrical installation invoice",
+      "description": "Labour, materials and the safety certificate for an installation job.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/electrical-job.json"
+    },
+    {
+      "file": "templates/equipment-rental.json",
+      "kind": "template",
+      "name": "Equipment rental invoice",
+      "description": "Hire of equipment by the day, delivery and collection, and a damage waiver.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/equipment-rental.json"
+    },
+    {
+      "file": "templates/event-catering.json",
+      "kind": "template",
+      "name": "Event catering invoice",
+      "description": "Food per guest, staff hours and equipment hire for an event.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/event-catering.json"
+    },
+    {
+      "file": "templates/freelance-writing.json",
+      "kind": "template",
+      "name": "Freelance writing invoice",
+      "description": "Articles at a fee each, with research hours and image licensing passed on.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/freelance-writing.json"
+    },
+    {
+      "file": "templates/landscaping-visit.json",
+      "kind": "template",
+      "name": "Garden maintenance visit",
+      "description": "Crew hours on site, green waste removal and plants supplied.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/landscaping-visit.json"
+    },
+    {
+      "file": "templates/order-made-to-order-furniture.json",
+      "kind": "template",
+      "name": "Sales order: made-to-order furniture",
+      "description": "A commissioned piece with its finish and delivery, confirmed before making starts.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/order-made-to-order-furniture.json"
+    },
+    {
+      "file": "templates/order-print.json",
+      "kind": "template",
+      "name": "Sales order: confirmed print job",
+      "description": "A print job confirmed from an accepted quote, ready to produce and invoice.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/order-print.json"
+    },
+    {
+      "file": "templates/order-subscription-box.json",
+      "kind": "template",
+      "name": "Sales order: quarterly subscription boxes",
+      "description": "Three monthly boxes for a customer, confirmed and invoiced as one order.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/order-subscription-box.json"
+    },
+    {
+      "file": "templates/order-uniforms.json",
+      "kind": "template",
+      "name": "Sales order: staff uniforms",
+      "description": "Embroidered workwear by size, with a one-off setup charge for the logo.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/order-uniforms.json"
+    },
+    {
+      "file": "templates/order-wholesale-beans.json",
+      "kind": "template",
+      "name": "Sales order: standing coffee order",
+      "description": "A monthly standing order of roasted beans for a cafe customer.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/order-wholesale-beans.json"
+    },
+    {
+      "file": "templates/photography-session.json",
+      "kind": "template",
+      "name": "Photography session invoice",
+      "description": "A session fee, edited images and prints, each on its own line.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/photography-session.json"
+    },
+    {
+      "file": "templates/plumbing-callout.json",
+      "kind": "template",
+      "name": "Plumbing call-out invoice",
+      "description": "A call-out charge, labour by the hour and parts fitted.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/plumbing-callout.json"
+    },
+    {
+      "file": "templates/po-cafe-supplies.json",
+      "kind": "template",
+      "name": "Purchase order: weekly cafe supplies",
+      "description": "Milk, cups and lids ordered each week from a catering supplier.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/po-cafe-supplies.json"
+    },
+    {
+      "file": "templates/po-hardware-restock.json",
+      "kind": "template",
+      "name": "Purchase order: hardware restock",
+      "description": "Restocking tools and fixings from a trade wholesaler, with freight.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/po-hardware-restock.json"
+    },
+    {
+      "file": "templates/po-office-supplies.json",
+      "kind": "template",
+      "name": "Purchase order: office supplies",
+      "description": "Paper, toner and stationery for the office, booked to office supplies.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/po-office-supplies.json"
+    },
+    {
+      "file": "templates/po-packaging.json",
+      "kind": "template",
+      "name": "Purchase order: packaging",
+      "description": "Boxes, mailers and labels for shipping orders to customers.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/po-packaging.json"
+    },
+    {
+      "file": "templates/po-wholesale-produce.json",
+      "kind": "template",
+      "name": "Purchase order: kitchen produce",
+      "description": "Fresh produce and dry goods for a restaurant or bakery kitchen.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/po-wholesale-produce.json"
+    },
+    {
+      "file": "templates/po-workshop-materials.json",
+      "kind": "template",
+      "name": "Purchase order: workshop raw materials",
+      "description": "Timber, finishes and abrasives for a joinery or furniture workshop.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/po-workshop-materials.json"
+    },
+    {
+      "file": "templates/quote-catering.json",
+      "kind": "template",
+      "name": "Quote: event catering",
+      "description": "Menu per guest, staff and hire for an event, for the customer to confirm.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/quote-catering.json"
+    },
+    {
+      "file": "templates/quote-event-photography.json",
+      "kind": "template",
+      "name": "Quote: event photography",
+      "description": "Coverage by the hour, an edited gallery and an optional printed album.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/quote-event-photography.json"
+    },
+    {
+      "file": "templates/quote-garden-design.json",
+      "kind": "template",
+      "name": "Quote: garden design and planting",
+      "description": "A planting plan, ground preparation and plants for a garden.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/quote-garden-design.json"
+    },
+    {
+      "file": "templates/quote-it-support.json",
+      "kind": "template",
+      "name": "Quote: IT support contract",
+      "description": "A yearly support contract per device, with onboarding as a one-off line.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/quote-it-support.json"
+    },
+    {
+      "file": "templates/quote-kitchen-refit.json",
+      "kind": "template",
+      "name": "Quote: kitchen refit",
+      "description": "Strip-out, fitting, worktops and making good, priced as separate stages.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/quote-kitchen-refit.json"
+    },
+    {
+      "file": "templates/quote-moving.json",
+      "kind": "template",
+      "name": "Quote: house or office move",
+      "description": "Crew and van by the hour, packing materials and insurance cover.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/quote-moving.json"
+    },
+    {
+      "file": "templates/quote-print-run.json",
+      "kind": "template",
+      "name": "Quote: print run",
+      "description": "Printed matter by quantity, with proofs and delivery.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/quote-print-run.json"
+    },
+    {
+      "file": "templates/quote-website-build.json",
+      "kind": "template",
+      "name": "Quote: website build",
+      "description": "A small business website: design, build, content entry and launch.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/quote-website-build.json"
+    },
+    {
+      "file": "templates/repair-parts-labour.json",
+      "kind": "template",
+      "name": "Repair invoice (parts and labour)",
+      "description": "A workshop repair with diagnosis, labour and parts on separate lines.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/repair-parts-labour.json"
+    },
+    {
+      "file": "templates/trade-counter.json",
+      "kind": "template",
+      "name": "Trade counter account invoice",
+      "description": "Building supplies collected on a trade account, with the job reference in the notes.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/trade-counter.json"
+    },
+    {
+      "file": "templates/translation-per-word.json",
+      "kind": "template",
+      "name": "Translation invoice (per word)",
+      "description": "Words translated at a per-word rate, with proofreading and a rush fee line.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/translation-per-word.json"
+    },
+    {
+      "file": "templates/tutoring-package.json",
+      "kind": "template",
+      "name": "Tutoring package invoice",
+      "description": "A block of lessons paid in advance, with learning materials.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/tutoring-package.json"
+    },
+    {
+      "file": "templates/web-care-monthly.json",
+      "kind": "template",
+      "name": "Website hosting and care plan (monthly)",
+      "description": "Hosting, updates and a block of support hours, billed each month in advance.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/web-care-monthly.json"
+    },
+    {
+      "file": "templates/wholesale-coffee.json",
+      "kind": "template",
+      "name": "Wholesale coffee invoice",
+      "description": "Roasted beans by the kilogram for a cafe or office, with delivery.",
+      "licence": "Apache-2.0",
+      "credit": "Written for FormLedger by nodemode.ai",
+      "source": "templates/wholesale-coffee.json"
+    }
+  ]
+}

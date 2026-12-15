@@ -1,7 +1,7 @@
 {
   "format": "formai-templates",
   "format_version": 1,
-  "generated": "2026-12-15T04:10:42Z",
+  "generated": "2026-12-15T04:10:44Z",
   "apps": [
     {
       "id": "format",
@@ -4013,6 +4013,36 @@
           "credit": "Pictures from public-domain and openly licensed sources, listed in CREDITS.md",
           "preview": "apps/formref/previews/value.webp",
           "preview_sha256": "f8414ced3bf6ef50809b6442cdafcff6dd41ff95b0e6e46d1503a2bbb9399b0a"
+        }
+      ]
+    },
+    {
+      "id": "formshot",
+      "name": "FormShot",
+      "licence": "Apache-2.0",
+      "version": "0.23.0",
+      "items": [
+        {
+          "id": "formshot/templates/cad-materials",
+          "kind": "template",
+          "name": "CAD and engineering materials",
+          "description": "Dresses parts by the engineering material names CAD programs export (AL6061, SS304, ABS_black, PC_clear, PA66, POM, EPDM, ...). Matches the material name the part came in with; finishes and colours in the name choose the finish or colour, otherwise a neutral machined or moulded look is used.",
+          "path": "apps/formshot/templates/cad-materials.json",
+          "bytes": 18310,
+          "sha256": "1cd43166013fe554dae577eea5ca91f661e31dd4b4921f5042d1fd311fb54b3e",
+          "licence": "Apache-2.0",
+          "credit": ""
+        },
+        {
+          "id": "formshot/templates/colour-plastics",
+          "kind": "template",
+          "name": "Colour words to plastics",
+          "description": "Dresses parts as moulded plastics by the colour word in their material name, then in their part name (Housing_black, Cover-White, Lens clear): black, white, grey or gray, red, blue, yellow, orange, clear or transparent, frosted, smoke, amber, natural or translucent. Short words such as red only count between separators, so Covered is not red.",
+          "path": "apps/formshot/templates/colour-plastics.json",
+          "bytes": 5512,
+          "sha256": "51cfbdc61c64b888f732d7e8cded65bdcf92d80992aad501e22337152ff3ea27",
+          "licence": "Apache-2.0",
+          "credit": ""
         }
       ]
     },

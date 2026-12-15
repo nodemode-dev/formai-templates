@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.3.0 (2026-12-14)
+
+- Six more apps, each with a templates folder of its own: FormChem 0.16.0 (11 structure libraries, 271
+  structures), FormCite 0.18.0 (41 citation styles and 10 library starters), FormLedger 0.18.0 (48 document
+  templates), FormPromo 2.13.0 (76 film templates, each with its poster), FormShot 0.23.0 (2 material templates) and
+  FormSubstrate 0.28.0 (5 graph templates). 360 templates and 59 demos from 22 apps, 419 items in all.
+- Not added, because their repository has no templates folder of templates a person opens: FormPortal, FormCAD,
+  FormDAM, FormMCP, Form.md, FormNET, FormAnything (its templates folder holds prompt texts), FormAvatar, FormBlocks,
+  FormCraft, FormDepth, FormLingo, FormMark, FormMorpheus (starters, outside a templates folder), FormPath,
+  FormPublisher, FormRig, FormSkills, FormSlot, FormSocial, FormSurface (its home screen pictures only), FormTools and
+  FormTray. FormREC has one, but its repository is private. FormSculpt is still not gathered; formbench is left out.
+- Each index item can say whether it opens on Android: `android` (true or false) and `android_note` (why not, or
+  what does not work there), with the app's `android` block (`available`, `min_sdk`, `form_factors`) beside its
+  items. They come from the family spec's per-app `android` field, so they appear once formadaptor's spec carries it;
+  `format_version` stays 1 and a reader that does not know them ignores them. FormPromo's film export and
+  FormSubstrate's agent steps carry a note. Run against a spec in formadaptor 0.5.0's shape built from the same
+  checkouts, all 22 apps and 419 items were collected and checked: FormPDF's three demos open on Android, and every
+  other app's items say the app has no Android build yet.
+- `collect.py` reads a family spec with formadaptor's newer per-app fields (`android`, `mcp`, `skills`, `providers`,
+  `assistant`, `agents` per platform, `menus`, `formslot`) and an older one without them alike, and stops, naming the
+  app, on an `android` block without a true or false `available`. `scripts/family.spec.json` stays the spec of
+  registry 0.25.1 until formadaptor proposes the newer one.
+- `sources.json` patterns gain `meta_index` (one file describing many items, as FormCite's index), `list_key` (the
+  list to count inside an object, as FormChem's files), `desktop_only` and `android_note`. `check.py` fails on
+  Android fields that disagree with each other.
+- The six apps were collected from the local checkouts of their `main` branches at the versions above, before their
+  tags were fetched; formadaptor's next run collects them at their release tags. FormChem, FormCite, FormLedger and
+  FormShot are not in the spec copy here yet, so a run with that copy would leave them out until formadaptor's newer
+  spec lists them.
+
 ## 0.2.1 (2026-11-25)
 
 - `collect.py` finds an app's checkout whatever the letter case of its folder. `sources.json` names FormAT, FormPDF and

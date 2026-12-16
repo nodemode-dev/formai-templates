@@ -3,7 +3,7 @@
   "name": "FormSubstrate",
   "repo": "formsubstrate",
   "licence": "GPL-3.0-only",
-  "version": "0.28.0",
+  "version": "0.27.0",
   "items": [
     {
       "file": "templates/bench-review.json",

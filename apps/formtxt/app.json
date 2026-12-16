@@ -3,7 +3,7 @@
   "name": "FormTxt",
   "repo": "formtxt",
   "licence": "Apache-2.0",
-  "version": "0.38.0",
+  "version": "0.40.0",
   "items": [
     {
       "file": "demos/harbour-trust-annual-report.ftxt",

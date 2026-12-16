@@ -1,13 +1,13 @@
 {
   "format": "formai-templates",
   "format_version": 1,
-  "generated": "2026-12-15T04:10:45Z",
+  "generated": "2026-12-16T06:09:53Z",
   "apps": [
     {
       "id": "format",
       "name": "FormAT",
       "licence": "Apache-2.0",
-      "version": "0.32.0",
+      "version": "0.34.0",
       "items": [
         {
           "id": "format/demos/harbour-ferries",
@@ -48,7 +48,7 @@
       "id": "formcel",
       "name": "FormCel",
       "licence": "Apache-2.0",
-      "version": "0.48.0",
+      "version": "0.50.0",
       "items": [
         {
           "id": "formcel/templates/conformance",
@@ -479,8 +479,8 @@
           "name": "Book project",
           "description": "Collections for a book by part and chapter, with permissions and archive material.",
           "path": "apps/formcite/templates/book-project.zip",
-          "bytes": 5059,
-          "sha256": "376d49fd11342a6116a790c2debab64a0ba3a7e134bcfaae8381662996bccf8e",
+          "bytes": 5061,
+          "sha256": "de2220583f8d4289acd42a61820bd183d66e5f37529b0e47c06afbea4622896a",
           "licence": "GPL-3.0-only",
           "credit": "Written for FormCite by nodemode.ai"
         },
@@ -545,8 +545,8 @@
           "name": "Conference talk or poster",
           "description": "Collections for a talk or poster: the slides' sources, the abstract and the venue's earlier work.",
           "path": "apps/formcite/templates/conference-talk.zip",
-          "bytes": 4901,
-          "sha256": "1d4dcedbe36760f3e05a838a70472fca72786431d6fec790554436ccb7bc4324",
+          "bytes": 4905,
+          "sha256": "a69ccedf67f14db02de11fc4768bdb72d1e34ef62668470d85744d0a94dc46de",
           "licence": "GPL-3.0-only",
           "credit": "Written for FormCite by nodemode.ai"
         },
@@ -556,8 +556,8 @@
           "name": "Course reading list",
           "description": "Collections for a twelve-week course, a core shelf and further reading.",
           "path": "apps/formcite/templates/course.zip",
-          "bytes": 5336,
-          "sha256": "4d4acaeb76a763d6717a3090c329834f42cb2cc2cceafb857b7b8bf11ef3ebff",
+          "bytes": 5332,
+          "sha256": "75ca3eb74023ee9807f4a98527d621991cdd6d321c358d6e5fcf254934b840d2",
           "licence": "GPL-3.0-only",
           "credit": "Written for FormCite by nodemode.ai"
         },
@@ -633,8 +633,8 @@
           "name": "Grant proposal",
           "description": "Collections for a research grant: case for support, prior work, methods, impact and the team's own papers.",
           "path": "apps/formcite/templates/grant.zip",
-          "bytes": 5178,
-          "sha256": "39623a7109640dafbb920a6920c810eb4afb1a92c5081346ba379ffb6503bda6",
+          "bytes": 5181,
+          "sha256": "ef79fac1bd5c0f11d7bba5b3505099b5aa5c7f768dfb3c9d08476bf008fea55e",
           "licence": "GPL-3.0-only",
           "credit": "Written for FormCite by nodemode.ai"
         },
@@ -677,8 +677,8 @@
           "name": "Journal article",
           "description": "Collections for one paper: introduction, methods, results, discussion and the target journal's guidance.",
           "path": "apps/formcite/templates/journal-article.zip",
-          "bytes": 5063,
-          "sha256": "2abfe4fbadc834aeafeefff79ac6e9fe22ec325ac8f8093a13f633391627f815",
+          "bytes": 5068,
+          "sha256": "1987b914482039a150dd14940fc88f452ab02ac1e54e5d02867965343f18de78",
           "licence": "GPL-3.0-only",
           "credit": "Written for FormCite by nodemode.ai"
         },
@@ -688,8 +688,8 @@
           "name": "Lab group library",
           "description": "Collections for a research group: techniques, protocols, the group's papers and a journal club shelf.",
           "path": "apps/formcite/templates/lab-group.zip",
-          "bytes": 5074,
-          "sha256": "2f33ba02f01fbd89609718517945fd4878d8da7d0c098e0288fc64c6ada0f934",
+          "bytes": 5079,
+          "sha256": "40ccfa9198e65437fb65535ef60c6675512e9d1b7218262f927116ee3f47ff00",
           "licence": "GPL-3.0-only",
           "credit": "Written for FormCite by nodemode.ai"
         },
@@ -732,8 +732,8 @@
           "name": "Policy brief",
           "description": "Collections for a policy brief: evidence base, official documents, case studies and press.",
           "path": "apps/formcite/templates/policy-brief.zip",
-          "bytes": 4965,
-          "sha256": "0df47afe51e393670354e055b424c412150851fd7ed80f4eb6c45be36fca8d7f",
+          "bytes": 4971,
+          "sha256": "663807ba32a35e8127721d0d72ce0661be768c72ccd0140564f57524bd4830f9",
           "licence": "GPL-3.0-only",
           "credit": "Written for FormCite by nodemode.ai"
         },
@@ -809,8 +809,8 @@
           "name": "Systematic review",
           "description": "Collections that follow a review from search results through screening to the included studies.",
           "path": "apps/formcite/templates/systematic-review.zip",
-          "bytes": 5260,
-          "sha256": "bf29c26dec93ac68fa895e6ab40153a5a61e982814c8c7afef3a324e4dffa006",
+          "bytes": 5263,
+          "sha256": "71e5d68594eb3e4fb3a007eef5e012ce7568fb8a1a26521120662ae210f3c534",
           "licence": "GPL-3.0-only",
           "credit": "Written for FormCite by nodemode.ai"
         },
@@ -831,8 +831,8 @@
           "name": "Teaching portfolio",
           "description": "Collections for teaching practice: pedagogy, assessment, course design and evidence.",
           "path": "apps/formcite/templates/teaching-portfolio.zip",
-          "bytes": 4851,
-          "sha256": "4d4180afc8e8adaa29e25849e9b3a1eec423f3d9037d9abbb9980dc5a97d327c",
+          "bytes": 4856,
+          "sha256": "361e1b06d795baeeca12652d109864cb0bc5f7fca9bd1cea16b5bb150e3e7558",
           "licence": "GPL-3.0-only",
           "credit": "Written for FormCite by nodemode.ai"
         },
@@ -853,8 +853,8 @@
           "name": "Thesis or dissertation",
           "description": "Collections for a thesis by chapter, with front matter, methods, data and a to-read shelf.",
           "path": "apps/formcite/templates/thesis.zip",
-          "bytes": 5302,
-          "sha256": "f729875097b29e767afc20d5b4adc71781233d1e48cd97854e1e8ec16bcf0044",
+          "bytes": 5304,
+          "sha256": "3086ec0b324f12749071476d4edb1a7aa2363c4e4fad8db5c8ff87b4728c909c",
           "licence": "GPL-3.0-only",
           "credit": "Written for FormCite by nodemode.ai"
         }
@@ -864,7 +864,7 @@
       "id": "formcut",
       "name": "FormCut",
       "licence": "Apache-2.0",
-      "version": "2.20.2",
+      "version": "2.35.0",
       "items": [
         {
           "id": "formcut/demos/deliver",
@@ -922,7 +922,7 @@
       "id": "formdesign",
       "name": "FormDesign",
       "licence": "Apache-2.0",
-      "version": "0.93.1",
+      "version": "0.95.0",
       "items": [
         {
           "id": "formdesign/templates/report-annual-review",
@@ -1711,7 +1711,7 @@
       "id": "formencoder",
       "name": "FormEncoder",
       "licence": "Apache-2.0",
-      "version": "0.13.1",
+      "version": "0.15.1",
       "items": [
         {
           "id": "formencoder/demos/broadcast",
@@ -1752,7 +1752,7 @@
       "id": "formext",
       "name": "form.ext",
       "licence": "GPL-3.0",
-      "version": "0.12.2",
+      "version": "0.14.0",
       "items": [
         {
           "id": "formext/templates/formdeck-command",
@@ -2299,7 +2299,7 @@
       "id": "formfabric",
       "name": "FormFabric",
       "licence": "Apache-2.0",
-      "version": "0.31.0",
+      "version": "0.34.0",
       "items": [
         {
           "id": "formfabric/demos/dress",
@@ -2359,7 +2359,7 @@
       "id": "formledger",
       "name": "FormLedger",
       "licence": "Apache-2.0",
-      "version": "0.18.0",
+      "version": "0.17.0",
       "items": [
         {
           "id": "formledger/templates/annual-subscription",
@@ -2895,7 +2895,7 @@
       "id": "formlit",
       "name": "FormLit",
       "licence": "Apache-2.0",
-      "version": "0.56.0",
+      "version": "0.58.0",
       "items": [
         {
           "id": "formlit/demos/develop",
@@ -2936,7 +2936,7 @@
       "id": "formpdf",
       "name": "FormPDF",
       "licence": "Apache-2.0",
-      "version": "0.66.0",
+      "version": "0.70.0",
       "items": [
         {
           "id": "formpdf/demos/alice-in-wonderland",
@@ -2977,7 +2977,7 @@
       "id": "formpromo",
       "name": "FormPromo",
       "licence": "GPL-3.0-only",
-      "version": "2.13.0",
+      "version": "2.12.0",
       "items": [
         {
           "id": "formpromo/templates/title-3d",
@@ -3427,8 +3427,8 @@
           "name": "Launch film",
           "description": "A product launch in four acts on one music bed: a cold open that reveals the app on the first drop, a run of feature cards, an AI agent driving the app, and a close with the price and an end card. A 2:19 master with 67 s and 26 s cutdowns. Every shot is a recording of the real app.",
           "path": "apps/formpromo/templates/launch-film.zip",
-          "bytes": 11164,
-          "sha256": "d7c275266d0b41c2820d16965ea6a457f33adea9e45f39a67b5090276871d36a",
+          "bytes": 11162,
+          "sha256": "0ba152dfeaee90b3cc68fe0718d17b7a46d41d3974acfe936c213cc2cdaead3e",
           "licence": "GPL-3.0-only",
           "credit": "",
           "preview": "apps/formpromo/previews/launch-film.webp",
@@ -3973,7 +3973,7 @@
       "id": "formref",
       "name": "FormRef",
       "licence": "Apache-2.0",
-      "version": "0.46.1",
+      "version": "0.48.0",
       "items": [
         {
           "id": "formref/demos/colour",
@@ -4020,7 +4020,7 @@
       "id": "formshot",
       "name": "FormShot",
       "licence": "Apache-2.0",
-      "version": "0.23.0",
+      "version": "0.22.0",
       "items": [
         {
           "id": "formshot/templates/cad-materials",
@@ -4050,7 +4050,7 @@
       "id": "formslide",
       "name": "FormDeck",
       "licence": "Apache-2.0",
-      "version": "0.46.3",
+      "version": "0.50.0",
       "items": [
         {
           "id": "formslide/demos/build",
@@ -4080,7 +4080,7 @@
       "id": "formsubstrate",
       "name": "FormSubstrate",
       "licence": "GPL-3.0-only",
-      "version": "0.28.0",
+      "version": "0.27.0",
       "items": [
         {
           "id": "formsubstrate/templates/bench-review",
@@ -4143,7 +4143,7 @@
       "id": "formtxt",
       "name": "FormTxt",
       "licence": "Apache-2.0",
-      "version": "0.38.0",
+      "version": "0.40.0",
       "items": [
         {
           "id": "formtxt/demos/harbour-trust-annual-report",
@@ -4184,7 +4184,7 @@
       "id": "formvfx",
       "name": "FormVFX",
       "licence": "Apache-2.0",
-      "version": "0.60.0",
+      "version": "0.65.0",
       "items": [
         {
           "id": "formvfx/templates/text-animators",
@@ -4236,7 +4236,7 @@
       "id": "formvis",
       "name": "FormVis",
       "licence": "Apache-2.0",
-      "version": "2.8.4",
+      "version": "2.11.0",
       "items": [
         {
           "id": "formvis/demos/design",
@@ -4277,7 +4277,7 @@
       "id": "formwav",
       "name": "FormWav",
       "licence": "Apache-2.0",
-      "version": "2.31.1",
+      "version": "2.43.0",
       "items": [
         {
           "id": "formwav/demos/mix",
@@ -4318,7 +4318,7 @@
       "id": "formweb",
       "name": "FormWeb",
       "licence": "Apache-2.0",
-      "version": "0.36.0",
+      "version": "0.43.0",
       "items": [
         {
           "id": "formweb/templates/develop-frame",

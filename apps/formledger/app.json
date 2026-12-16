@@ -3,7 +3,7 @@
   "name": "FormLedger",
   "repo": "formledger",
   "licence": "Apache-2.0",
-  "version": "0.18.0",
+  "version": "0.17.0",
   "items": [
     {
       "file": "templates/annual-subscription.json",

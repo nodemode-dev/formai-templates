@@ -1,6 +1,6 @@
 # FormVis: credits for its templates and demos
 
-Copied unchanged from the formvis repository at its release 2.8.4. Each part below is one credits file of that repository, named by its path there.
+Copied unchanged from the formvis repository at its release 2.11.0. Each part below is one credits file of that repository, named by its path there.
 
 ## From `demo/CREDITS.md`
 

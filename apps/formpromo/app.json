@@ -3,7 +3,7 @@
   "name": "FormPromo",
   "repo": "formpromo",
   "licence": "GPL-3.0-only",
-  "version": "2.13.0",
+  "version": "2.12.0",
   "items": [
     {
       "file": "templates/agent-act.zip",

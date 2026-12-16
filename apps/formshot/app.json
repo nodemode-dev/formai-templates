@@ -3,7 +3,7 @@
   "name": "FormShot",
   "repo": "formshot",
   "licence": "Apache-2.0",
-  "version": "0.23.0",
+  "version": "0.22.0",
   "items": [
     {
       "file": "templates/cad-materials.json",

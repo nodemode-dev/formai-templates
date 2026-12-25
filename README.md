@@ -40,7 +40,7 @@ FormChem's eleven template files hold 271 structures, and FormVFX's text animato
 `python3 -I scripts/build_index.py --table` prints this table.
 
 Apps with no templates folder of their own are not listed; the CHANGELOG names them for each version. FormREC has
-one but its repository is private, so it is not gathered.
+one and is not gathered yet.
 
 ```text
 index.json                      every file, its size and SHA-256 (below)
@@ -104,7 +104,9 @@ Android build or the item needs a feature the app has on the desktop only. `andr
 or, for an item that opens, what does not work there (FormPromo's film export, say, or FormSubstrate's agent steps,
 which need Claude Code through Termux). FormPortal and the apps show the note beside the item. An app collected from
 a spec without the block has neither field, nor do its items: a reader then knows nothing about Android for it, and
-the index stays as it was before 0.3.0. Both fields leave `format_version` at 1.
+the index stays as it was before 0.3.0. Both fields leave `format_version` at 1. The files here now were gathered
+without a spec, from each app's newest release on 2026-12-25, so no item carries the fields yet; the next collection
+formadaptor proposes brings them.
 
 ## How a template gets here
 

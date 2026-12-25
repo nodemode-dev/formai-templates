@@ -31,7 +31,7 @@ Failures that have happened, or that the scripts report by design, with the fix 
 
 ## The README table does not match FormPortal
 
-The README's table was written from the 0.3.0 run, whose versions came from local checkouts. formadaptor's later run used the spec's release versions, so on main some versions in `index.json` differ from the README (FormLedger 0.17.0 in the index, 0.18.0 in the README, and newer versions for most apps). `index.json` is what FormPortal shows. Print the current table with `python3 -I scripts/build_index.py --table` and update the README in a pull request.
+formadaptor does not write the README, so after it adds or removes items the counts and sizes in the table can lag. `index.json` is what FormPortal shows. Print the current table with `python3 -I scripts/build_index.py --table` and update the README in a pull request.
 
 ## Related
 

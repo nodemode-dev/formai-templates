@@ -108,7 +108,7 @@ def human(size: int) -> str:
 
 
 def table(index: dict) -> str:
-    lines = ["| App | Version | Templates | Demos | Size |", "| --- | --- | ---: | ---: | ---: |"]
+    lines = ["| App | Templates | Demos | Size |", "| --- | ---: | ---: | ---: |"]
     total = [0, 0, 0]
     for app in index["apps"]:
         t = sum(1 for i in app["items"] if i["kind"] == "template")
@@ -117,8 +117,8 @@ def table(index: dict) -> str:
         total[0] += t
         total[1] += d
         total[2] += size
-        lines.append(f"| {app['name']} | {app['version']} | {t} | {d} | {human(size)} |")
-    lines.append(f"| **All {len(index['apps'])} apps** | | **{total[0]}** | **{total[1]}** | **{human(total[2])}** |")
+        lines.append(f"| {app['name']} | {t} | {d} | {human(size)} |")
+    lines.append(f"| **All {len(index['apps'])} apps** | **{total[0]}** | **{total[1]}** | **{human(total[2])}** |")
     return "\n".join(lines)
 
 

@@ -28,7 +28,7 @@ On a good tree it prints one line, `check: 419 items in 22 apps match their file
 python3 -I scripts/build_index.py --table
 ```
 
-This builds the index in memory from each `apps/[app id]/app.json` and prints the per-app table of versions, template and demo counts and sizes. It is the table the README should show.
+This builds the index in memory from each `apps/[app id]/app.json` and prints the per-app table of template and demo counts and sizes. It is the table the README should show.
 
 ## Run a collection
 

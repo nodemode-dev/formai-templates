@@ -12,7 +12,7 @@ formai-templates gathers every public Form app's templates and demos in one repo
 | The `check` workflow | Stable, runs on every pull request and push to main |
 | formadaptor's proposals (`bot/formadaptor-*` branches) | Working. The newest merged one (FormPortal 0.80.0 and 43 more) moved `index.json` and the spec copy to registry 0.34.1 |
 | Android fields in the index (`android`, `android_note`) | **Built, not yet in the data.** The scripts read and check them, but the spec copy in `scripts/family.spec.json` carries no per-app `android` block yet, so today's `index.json` has neither field ([[Data-Formats]]) |
-| The README's app table | **Stale.** It still lists the versions of the 0.3.0 run from local checkouts; `index.json` holds the release versions of the newest formadaptor run. `python3 -I scripts/build_index.py --table` prints the current table |
+| The README's app table | Counts and sizes, kept by hand; versions are in `index.json`. `python3 -I scripts/build_index.py --table` prints the current table |
 | FormSculpt, FormREC | Not gathered (FormSculpt left out for now, FormREC's repository is private) |
 | A templates folder for apps with none (FormNET, Form.md, FormSocial and others) | Not built, by design: only an app's own templates folder is gathered |
 

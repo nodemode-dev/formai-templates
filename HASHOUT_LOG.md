@@ -1,6 +1,20 @@
 # HASHOUT_LOG · formai-templates
 
-Why things are the way they are. Current version: 0.3.0. Last updated: 2026-12-14 (US Eastern).
+Why things are the way they are. Current version: 0.3.1. Last updated: 2026-12-25 (US Eastern).
+
+### scripts/collect.py · a zip whose contents did not change is kept
+
+- refers-to: scripts/collect.py :: same_zip, write_zip, collect_app
+- logged: v0.3.1 · 2026-12-25
+
+Deflate output depends on the compression library, so another machine rewrote zips whose files were the same. The zip in `apps/` is now kept when its names and contents match. No published hash changes.
+
+### sources.json · media-only demos
+
+- refers-to: sources.json :: description; scripts/collect.py :: collect_app
+- logged: v0.3.1 · 2026-12-25
+
+Some demos hold footage, pictures or sound and no project file. They are kept and say so; a pattern's `description` is used only when the app's metadata gives none. The text reaches `index.json` with the next collection. Whether to drop these demos is the owner's decision.
 
 ### scripts/family.spec.json · kept as formadaptor wrote it
 

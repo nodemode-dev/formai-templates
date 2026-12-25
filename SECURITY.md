@@ -8,7 +8,7 @@ files from `main`, so a fix goes into `main` and is what every copy of FormPorta
 | What | Supported |
 | --- | --- |
 | `index.json`, the files under `apps/` and the scripts on `main` | Yes |
-| Anything an older commit held | No: only `main` is read |
+| Anything an older commit held | No: fixes go to `main`; an app that reads a version tag keeps that tag's files |
 
 ## Reporting a problem
 

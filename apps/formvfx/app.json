@@ -3,13 +3,13 @@
   "name": "FormVFX",
   "repo": "formVFX",
   "licence": "Apache-2.0",
-  "version": "0.65.0",
+  "version": "0.83.2",
   "items": [
     {
       "file": "demos/coastline.zip",
       "kind": "demo",
       "name": "Coastline",
-      "description": "",
+      "description": "Footage and pictures for a FormVFX demo, not a project file.",
       "licence": "Pexels License",
       "credit": "Footage and photographs by Pexels creators, listed in CREDITS.md",
       "source": "frontend/public/demos/coastline"
@@ -18,7 +18,7 @@
       "file": "demos/keying.zip",
       "kind": "demo",
       "name": "Keying",
-      "description": "",
+      "description": "Footage and pictures for a FormVFX demo, not a project file.",
       "licence": "Pexels License",
       "credit": "Footage and photographs by Pexels creators, listed in CREDITS.md",
       "source": "frontend/public/demos/keying"
@@ -27,7 +27,7 @@
       "file": "demos/motion.zip",
       "kind": "demo",
       "name": "Motion",
-      "description": "",
+      "description": "Footage and pictures for a FormVFX demo, not a project file.",
       "licence": "Pexels License",
       "credit": "Footage and photographs by Pexels creators, listed in CREDITS.md",
       "source": "frontend/public/demos/motion"

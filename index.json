@@ -1,13 +1,13 @@
 {
   "format": "formai-templates",
   "format_version": 1,
-  "generated": "2026-12-16T06:09:53Z",
+  "generated": "2026-12-25T07:28:10Z",
   "apps": [
     {
       "id": "format",
       "name": "FormAT",
       "licence": "Apache-2.0",
-      "version": "0.34.0",
+      "version": "0.48.1",
       "items": [
         {
           "id": "format/demos/harbour-ferries",
@@ -48,7 +48,7 @@
       "id": "formcel",
       "name": "FormCel",
       "licence": "Apache-2.0",
-      "version": "0.50.0",
+      "version": "0.53.1",
       "items": [
         {
           "id": "formcel/templates/conformance",
@@ -166,7 +166,7 @@
       "id": "formchem",
       "name": "FormChem",
       "licence": "Apache-2.0",
-      "version": "0.16.0",
+      "version": "0.18.1",
       "items": [
         {
           "id": "formchem/templates/amino-acids",
@@ -295,7 +295,7 @@
       "id": "formcite",
       "name": "FormCite",
       "licence": "GPL-3.0-only",
-      "version": "0.18.0",
+      "version": "0.20.1",
       "items": [
         {
           "id": "formcite/templates/american-chemical-society",
@@ -864,13 +864,13 @@
       "id": "formcut",
       "name": "FormCut",
       "licence": "Apache-2.0",
-      "version": "2.35.0",
+      "version": "2.38.1",
       "items": [
         {
           "id": "formcut/demos/deliver",
           "kind": "demo",
           "name": "Deliver",
-          "description": "",
+          "description": "Footage and sound for a FormCut demo, not a project file.",
           "path": "apps/formcut/demos/deliver.zip",
           "bytes": 18558432,
           "sha256": "a6e94b2bc5f35a5befa321755ddc7b0919f8d5fffe898ec1a702c1577069efff",
@@ -883,7 +883,7 @@
           "id": "formcut/demos/load-demo",
           "kind": "demo",
           "name": "Demo",
-          "description": "",
+          "description": "Footage and a picture for FormCut's Load demo, not a project file.",
           "path": "apps/formcut/demos/load-demo.zip",
           "bytes": 14840229,
           "sha256": "4cf2c8ec7c51c2e985a47f3923574246cea0c937ad8aaf3f10460bc82c44d533",
@@ -894,7 +894,7 @@
           "id": "formcut/demos/edit",
           "kind": "demo",
           "name": "Edit",
-          "description": "",
+          "description": "Footage and sound for a FormCut demo, not a project file.",
           "path": "apps/formcut/demos/edit.zip",
           "bytes": 19594408,
           "sha256": "cedb70d538d3f6cbf634bfbdf945cfac0321798b34302d796feab2c5e14cb005",
@@ -907,7 +907,7 @@
           "id": "formcut/demos/grade",
           "kind": "demo",
           "name": "Grade",
-          "description": "",
+          "description": "Footage and sound for a FormCut demo, not a project file.",
           "path": "apps/formcut/demos/grade.zip",
           "bytes": 19376309,
           "sha256": "b55a204b23062cf7b75bc6be2fc03e69cd8ac9dfb2a1cdfb7d968ea22aa9b270",
@@ -922,7 +922,7 @@
       "id": "formdesign",
       "name": "FormDesign",
       "licence": "Apache-2.0",
-      "version": "0.95.0",
+      "version": "0.99.1",
       "items": [
         {
           "id": "formdesign/templates/report-annual-review",
@@ -1711,13 +1711,13 @@
       "id": "formencoder",
       "name": "FormEncoder",
       "licence": "Apache-2.0",
-      "version": "0.15.1",
+      "version": "0.18.1",
       "items": [
         {
           "id": "formencoder/demos/broadcast",
           "kind": "demo",
           "name": "Broadcast",
-          "description": "",
+          "description": "Footage and sound for a FormEncoder demo, not a project file.",
           "path": "apps/formencoder/demos/broadcast.zip",
           "bytes": 4881285,
           "sha256": "5dbce1bd95f202cdd0a6e68be0e3a3773836d0ae3f26ea7aa4cee28471b30852",
@@ -1728,7 +1728,7 @@
           "id": "formencoder/demos/inspect",
           "kind": "demo",
           "name": "Inspect",
-          "description": "",
+          "description": "Footage and sound for a FormEncoder demo, not a project file.",
           "path": "apps/formencoder/demos/inspect.zip",
           "bytes": 12477110,
           "sha256": "a61eb418ad7d4adbe29ed88b4e4a6d6a126bf357e8ad983fd3d2345d337b4add",
@@ -1739,7 +1739,7 @@
           "id": "formencoder/demos/queue",
           "kind": "demo",
           "name": "Queue",
-          "description": "",
+          "description": "Footage and sound for a FormEncoder demo, not a project file.",
           "path": "apps/formencoder/demos/queue.zip",
           "bytes": 17905646,
           "sha256": "21f97ea9d392b8a06d58643176efc74eaa033ed01aec4142e10c190b76d45973",
@@ -1752,7 +1752,7 @@
       "id": "formext",
       "name": "form.ext",
       "licence": "GPL-3.0",
-      "version": "0.14.0",
+      "version": "0.16.1",
       "items": [
         {
           "id": "formext/templates/formdeck-command",
@@ -2299,7 +2299,7 @@
       "id": "formfabric",
       "name": "FormFabric",
       "licence": "Apache-2.0",
-      "version": "0.34.0",
+      "version": "0.67.2",
       "items": [
         {
           "id": "formfabric/demos/dress",
@@ -2325,7 +2325,7 @@
           "licence": "Apache-2.0",
           "credit": "",
           "preview": "apps/formfabric/previews/skirt.webp",
-          "preview_sha256": "e47e32aa47d9166e70b61a62191aaab8b09b27616bcd855e182f2336254f8750"
+          "preview_sha256": "d1da941ee4659d0d5546724648c9d0381105a4452af0e0ec8ffb80eb4f394d78"
         },
         {
           "id": "formfabric/demos/tshirt-female",
@@ -2359,7 +2359,7 @@
       "id": "formledger",
       "name": "FormLedger",
       "licence": "Apache-2.0",
-      "version": "0.17.0",
+      "version": "0.20.1",
       "items": [
         {
           "id": "formledger/templates/annual-subscription",
@@ -2895,13 +2895,13 @@
       "id": "formlit",
       "name": "FormLit",
       "licence": "Apache-2.0",
-      "version": "0.58.0",
+      "version": "0.64.1",
       "items": [
         {
           "id": "formlit/demos/develop",
           "kind": "demo",
           "name": "formlit Demo Develop",
-          "description": "",
+          "description": "Pictures and media for a FormLit demo, not a project file.",
           "path": "apps/formlit/demos/develop.zip",
           "bytes": 113456,
           "sha256": "b461c2481be0751486a2b978b72890e6fb9d8ab0d0a6e07db78fe75338d3f9a6",
@@ -2912,7 +2912,7 @@
           "id": "formlit/demos/library",
           "kind": "demo",
           "name": "formlit Demo Library",
-          "description": "",
+          "description": "Pictures and media for a FormLit demo, not a project file.",
           "path": "apps/formlit/demos/library.zip",
           "bytes": 8721956,
           "sha256": "f075b749d07997a90c8d4379c7e50c5c2202a56fb4d6bef0976c2e9151c25a53",
@@ -2923,7 +2923,7 @@
           "id": "formlit/demos/share",
           "kind": "demo",
           "name": "formlit Demo Share",
-          "description": "",
+          "description": "Pictures and media for a FormLit demo, not a project file.",
           "path": "apps/formlit/demos/share.zip",
           "bytes": 6020339,
           "sha256": "ade767dec39427a73c013b0e635b391b10f0046cbf0eb40b03d4cdf17f95b228",
@@ -2936,7 +2936,7 @@
       "id": "formpdf",
       "name": "FormPDF",
       "licence": "Apache-2.0",
-      "version": "0.70.0",
+      "version": "0.74.1",
       "items": [
         {
           "id": "formpdf/demos/alice-in-wonderland",
@@ -2977,7 +2977,7 @@
       "id": "formpromo",
       "name": "FormPromo",
       "licence": "GPL-3.0-only",
-      "version": "2.12.0",
+      "version": "2.15.1",
       "items": [
         {
           "id": "formpromo/templates/title-3d",
@@ -3973,7 +3973,7 @@
       "id": "formref",
       "name": "FormRef",
       "licence": "Apache-2.0",
-      "version": "0.48.0",
+      "version": "0.50.2",
       "items": [
         {
           "id": "formref/demos/colour",
@@ -4020,7 +4020,7 @@
       "id": "formshot",
       "name": "FormShot",
       "licence": "Apache-2.0",
-      "version": "0.22.0",
+      "version": "0.34.1",
       "items": [
         {
           "id": "formshot/templates/cad-materials",
@@ -4050,13 +4050,13 @@
       "id": "formslide",
       "name": "FormDeck",
       "licence": "Apache-2.0",
-      "version": "0.50.0",
+      "version": "0.52.1",
       "items": [
         {
           "id": "formslide/demos/build",
           "kind": "demo",
           "name": "Build",
-          "description": "",
+          "description": "The pictures of a FormDeck demo, without the deck.",
           "path": "apps/formslide/demos/build.zip",
           "bytes": 1523914,
           "sha256": "3016041e60c87894a00493462857b9e9e7515992fced213ea980770e495c2bf0",
@@ -4067,7 +4067,7 @@
           "id": "formslide/demos/nasa",
           "kind": "demo",
           "name": "Nasa",
-          "description": "",
+          "description": "The pictures of a FormDeck demo, without the deck.",
           "path": "apps/formslide/demos/nasa.zip",
           "bytes": 1106498,
           "sha256": "bf76049d2ddf443fe42a2e6a5af78bdaa3b122498f35ca1d737ac5ca0e01482e",
@@ -4080,7 +4080,7 @@
       "id": "formsubstrate",
       "name": "FormSubstrate",
       "licence": "GPL-3.0-only",
-      "version": "0.27.0",
+      "version": "0.30.1",
       "items": [
         {
           "id": "formsubstrate/templates/bench-review",
@@ -4143,7 +4143,7 @@
       "id": "formtxt",
       "name": "FormTxt",
       "licence": "Apache-2.0",
-      "version": "0.40.0",
+      "version": "0.42.1",
       "items": [
         {
           "id": "formtxt/demos/harbour-trust-annual-report",
@@ -4184,7 +4184,7 @@
       "id": "formvfx",
       "name": "FormVFX",
       "licence": "Apache-2.0",
-      "version": "0.65.0",
+      "version": "0.83.2",
       "items": [
         {
           "id": "formvfx/templates/text-animators",
@@ -4201,7 +4201,7 @@
           "id": "formvfx/demos/coastline",
           "kind": "demo",
           "name": "Coastline",
-          "description": "",
+          "description": "Footage and pictures for a FormVFX demo, not a project file.",
           "path": "apps/formvfx/demos/coastline.zip",
           "bytes": 9204489,
           "sha256": "eeb69a68de22df8928832cdb455a9f5dc24b9466f86c4cd0169877b6a122addb",
@@ -4212,7 +4212,7 @@
           "id": "formvfx/demos/keying",
           "kind": "demo",
           "name": "Keying",
-          "description": "",
+          "description": "Footage and pictures for a FormVFX demo, not a project file.",
           "path": "apps/formvfx/demos/keying.zip",
           "bytes": 1040684,
           "sha256": "4cb1221977efccb853847e98f25c96f7e0c69072e8550a262c9b7ef33d2a7ff2",
@@ -4223,7 +4223,7 @@
           "id": "formvfx/demos/motion",
           "kind": "demo",
           "name": "Motion",
-          "description": "",
+          "description": "Footage and pictures for a FormVFX demo, not a project file.",
           "path": "apps/formvfx/demos/motion.zip",
           "bytes": 1924890,
           "sha256": "e2733d3aa6cb2b3e2ad50e3b80e696c353731427c1b99d3432d27434c07a88a3",
@@ -4236,13 +4236,13 @@
       "id": "formvis",
       "name": "FormVis",
       "licence": "Apache-2.0",
-      "version": "2.11.0",
+      "version": "2.17.1",
       "items": [
         {
           "id": "formvis/demos/design",
           "kind": "demo",
           "name": "Design",
-          "description": "",
+          "description": "Photographs for a FormVis demo, not a project file.",
           "path": "apps/formvis/demos/design.zip",
           "bytes": 856675,
           "sha256": "3b4dd718edea712718f8c38d9b6ade19c9d367996221ea2d50de21bfbc8b321e",
@@ -4253,7 +4253,7 @@
           "id": "formvis/demos/paint",
           "kind": "demo",
           "name": "Paint",
-          "description": "",
+          "description": "Photographs for a FormVis demo, not a project file.",
           "path": "apps/formvis/demos/paint.zip",
           "bytes": 1945156,
           "sha256": "515e84dd43b18aae0e70b1942f6331f30bfa6b3183cfabdd90d5f71a5b87f848",
@@ -4264,7 +4264,7 @@
           "id": "formvis/demos/retouch",
           "kind": "demo",
           "name": "Retouch",
-          "description": "",
+          "description": "Photographs for a FormVis demo, not a project file.",
           "path": "apps/formvis/demos/retouch.zip",
           "bytes": 651269,
           "sha256": "69d293a977c72580a96c48b174a66a04840dbf67004cca92298c4d523a657305",
@@ -4277,13 +4277,13 @@
       "id": "formwav",
       "name": "FormWav",
       "licence": "Apache-2.0",
-      "version": "2.43.0",
+      "version": "2.49.1",
       "items": [
         {
           "id": "formwav/demos/mix",
           "kind": "demo",
           "name": "Mix",
-          "description": "",
+          "description": "Recordings, stems and loops for a FormWav demo, not a project file.",
           "path": "apps/formwav/demos/mix.zip",
           "bytes": 2435806,
           "sha256": "11e5aaa064d967e7beb9111fb92b4b285bfcd4c159324aa596e604067f0cc279",
@@ -4294,7 +4294,7 @@
           "id": "formwav/demos/produce",
           "kind": "demo",
           "name": "Produce",
-          "description": "",
+          "description": "Recordings, stems and loops for a FormWav demo, not a project file.",
           "path": "apps/formwav/demos/produce.zip",
           "bytes": 4120178,
           "sha256": "b1a3cac8be08b38b7e55871d75d68c9607f3630ea86f224daafafc00314d1b61",
@@ -4305,7 +4305,7 @@
           "id": "formwav/demos/repair",
           "kind": "demo",
           "name": "Repair",
-          "description": "",
+          "description": "Recordings, stems and loops for a FormWav demo, not a project file.",
           "path": "apps/formwav/demos/repair.zip",
           "bytes": 1268887,
           "sha256": "0afa1fb942670fe74d3063db629b41e295b2cb769c29a878ae9010027d634f30",
@@ -4318,7 +4318,7 @@
       "id": "formweb",
       "name": "FormWeb",
       "licence": "Apache-2.0",
-      "version": "0.43.0",
+      "version": "0.49.1",
       "items": [
         {
           "id": "formweb/templates/develop-frame",

@@ -304,6 +304,7 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path, android: dic
                     if count == 1:
                         noun = noun[:-1]
                     description = f"Holds {count} {noun}."
+            description = description or pattern.get("description", "")
             record = {
                 "file": rel_store,
                 "kind": kind,

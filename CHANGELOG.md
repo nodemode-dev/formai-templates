@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.1 (2026-12-25)
+
+- A collection keeps a zip whose names and contents did not change, so another machine's compression library no
+  longer changes downloads.
+- Every app's files were gathered again at its newest published release. The items and their sizes are unchanged; one
+  FormFabric preview picture is new.
+- The 21 demos that hold only footage, pictures or sound say so.
+- A `tags` workflow puts the missing version tags on main after each push, and never moves one.
+- The README's app table no longer repeats versions; `index.json` holds them.
+- The files were gathered without a family spec, so no item carries the Android field yet. The README says so, and
+  SECURITY.md says that a version tag keeps its files.
+
 ## 0.3.0 (2026-12-14)
 
 - Six more apps, each with a templates folder of its own: FormChem 0.16.0 (11 structure libraries, 271

@@ -2,7 +2,7 @@
 
 formai-templates gathers every public Form app's templates and demos in one repository, so that FormPortal (and FormPublisher, for FormWeb's site templates) can offer them per app as an optional download. It is a copy, not a source: each file is copied from its app's own repository at a release, keeps that app's licence and credits, and is listed in `index.json` with its size and SHA-256 so a reader can refuse a file that does not match. Three standard-library Python scripts do the work: `scripts/collect.py` copies, `scripts/build_index.py` writes the index, `scripts/check.py` fails when the index and the files disagree. formadaptor runs the collection after the family's releases and proposes the result as a pull request. The repository has no app, no window and no build, so it has no user manual.
 
-**Current version:** v0.3.0 (from `VERSION`) · **Stack:** Python 3 standard library, JSON, GitHub Actions · **Platforms:** none of its own; the files are read by FormPortal and FormPublisher on macOS, Windows, Linux and Android, over `raw.githubusercontent.com`
+**Current version:** v0.3.1 (from `VERSION`) · **Stack:** Python 3 standard library, JSON, GitHub Actions · **Platforms:** none of its own; the files are read by FormPortal and FormPublisher on macOS, Windows, Linux and Android, over `raw.githubusercontent.com`
 
 ## Status at a glance
 

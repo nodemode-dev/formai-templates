@@ -18,6 +18,7 @@ How changes reach main and how a version is released. The branch model and tag f
 | --- | --- | --- |
 | `.github/workflows/check.yml` (`check`) | Every pull request and every push to main | `python3 -I scripts/check.py` on Python 3.12, with read-only permissions, the report in the run summary ([[Checks]]) |
 | `.github/workflows/wiki.yml` (`wiki`) | A push to main that touches `.docs/wiki/`, or by hand | Publishes `.docs/wiki/` to the GitHub wiki |
+| `.github/workflows/tags.yml` (`tags`) | Every push to main, or by hand | Makes the missing version tags with `scripts/tag_versions.py`; the only job that may write is this one |
 
 ## Pull requests
 
@@ -30,7 +31,7 @@ formai-templates has no build and no binaries, so formcompiler and `formai-build
 1. Land the changes on main through pull requests.
 2. Write the version's section at the top of `CHANGELOG.md`: what was gathered, what was not and why, and any change to the index fields.
 3. The release commit, `chore(release): X.Y.Z`, is the last commit of its pull request. The v0.3.0 release commit (`git show --stat 615344f`) changed exactly two version sites: `VERSION` and `CHANGELOG.md`. Those are the only ones.
-4. After the merge, the owner tags main `vX.Y.Z`. A tag is never replaced: FormPublisher reads a pinned tag (`v0.2.0` today).
+4. After the merge, the `tags` workflow puts `vX.Y.Z` on the release commit. If GitHub refuses its push, the run fails and prints the command for the owner. A tag is never replaced: FormPublisher reads a pinned tag (`v0.2.0` today).
 
 formadaptor's `chore(family)` merges are not releases. They change `apps/`, `index.json` and the spec copy, which FormPortal reads from main at once, without moving `VERSION`.
 

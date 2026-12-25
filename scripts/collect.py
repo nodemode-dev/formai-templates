@@ -20,7 +20,8 @@ app.json, and from it each item says whether it opens on Android; a spec
 without the block leaves that out, as before.
 
 The copy is deterministic: a folder is stored as one .zip with sorted
-entries and fixed times, so the same inputs give the same bytes; hidden
+entries and fixed times, and a zip already in apps/ whose names and contents
+still match is kept as it is, whatever built it; hidden
 files (.gitkeep, .DS_Store) are left out of it. Files that
 are no longer in the source are removed. index.json is then written by
 scripts/build_index.py.
@@ -147,8 +148,23 @@ def folder_files(folder: Path) -> list[Path]:
     return sorted(files, key=lambda p: p.relative_to(folder).as_posix())
 
 
-def write_zip(folder: Path, dest: Path) -> None:
+def same_zip(folder: Path, old: Path) -> bool:
+    if not old.is_file():
+        return False
+    files = {p.relative_to(folder).as_posix(): p for p in folder_files(folder)}
+    try:
+        with zipfile.ZipFile(old) as archive:
+            return (sorted(archive.namelist()) == sorted(files)
+                    and all(archive.read(name) == path.read_bytes() for name, path in files.items()))
+    except zipfile.BadZipFile:
+        return False
+
+
+def write_zip(folder: Path, dest: Path, old: Path) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
+    if same_zip(folder, old):
+        shutil.copyfile(old, dest)
+        return
     with zipfile.ZipFile(dest, "w") as archive:
         for path in folder_files(folder):
             info = zipfile.ZipInfo(path.relative_to(folder).as_posix(), date_time=ZIP_TIME)
@@ -270,7 +286,7 @@ def collect_app(app: dict, checkout: Path, version: str, out: Path, android: dic
             target = dest / rel_store
             target.parent.mkdir(parents=True, exist_ok=True)
             if is_dir:
-                write_zip(item, target)
+                write_zip(item, target, ROOT / "apps" / app["id"] / rel_store)
             else:
                 shutil.copyfile(item, target)
             if target.stat().st_size > MAX_BYTES:

@@ -32,3 +32,6 @@ secrets; it must pass. `@nodemode-ai` or `@gbarnai` reviews and merges.
 - No secrets anywhere, and nothing fetched or run from outside the repository.
 - Every file keeps its app's licence and credits; nothing whose licence is unknown, or forbids redistribution or
   changes (NC, ND), is gathered.
+
+So that GitHub credits the work to you, read the organization's
+[contributing page](https://github.com/nodemode-dev/.github/blob/main/CONTRIBUTING.md) before you commit.

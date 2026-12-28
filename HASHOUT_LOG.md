@@ -26,9 +26,9 @@ The collector was run over a clone of each app at its newest published release, 
 ### .github/workflows/tags.yml · the version tags
 
 - refers-to: scripts/tag_versions.py :: missing, main; .github/workflows/tags.yml
-- logged: v0.3.1 · 2026-12-25
+- logged: v0.3.1 · 2026-12-25, changed 2026-12-28
 
-No version had a tag although FormPublisher reads `v0.2.0`. After each push to main the job tags every commit that changed `VERSION` to a number main has carried and that has no tag yet. It never forces a push, so a tag that exists stays. `v0.1.0` is not made: `VERSION` was added there, not changed, and that commit holds no files. Only this job has `contents: write`.
+No version had a tag although FormPublisher reads `v0.2.0`. After each push to main the job tags every commit of main itself that changed `VERSION` to a number without a tag; for a pull request that is its merge. It tagged the commit inside the pull request at first, and its first run failed on all four versions: GitHub refuses a tag that a workflow puts on any commit but the newest. Those four were pushed by hand, on the commits that run named. An older version without a tag is still printed as a command for a person, and the run fails so that somebody sees it. It never forces a push, so a tag that exists stays. `v0.1.0` is not made: `VERSION` was added there, not changed, and that commit holds no files. Only this job has `contents: write`.
 
 ### scripts/family.spec.json · kept as formadaptor wrote it
 

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Make the version tags that main lacks, v<VERSION> on the commit that changed VERSION.
+"""Make the version tags that main lacks, v<VERSION> on the commit that brought VERSION to main.
 
     python3 -I scripts/tag_versions.py [--dry-run]
 
-Run in a checkout of main with its whole history and its tags. A version counts
-once main itself has carried it. A tag that exists is never moved. Each new tag
+Run in a checkout of main with its whole history and its tags. For a pull request
+that commit is its merge, so it is main's newest when the workflow runs; GitHub
+lets a workflow tag no older one. A tag that exists is never moved. Each new tag
 is pushed to origin by itself. Standard library only.
 """
 
@@ -34,14 +35,13 @@ def version_at(commit: str) -> str | None:
 
 
 def missing() -> list[tuple[str, str]]:
-    carried = {version_at(c) for c in git("log", "--first-parent", "--format=%H", "HEAD", "--", "VERSION").split()}
     taken = set(git("tag", "--list", "v*").split())
-    changed = git("log", "--full-history", "--no-merges", "--topo-order", "--reverse", "--diff-filter=M",
+    changed = git("log", "--first-parent", "-m", "--reverse", "--diff-filter=M",
                   "--format=%H", "HEAD", "--", "VERSION").split()
     found = []
     for commit in changed:
         version = version_at(commit)
-        if version and version in carried and f"v{version}" not in taken:
+        if version and f"v{version}" not in taken:
             taken.add(f"v{version}")
             found.append((f"v{version}", commit))
     return found

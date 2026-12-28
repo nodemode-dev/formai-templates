@@ -3,7 +3,7 @@
   "name": "FormPDF",
   "repo": "formPDF",
   "licence": "Apache-2.0",
-  "version": "0.70.0",
+  "version": "0.74.1",
   "items": [
     {
       "file": "demos/alice-in-wonderland.pdf",

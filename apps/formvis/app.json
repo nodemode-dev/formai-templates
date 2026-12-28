@@ -3,13 +3,13 @@
   "name": "FormVis",
   "repo": "formvis",
   "licence": "Apache-2.0",
-  "version": "2.11.0",
+  "version": "2.17.1",
   "items": [
     {
       "file": "demos/design.zip",
       "kind": "demo",
       "name": "Design",
-      "description": "",
+      "description": "Photographs for a FormVis demo, not a project file.",
       "licence": "Pexels License",
       "credit": "Photographs by Pexels photographers, listed in CREDITS.md",
       "source": "frontend/public/demos/design"
@@ -18,7 +18,7 @@
       "file": "demos/paint.zip",
       "kind": "demo",
       "name": "Paint",
-      "description": "",
+      "description": "Photographs for a FormVis demo, not a project file.",
       "licence": "Pexels License",
       "credit": "Photographs by Pexels photographers, listed in CREDITS.md",
       "source": "frontend/public/demos/paint"
@@ -27,7 +27,7 @@
       "file": "demos/retouch.zip",
       "kind": "demo",
       "name": "Retouch",
-      "description": "",
+      "description": "Photographs for a FormVis demo, not a project file.",
       "licence": "Pexels License",
       "credit": "Photographs by Pexels photographers, listed in CREDITS.md",
       "source": "frontend/public/demos/retouch"

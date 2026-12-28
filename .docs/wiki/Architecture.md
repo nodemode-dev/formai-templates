@@ -43,7 +43,7 @@ raw.githubusercontent.com/nodemode-dev/formai-templates/v0.2.0/...        read b
 | `scripts/family.spec.json` | formadaptor's family spec, kept byte for byte as the last collection used it |
 | `.github/workflows/check.yml` | Runs `scripts/check.py` on pull requests and pushes to main |
 | `.github/workflows/wiki.yml` | Publishes `.docs/wiki/` to the GitHub wiki |
-| `VERSION` | The repository's version, `0.3.0` on this branch |
+| `VERSION` | The repository's version, `0.3.1` on this branch |
 | `CHANGELOG.md`, `HASHOUT_LOG.md` | What changed per version, and why decisions were made |
 | `README.md`, `CONTRIBUTING.md`, `LICENSES.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md` | The public documents |
 

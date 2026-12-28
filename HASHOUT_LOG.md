@@ -1,6 +1,34 @@
 # HASHOUT_LOG · formai-templates
 
-Why things are the way they are. Current version: 0.3.0. Last updated: 2026-12-14 (US Eastern).
+Why things are the way they are. Current version: 0.3.1. Last updated: 2026-12-25 (US Eastern).
+
+### scripts/collect.py · a zip whose contents did not change is kept
+
+- refers-to: scripts/collect.py :: same_zip, write_zip, collect_app
+- logged: v0.3.1 · 2026-12-25
+
+Deflate output depends on the compression library, so another machine rewrote zips whose files were the same. The zip in `apps/` is now kept when its names and contents match. No published hash changes.
+
+### sources.json · media-only demos
+
+- refers-to: sources.json :: description; scripts/collect.py :: collect_app
+- logged: v0.3.1 · 2026-12-25
+
+Some demos hold footage, pictures or sound and no project file. They are kept and say so; a pattern's `description` is used only when the app's metadata gives none. The text reached `index.json` with the collection of 2026-12-25. Whether to drop these demos is the owner's decision.
+
+### apps/, index.json · gathered without a spec on 2026-12-25
+
+- refers-to: scripts/collect.py :: release_version, main; scripts/family.spec.json
+- logged: v0.3.1 · 2026-12-25
+
+The collector was run over a clone of each app at its newest published release, versions given in a `releases.json`. No family spec was used: the one published then named older releases and would have put Android answers in the index that no release bears out. So no item carries an Android field and the spec copy is unchanged.
+
+### .github/workflows/tags.yml · the version tags
+
+- refers-to: scripts/tag_versions.py :: missing, main; .github/workflows/tags.yml
+- logged: v0.3.1 · 2026-12-25
+
+No version had a tag although FormPublisher reads `v0.2.0`. After each push to main the job tags every commit that changed `VERSION` to a number main has carried and that has no tag yet. It never forces a push, so a tag that exists stays. `v0.1.0` is not made: `VERSION` was added there, not changed, and that commit holds no files. Only this job has `contents: write`.
 
 ### scripts/family.spec.json · kept as formadaptor wrote it
 

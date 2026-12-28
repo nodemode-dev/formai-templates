@@ -2,43 +2,45 @@
 
 Every public Form app's templates and demos, gathered in one place, so that FormPortal can offer them per app as an
 optional download. Each file is a copy of what the app ships in its own repository at its newest release, under that
-app's own licence. FormSculpt's are not gathered for now. Each item also says whether it opens in the app's Android
-build, so FormPortal and the apps can show it ([Android](#android)).
+app's own licence. FormSculpt's are not gathered for now. Where the family spec says whether an app has an Android
+build, each item also says whether it opens there, so FormPortal and the apps can show it ([Android](#android)).
 
 ## What is here
 
-| App | Version | Templates | Demos | Size |
-| --- | --- | ---: | ---: | ---: |
-| FormAT | 0.32.0 | 0 | 3 | 745 KB |
-| FormCel | 0.48.0 | 9 | 1 | 9.0 MB |
-| FormChem | 0.16.0 | 11 | 0 | 75 KB |
-| FormCite | 0.18.0 | 51 | 0 | 1.2 MB |
-| FormCut | 2.20.2 | 0 | 4 | 72.4 MB |
-| FormDesign | 0.93.1 | 71 | 0 | 529 KB |
-| FormEncoder | 0.13.1 | 0 | 3 | 35.3 MB |
-| form.ext | 0.12.2 | 36 | 13 | 417 KB |
-| FormFabric | 0.31.0 | 0 | 4 | 1.7 MB |
-| FormLedger | 0.18.0 | 48 | 0 | 30 KB |
-| FormLit | 0.56.0 | 0 | 3 | 14.9 MB |
-| FormPDF | 0.66.0 | 0 | 3 | 2.4 MB |
-| FormPromo | 2.13.0 | 76 | 0 | 1.0 MB |
-| FormRef | 0.46.1 | 0 | 3 | 3.8 MB |
-| FormShot | 0.23.0 | 2 | 0 | 24 KB |
-| FormDeck | 0.46.3 | 0 | 2 | 2.6 MB |
-| FormSubstrate | 0.28.0 | 5 | 0 | 6 KB |
-| FormTxt | 0.38.0 | 0 | 3 | 62 KB |
-| FormVFX | 0.60.0 | 1 | 3 | 12.3 MB |
-| FormVis | 2.8.4 | 0 | 3 | 3.5 MB |
-| FormWav | 2.31.1 | 0 | 3 | 7.8 MB |
-| FormWeb | 0.36.0 | 50 | 8 | 14.2 MB |
-| **All 22 apps** | | **360** | **59** | **183.9 MB** |
+| App | Templates | Demos | Size |
+| --- | ---: | ---: | ---: |
+| FormAT | 0 | 3 | 745 KB |
+| FormCel | 9 | 1 | 9.0 MB |
+| FormChem | 11 | 0 | 75 KB |
+| FormCite | 51 | 0 | 1.2 MB |
+| FormCut | 0 | 4 | 72.4 MB |
+| FormDesign | 71 | 0 | 529 KB |
+| FormEncoder | 0 | 3 | 35.3 MB |
+| form.ext | 36 | 13 | 417 KB |
+| FormFabric | 0 | 4 | 1.7 MB |
+| FormLedger | 48 | 0 | 30 KB |
+| FormLit | 0 | 3 | 14.9 MB |
+| FormPDF | 0 | 3 | 2.4 MB |
+| FormPromo | 76 | 0 | 1.0 MB |
+| FormRef | 0 | 3 | 3.8 MB |
+| FormShot | 2 | 0 | 24 KB |
+| FormDeck | 0 | 2 | 2.6 MB |
+| FormSubstrate | 5 | 0 | 6 KB |
+| FormTxt | 0 | 3 | 62 KB |
+| FormVFX | 1 | 3 | 12.3 MB |
+| FormVis | 0 | 3 | 3.5 MB |
+| FormWav | 0 | 3 | 7.8 MB |
+| FormWeb | 50 | 8 | 14.2 MB |
+| **All 22 apps** | **360** | **59** | **183.9 MB** |
+
+The version each app's files were gathered at is in `index.json`.
 
 Some files hold many: FormCel's nine template files hold 90 workbook templates and its demo file three demos,
 FormChem's eleven template files hold 271 structures, and FormVFX's text animators file holds 169 presets.
 `python3 -I scripts/build_index.py --table` prints this table.
 
 Apps with no templates folder of their own are not listed; the CHANGELOG names them for each version. FormREC has
-one but its repository is private, so it is not gathered.
+one and is not gathered yet.
 
 ```text
 index.json                      every file, its size and SHA-256 (below)
@@ -102,7 +104,9 @@ Android build or the item needs a feature the app has on the desktop only. `andr
 or, for an item that opens, what does not work there (FormPromo's film export, say, or FormSubstrate's agent steps,
 which need Claude Code through Termux). FormPortal and the apps show the note beside the item. An app collected from
 a spec without the block has neither field, nor do its items: a reader then knows nothing about Android for it, and
-the index stays as it was before 0.3.0. Both fields leave `format_version` at 1.
+the index stays as it was before 0.3.0. Both fields leave `format_version` at 1. The files here now were gathered
+without a spec, from each app's newest release on 2026-12-25, so no item carries the fields yet; the next collection
+formadaptor proposes brings them.
 
 ## How a template gets here
 

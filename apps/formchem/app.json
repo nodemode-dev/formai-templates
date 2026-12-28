@@ -3,7 +3,7 @@
   "name": "FormChem",
   "repo": "formchem",
   "licence": "Apache-2.0",
-  "version": "0.16.0",
+  "version": "0.18.1",
   "items": [
     {
       "file": "templates/amino-acids.json",

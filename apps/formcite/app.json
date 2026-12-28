@@ -3,7 +3,7 @@
   "name": "FormCite",
   "repo": "formcite",
   "licence": "GPL-3.0-only",
-  "version": "0.18.0",
+  "version": "0.20.1",
   "items": [
     {
       "file": "templates/american-anthropological-association.csl",

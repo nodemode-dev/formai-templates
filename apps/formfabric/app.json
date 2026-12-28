@@ -3,7 +3,7 @@
   "name": "FormFabric",
   "repo": "formfabric",
   "licence": "Apache-2.0",
-  "version": "0.34.0",
+  "version": "0.67.2",
   "items": [
     {
       "file": "demos/dress.ffbrc",

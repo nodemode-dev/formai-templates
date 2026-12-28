@@ -3,13 +3,13 @@
   "name": "FormEncoder",
   "repo": "formencoder",
   "licence": "Apache-2.0",
-  "version": "0.15.1",
+  "version": "0.18.1",
   "items": [
     {
       "file": "demos/broadcast.zip",
       "kind": "demo",
       "name": "Broadcast",
-      "description": "",
+      "description": "Footage and sound for a FormEncoder demo, not a project file.",
       "licence": "Pexels License; public domain",
       "credit": "Footage by Pexels creators and public-domain sound, listed in CREDITS.md",
       "source": "frontend/public/demos/broadcast"
@@ -18,7 +18,7 @@
       "file": "demos/inspect.zip",
       "kind": "demo",
       "name": "Inspect",
-      "description": "",
+      "description": "Footage and sound for a FormEncoder demo, not a project file.",
       "licence": "Pexels License; public domain",
       "credit": "Footage by Pexels creators and public-domain sound, listed in CREDITS.md",
       "source": "frontend/public/demos/inspect"
@@ -27,7 +27,7 @@
       "file": "demos/queue.zip",
       "kind": "demo",
       "name": "Queue",
-      "description": "",
+      "description": "Footage and sound for a FormEncoder demo, not a project file.",
       "licence": "Pexels License; public domain",
       "credit": "Footage by Pexels creators and public-domain sound, listed in CREDITS.md",
       "source": "frontend/public/demos/queue"

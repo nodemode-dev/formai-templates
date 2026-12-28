@@ -27,7 +27,9 @@ main ──●──────────●──────────●
 
 ## Versions and tags
 
-Semver, written with dots: `VERSION` holds `0.3.0`, the tag is `v0.3.0`. Tags are `v` then three dot-separated integers, never underscores or hyphens. Tags live on `main` only and are never moved or replaced, because FormPublisher pins one (`v0.2.0`) and reads its files from it.
+Semver, written with dots: `VERSION` holds `0.3.1`, the tag is `v0.3.1`. Tags are `v` then three dot-separated integers, never underscores or hyphens. Tags live on `main` only and are never moved or replaced, because FormPublisher pins one (`v0.2.0`) and reads its files from it.
+
+`.github/workflows/tags.yml` makes them: after every push to `main` it runs `scripts/tag_versions.py`, which tags each commit that changed `VERSION` to a number `main` has carried and has no tag yet. GitHub can refuse such a push from a workflow when the tagged commit's workflow files differ from those on `main`; the run then fails and prints the command to run by hand.
 
 ## Wiki
 

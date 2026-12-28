@@ -1,0 +1,29 @@
+name: tags
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tags
+  cancel-in-progress: false
+
+jobs:
+  tag:
+    if: github.repository == 'nodemode-dev/formai-templates' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Tag the versions main lacks
+        run: |
+          set -o pipefail
+          python3 -I scripts/tag_versions.py | tee -a "$GITHUB_STEP_SUMMARY"

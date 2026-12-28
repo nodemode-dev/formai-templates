@@ -95,5 +95,14 @@
       "credit": "",
       "source": "backend/app/templates/native.json"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

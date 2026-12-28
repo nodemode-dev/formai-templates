@@ -591,5 +591,14 @@
       "source": "library/components/tube-travel",
       "preview": "previews/tube-travel.webp"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

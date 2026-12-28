@@ -644,5 +644,14 @@
       "credit": "",
       "source": "backend/app/templates/library/web/web-product-detail.json"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

@@ -437,5 +437,14 @@
       "credit": "Written for FormLedger by nodemode.ai",
       "source": "templates/wholesale-coffee.json"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

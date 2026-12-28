@@ -3,7 +3,7 @@
   "name": "FormRef",
   "repo": "formref",
   "licence": "Apache-2.0",
-  "version": "0.50.2",
+  "version": "0.51.0",
   "items": [
     {
       "file": "demos/colour.formref",
@@ -35,5 +35,14 @@
       "source": "frontend/public/demos/value/board.formref",
       "preview": "previews/value.webp"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

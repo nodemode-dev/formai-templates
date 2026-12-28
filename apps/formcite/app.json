@@ -464,5 +464,14 @@
       "credit": "Written for FormCite by nodemode.ai",
       "source": "templates/starters/thesis"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

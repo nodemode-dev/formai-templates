@@ -45,5 +45,14 @@
       "source": "assets/samples/tshirt-male.ffbrc",
       "preview": "previews/tshirt-male.webp"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

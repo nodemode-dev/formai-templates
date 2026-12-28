@@ -3,7 +3,7 @@
   "name": "FormEncoder",
   "repo": "formencoder",
   "licence": "Apache-2.0",
-  "version": "0.18.1",
+  "version": "0.19.1",
   "items": [
     {
       "file": "demos/broadcast.zip",
@@ -32,5 +32,14 @@
       "credit": "Footage by Pexels creators and public-domain sound, listed in CREDITS.md",
       "source": "frontend/public/demos/queue"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

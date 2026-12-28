@@ -3,7 +3,7 @@
   "name": "FormChem",
   "repo": "formchem",
   "licence": "Apache-2.0",
-  "version": "0.18.1",
+  "version": "0.19.0",
   "items": [
     {
       "file": "templates/amino-acids.json",
@@ -104,5 +104,14 @@
       "credit": "",
       "source": "backend/app/data/templates/sugars.json"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

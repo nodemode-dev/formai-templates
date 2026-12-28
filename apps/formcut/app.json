@@ -44,5 +44,14 @@
       "credit": "Footage and a picture by Pexels creators, listed in the README.md inside and in CREDITS.md",
       "source": "examples/demo"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

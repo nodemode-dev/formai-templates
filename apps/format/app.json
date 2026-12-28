@@ -32,5 +32,14 @@
       "credit": "Solar system figures and pictures from public-domain NASA sources, listed in CREDITS.md",
       "source": "backend/app/demos/solar-system"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

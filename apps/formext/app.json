@@ -446,5 +446,14 @@
       "credit": "",
       "source": "templates/formwav/panel"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

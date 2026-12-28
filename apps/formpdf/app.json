@@ -32,5 +32,14 @@
       "credit": "Public-domain texts and illustrations (Project Gutenberg, NASA), listed in CREDITS.md",
       "source": "frontend/public/demos/sign/telescope-loan-agreement.pdf"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }

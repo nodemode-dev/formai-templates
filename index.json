@@ -1,13 +1,22 @@
 {
   "format": "formai-templates",
   "format_version": 1,
-  "generated": "2026-12-25T07:28:10Z",
+  "generated": "2026-12-28T23:46:27Z",
   "apps": [
     {
       "id": "format",
       "name": "FormAT",
       "licence": "Apache-2.0",
       "version": "0.48.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "format/demos/harbour-ferries",
@@ -18,7 +27,8 @@
           "bytes": 38241,
           "sha256": "71908a0acf723b71b306c1d3a9e9dfdc63fdb342f2aeb9e446473af8f55068d5",
           "licence": "Apache-2.0",
-          "credit": "Solar system figures and pictures from public-domain NASA sources, listed in CREDITS.md"
+          "credit": "Solar system figures and pictures from public-domain NASA sources, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "format/demos/northern-light",
@@ -29,7 +39,8 @@
           "bytes": 8344,
           "sha256": "cc04d66b0df32f96aca4e4faddb18795288848e526df0f4c7456902d81b0eec9",
           "licence": "Apache-2.0",
-          "credit": "Solar system figures and pictures from public-domain NASA sources, listed in CREDITS.md"
+          "credit": "Solar system figures and pictures from public-domain NASA sources, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "format/demos/solar-system",
@@ -40,7 +51,8 @@
           "bytes": 698167,
           "sha256": "0f54bee3d9ce406aa40f97ad14463ac5227826bb3542a38d59261cc7706f7746",
           "licence": "Apache-2.0",
-          "credit": "Solar system figures and pictures from public-domain NASA sources, listed in CREDITS.md"
+          "credit": "Solar system figures and pictures from public-domain NASA sources, listed in CREDITS.md",
+          "android": true
         }
       ]
     },
@@ -49,6 +61,15 @@
       "name": "FormCel",
       "licence": "Apache-2.0",
       "version": "0.53.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formcel/templates/conformance",
@@ -59,7 +80,8 @@
           "bytes": 318847,
           "sha256": "addd3fceeedc09f4d8ede2bab592e8ffd6d806aa92a02aede08accc467e85dfe",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formcel/templates/formatcheck",
@@ -70,7 +92,8 @@
           "bytes": 25130,
           "sha256": "e17eab1929960e5ad0057944e351c0f1b8c22b2134dc6b36a9385128b7b5b8ea",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formcel/templates/formmd",
@@ -81,7 +104,8 @@
           "bytes": 447100,
           "sha256": "813fedf649b1a88f779dfb7fc811c7f04fe984f9a9eb495db9b028de9b7e92ba",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formcel/templates/gallery_data",
@@ -92,7 +116,8 @@
           "bytes": 1355952,
           "sha256": "4c2cccf2c3b6b8d109ad04500876346cdd1a2501f8f432963e123a1505f17ba1",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formcel/templates/gallery_finance",
@@ -103,7 +128,8 @@
           "bytes": 1910295,
           "sha256": "b61200de54d6f522966cbd9d724f5fb6a15d027e6e42b69199c5ea68afc292de",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formcel/templates/gallery_operations",
@@ -114,7 +140,8 @@
           "bytes": 1404587,
           "sha256": "2c70a6884af616a0e8fa4d4106061c5dbecf7b63af01fcb7fab34cf20da45679",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formcel/templates/gallery_personal",
@@ -125,7 +152,8 @@
           "bytes": 1439588,
           "sha256": "c88b9c68283d2b4d38262093a6925bfd6c88b14212e19fd8e9459245ee602624",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formcel/templates/gallery_sales",
@@ -136,7 +164,8 @@
           "bytes": 1510681,
           "sha256": "b897a3762b8b31186db13cdbf6d687b85ecb02b0c7665b9bd0a854a898dfe4b9",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formcel/templates/native",
@@ -147,7 +176,8 @@
           "bytes": 50869,
           "sha256": "3da90c31ecc80e52560c1fa17de40a1200c202de5001e0235cf8897809111074",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formcel/demos/demos",
@@ -158,7 +188,8 @@
           "bytes": 582154,
           "sha256": "60dbedb8e979d428035154af8cc1d92e8b16d5047965f21aa691d3a051d3a898",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         }
       ]
     },
@@ -166,7 +197,16 @@
       "id": "formchem",
       "name": "FormChem",
       "licence": "Apache-2.0",
-      "version": "0.18.1",
+      "version": "0.19.0",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formchem/templates/amino-acids",
@@ -177,7 +217,8 @@
           "bytes": 4895,
           "sha256": "662ab0e5892a66afa29a1a64537ec3318b181f6e2042be281f5d37f37e3e20a2",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formchem/templates/drugs",
@@ -188,7 +229,8 @@
           "bytes": 5791,
           "sha256": "bda524ef5f22b264dc51278ea624b4f2b37c06c4b06e2cdfb655fab10f93fa5e",
           "licence": "Apache-2.0; public domain (PubChem)",
-          "credit": "Morphine and codeine start from PubChem's 2D depiction coordinates (NCBI, public domain), as FormChem's NOTICE.md says"
+          "credit": "Morphine and codeine start from PubChem's 2D depiction coordinates (NCBI, public domain), as FormChem's NOTICE.md says",
+          "android": true
         },
         {
           "id": "formchem/templates/glassware",
@@ -199,7 +241,8 @@
           "bytes": 9005,
           "sha256": "79d9f61cbfcd1e2c98763c24620591e368a9c148e2dfbbed122aea88dbd6555e",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formchem/templates/heterocycles",
@@ -210,7 +253,8 @@
           "bytes": 9184,
           "sha256": "bb642a83961cefabd20d6aed071208e907ad62d448a42f2f16c5c5a27f7555f3",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formchem/templates/natural-products",
@@ -221,7 +265,8 @@
           "bytes": 4585,
           "sha256": "bf0e695d89495d687f33dc5b352c286ad02a64a4933b46b4d4a2b912229a7a91",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formchem/templates/nucleosides",
@@ -232,7 +277,8 @@
           "bytes": 3603,
           "sha256": "a3709665dca129a97f1dfd625c843000b198a10045c1c93789d653b35126885a",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formchem/templates/polycyclic-aromatics",
@@ -243,7 +289,8 @@
           "bytes": 2585,
           "sha256": "b3f88ed625e1796609df599c9c68595a483b1e1ea67a52bcf969c76f23901cf0",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formchem/templates/reagents-catalysts",
@@ -254,7 +301,8 @@
           "bytes": 5190,
           "sha256": "b337061def5ab980d78d40f1a5f7a4d0d1938e1d630ef846416a5128df48cfe3",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formchem/templates/solvents",
@@ -265,7 +313,8 @@
           "bytes": 3720,
           "sha256": "9bfa6870f02c80f56059f49736e90beed4c77629130d44a0a0b4bf2bf682b6e5",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formchem/templates/starters",
@@ -276,7 +325,8 @@
           "bytes": 10129,
           "sha256": "055422babb1b6ec336d6baa75392c68d5353294264026e1764b5e9c590d52708",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formchem/templates/sugars",
@@ -287,7 +337,8 @@
           "bytes": 16311,
           "sha256": "228a4782cf20d5c6c962179c952fab1cdc3c307a1d24821881cdf776d6e17b77",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         }
       ]
     },
@@ -296,6 +347,15 @@
       "name": "FormCite",
       "licence": "GPL-3.0-only",
       "version": "0.20.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formcite/templates/american-chemical-society",
@@ -306,7 +366,8 @@
           "bytes": 10783,
           "sha256": "6dac0308d4c0e2b462ef4c7607b970fda9be9a730784c93568e6e3cc8639bce6",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/american-institute-of-physics",
@@ -317,7 +378,8 @@
           "bytes": 5788,
           "sha256": "673dae8c6c921251e44fd9741728b98242d4c27f2d55ec8ba35369c1354c2c21",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/american-medical-association",
@@ -328,7 +390,8 @@
           "bytes": 11575,
           "sha256": "d70f843d93c2b1e8c59c0e26e2396bea4ed99fb4a1aac69b6dddc249a10fadf7",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/american-anthropological-association",
@@ -339,7 +402,8 @@
           "bytes": 12857,
           "sha256": "524cec048be724c25b11f8eda872af9eec50c59df83861908718ecdf9655c678",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/american-geophysical-union",
@@ -350,7 +414,8 @@
           "bytes": 24412,
           "sha256": "2c343e722c03bbda4722edbd234ca0ae21173a3f5088bf239145df433a9a59f7",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/american-physics-society",
@@ -361,7 +426,8 @@
           "bytes": 8034,
           "sha256": "cbe194ca976f7ca152b7e889dff8c261273754140ac6dafca47ce64eab6b54ba",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/american-society-for-microbiology",
@@ -372,7 +438,8 @@
           "bytes": 5965,
           "sha256": "a37b8889ae8ff151c72b9e67bc7ebff5629884f5976b7caddd4e4500d09ceba1",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/american-society-of-civil-engineers",
@@ -383,7 +450,8 @@
           "bytes": 7878,
           "sha256": "9789bde97128d0b5ece38a887c2be493cb3e732f04b39b8d73801d0ea99356f0",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/annual-reviews",
@@ -394,7 +462,8 @@
           "bytes": 8870,
           "sha256": "b600e89b2fabad493b74d4448c3eaa2eaf0770fceecf4e6df45fede788852c12",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/apa-6th-edition",
@@ -405,7 +474,8 @@
           "bytes": 58681,
           "sha256": "1de98b9a7c95e97551d6fd99a2f7f22fae20aca8df2e9544f68395f6b7d06eaa",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/apa",
@@ -416,7 +486,8 @@
           "bytes": 85817,
           "sha256": "3917def5fc951b104d64216c3373096042368b9704ba269ca83c14ebaba889fc",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/apa-annotated-bibliography",
@@ -427,7 +498,8 @@
           "bytes": 85487,
           "sha256": "c0c03ff2f9da4c2a5217596f39d8df38df54d6509d4859d6ed255e4443cfefd5",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/american-political-science-association",
@@ -438,7 +510,8 @@
           "bytes": 8159,
           "sha256": "ab2794dbdfcb4930044d03ee250d8fbb9a27c441b741b7b265c2b174008045a2",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/american-sociological-association",
@@ -449,7 +522,8 @@
           "bytes": 12848,
           "sha256": "da8f401c2af2c405a1b58836089a7fe287311207028dd569070ed3f035521f1f",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/association-for-computing-machinery",
@@ -460,7 +534,8 @@
           "bytes": 7611,
           "sha256": "085a33eac864b8a88cfcac2ff25929d038d82a5227b15bdd3b23309d1c418771",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/bmj",
@@ -471,7 +546,8 @@
           "bytes": 6486,
           "sha256": "ec0ca3cbe28c7bd7ef086492bd9e508ccd1cc124f1b94354ff9bcc8b60221ccc",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/book-project",
@@ -482,7 +558,8 @@
           "bytes": 5061,
           "sha256": "de2220583f8d4289acd42a61820bd183d66e5f37529b0e47c06afbea4622896a",
           "licence": "GPL-3.0-only",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         },
         {
           "id": "formcite/templates/cambridge-university-press-author-date",
@@ -493,7 +570,8 @@
           "bytes": 18070,
           "sha256": "9f41ac6ef36ce09174ac41e221b141deb3f27ef48f367cecf97c9db4ec7f05cc",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/cell",
@@ -504,7 +582,8 @@
           "bytes": 5449,
           "sha256": "2b51943c53a9d721dcac20e1657185ce19d368f281c4f3d3e0606fa9cbf68297",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/chicago-author-date",
@@ -515,7 +594,8 @@
           "bytes": 167761,
           "sha256": "002fade78d7e4fe9d42936a16b43a8066b097013f6255df40b1bfba6631eff9b",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/chicago-notes-bibliography",
@@ -526,7 +606,8 @@
           "bytes": 242663,
           "sha256": "4b6be4bceaf8f3c31b49331c9f9e38c977f666d6ab80e19a2ac8482c7511abeb",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/harvard-cite-them-right",
@@ -537,7 +618,8 @@
           "bytes": 10569,
           "sha256": "0ca3d2c7c881cd98cdd81098b5349f5921edf430498aa9a5a41918621cf7cc45",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/conference-talk",
@@ -548,7 +630,8 @@
           "bytes": 4905,
           "sha256": "a69ccedf67f14db02de11fc4768bdb72d1e34ef62668470d85744d0a94dc46de",
           "licence": "GPL-3.0-only",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         },
         {
           "id": "formcite/templates/course",
@@ -559,7 +642,8 @@
           "bytes": 5332,
           "sha256": "75ca3eb74023ee9807f4a98527d621991cdd6d321c358d6e5fcf254934b840d2",
           "licence": "GPL-3.0-only",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         },
         {
           "id": "formcite/templates/din-1505-2",
@@ -570,7 +654,8 @@
           "bytes": 18230,
           "sha256": "d662f562ef397cc2eee8e8f61edf0ecf90b1bdeb52551d08db34356d41a2b61d",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/elsevier-harvard",
@@ -581,7 +666,8 @@
           "bytes": 8102,
           "sha256": "71e5cbd5906f4c1a03f0772a3d8b014ac06fe3f87a848397b94c66139003568c",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/elsevier-with-titles",
@@ -592,7 +678,8 @@
           "bytes": 5260,
           "sha256": "392ae4204ad19d6538437492889c899bede1f5935ef58c3ab0beebb247d16dd4",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/elsevier-vancouver",
@@ -603,7 +690,8 @@
           "bytes": 5802,
           "sha256": "005e915c3419eb2b84eb2b31bffc411dce3890619d3fd0ed23ac6591ac128335",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/formcite-plain-author-date",
@@ -614,7 +702,8 @@
           "bytes": 2043,
           "sha256": "906c8e1f75c566100d13569b5a4e2eca2a95087068f4cdd3281ea0ddb467dd15",
           "licence": "Apache-2.0",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         },
         {
           "id": "formcite/templates/frontiers",
@@ -625,7 +714,8 @@
           "bytes": 6050,
           "sha256": "84880864ece6e2088adbfe52f794991670dd2c7f8560b9b8b8a33dfae5c8f092",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/grant",
@@ -636,7 +726,8 @@
           "bytes": 5181,
           "sha256": "ef79fac1bd5c0f11d7bba5b3505099b5aa5c7f768dfb3c9d08476bf008fea55e",
           "licence": "GPL-3.0-only",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         },
         {
           "id": "formcite/templates/ieee",
@@ -647,7 +738,8 @@
           "bytes": 17587,
           "sha256": "b4c7619fc16c45a31e4cc3271eab94ffe83192d3b4c7fc729470a3b459448de3",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/institute-of-physics-numeric",
@@ -658,7 +750,8 @@
           "bytes": 4570,
           "sha256": "a957e3320fc0e777c32974f54ff4df8f2239191a2c6fd93bdf7c76d31f32066e",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/iso690-author-date-en",
@@ -669,7 +762,8 @@
           "bytes": 22736,
           "sha256": "e7b28ecc92cfa2993a7b6bc3fd29c1c3c780ae3d38088cb003d6fe83022eb8e6",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/journal-article",
@@ -680,7 +774,8 @@
           "bytes": 5068,
           "sha256": "1987b914482039a150dd14940fc88f452ab02ac1e54e5d02867965343f18de78",
           "licence": "GPL-3.0-only",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         },
         {
           "id": "formcite/templates/lab-group",
@@ -691,7 +786,8 @@
           "bytes": 5079,
           "sha256": "40ccfa9198e65437fb65535ef60c6675512e9d1b7218262f927116ee3f47ff00",
           "licence": "GPL-3.0-only",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         },
         {
           "id": "formcite/templates/modern-language-association",
@@ -702,7 +798,8 @@
           "bytes": 44381,
           "sha256": "e1432698ef28938d044b06bd45ddcc57d6b974cec25f71007075646a11f99484",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/multidisciplinary-digital-publishing-institute",
@@ -713,7 +810,8 @@
           "bytes": 9534,
           "sha256": "0ec985237c03bf6b1789230e6a6dacd96d143f9085323a359a81fb97bbac8bd8",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/nature",
@@ -724,7 +822,8 @@
           "bytes": 6444,
           "sha256": "15b1272a3c360168e0b51ab9257534b08ced67190ed57be7a1c32cea8fc87be8",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/policy-brief",
@@ -735,7 +834,8 @@
           "bytes": 4971,
           "sha256": "663807ba32a35e8127721d0d72ce0661be768c72ccd0140564f57524bd4830f9",
           "licence": "GPL-3.0-only",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         },
         {
           "id": "formcite/templates/plos",
@@ -746,7 +846,8 @@
           "bytes": 10357,
           "sha256": "9e4e46b754097ccc48377aeeeccf28e1d58c3fac169a46cbc7ef8a5fad97c35f",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/royal-society-of-chemistry",
@@ -757,7 +858,8 @@
           "bytes": 8668,
           "sha256": "08078b7df00369958a44226d70d4e57e164dae29c7f2e978171f07a5c2849c93",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/science",
@@ -768,7 +870,8 @@
           "bytes": 7926,
           "sha256": "90b515c57773a7d926ae596561a289710875cbb2ba5f5d857c62f39c63e1930e",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/springer-basic-author-date",
@@ -779,7 +882,8 @@
           "bytes": 9797,
           "sha256": "4d531a58f1c8a3ab3d6c7543ff5efe552d0e385e1d4fff50b476c4d4051eab38",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/springer-basic-brackets",
@@ -790,7 +894,8 @@
           "bytes": 8296,
           "sha256": "2f39b2c93cf7a90cb41c72a2945700c4d227ad233682d7fe843c77364a11ba82",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/springer-lecture-notes-in-computer-science",
@@ -801,7 +906,8 @@
           "bytes": 5999,
           "sha256": "2a39373f13af4ec0f5d5c1986e91c3312e1a5480457fef2604c7495fefd01d84",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/systematic-review",
@@ -812,7 +918,8 @@
           "bytes": 5263,
           "sha256": "71e5d68594eb3e4fb3a007eef5e012ce7568fb8a1a26521120662ae210f3c534",
           "licence": "GPL-3.0-only",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         },
         {
           "id": "formcite/templates/taylor-and-francis-chicago-author-date",
@@ -823,7 +930,8 @@
           "bytes": 168387,
           "sha256": "244a0059f67da81036f76f1fd0fc83ca674e38938db1b5f44327d9835017cb74",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/teaching-portfolio",
@@ -834,7 +942,8 @@
           "bytes": 4856,
           "sha256": "361e1b06d795baeeca12652d109864cb0bc5f7fca9bd1cea16b5bb150e3e7558",
           "licence": "GPL-3.0-only",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         },
         {
           "id": "formcite/templates/the-lancet",
@@ -845,7 +954,8 @@
           "bytes": 6410,
           "sha256": "327b4f4b08765ddc05a68cbaa1fe898442da9f0e669b0eae279cd75f631c412b",
           "licence": "CC-BY-SA-3.0",
-          "credit": "Citation Style Language project, unmodified, see CREDITS.md"
+          "credit": "Citation Style Language project, unmodified, see CREDITS.md",
+          "android": true
         },
         {
           "id": "formcite/templates/thesis",
@@ -856,7 +966,8 @@
           "bytes": 5304,
           "sha256": "3086ec0b324f12749071476d4edb1a7aa2363c4e4fad8db5c8ff87b4728c909c",
           "licence": "GPL-3.0-only",
-          "credit": "Written for FormCite by nodemode.ai"
+          "credit": "Written for FormCite by nodemode.ai",
+          "android": true
         }
       ]
     },
@@ -865,6 +976,15 @@
       "name": "FormCut",
       "licence": "Apache-2.0",
       "version": "2.38.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formcut/demos/deliver",
@@ -876,6 +996,7 @@
           "sha256": "a6e94b2bc5f35a5befa321755ddc7b0919f8d5fffe898ec1a702c1577069efff",
           "licence": "Pexels License; CC0-1.0",
           "credit": "Footage by Pexels creators and music in the public domain, listed in CREDITS.md",
+          "android": true,
           "preview": "apps/formcut/previews/deliver.jpg",
           "preview_sha256": "f709d2784c33efe41b2b50d8d33bcae66253a0faca46cca227e89df79ea3adc1"
         },
@@ -888,7 +1009,8 @@
           "bytes": 14840229,
           "sha256": "4cf2c8ec7c51c2e985a47f3923574246cea0c937ad8aaf3f10460bc82c44d533",
           "licence": "Pexels License",
-          "credit": "Footage and a picture by Pexels creators, listed in the README.md inside and in CREDITS.md"
+          "credit": "Footage and a picture by Pexels creators, listed in the README.md inside and in CREDITS.md",
+          "android": true
         },
         {
           "id": "formcut/demos/edit",
@@ -900,6 +1022,7 @@
           "sha256": "cedb70d538d3f6cbf634bfbdf945cfac0321798b34302d796feab2c5e14cb005",
           "licence": "Pexels License; CC0-1.0",
           "credit": "Footage by Pexels creators and music in the public domain, listed in CREDITS.md",
+          "android": true,
           "preview": "apps/formcut/previews/edit.jpg",
           "preview_sha256": "133c39bfcd1ca9378f9320b4b9b410e8ad74f8ba38e3f596c5d129b16638acf0"
         },
@@ -913,6 +1036,7 @@
           "sha256": "b55a204b23062cf7b75bc6be2fc03e69cd8ac9dfb2a1cdfb7d968ea22aa9b270",
           "licence": "Pexels License; CC0-1.0",
           "credit": "Footage by Pexels creators and music in the public domain, listed in CREDITS.md",
+          "android": true,
           "preview": "apps/formcut/previews/grade.jpg",
           "preview_sha256": "7751687ea0182c24bf0f2b15d6809ecfb850ab7b05feeff2efd29c62f971ae16"
         }
@@ -923,6 +1047,15 @@
       "name": "FormDesign",
       "licence": "Apache-2.0",
       "version": "0.99.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formdesign/templates/report-annual-review",
@@ -933,7 +1066,8 @@
           "bytes": 6987,
           "sha256": "04bf88f47db24ed779dfb8f7bfbdd700788b486cb3c613f8a10e169b1d44a831",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/magazine-back-page-column",
@@ -944,7 +1078,8 @@
           "bytes": 5317,
           "sha256": "92559d207cfe00ca6b3d251cd49864ba1a2692f0bb049925d5a351adafb84a31",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/print-brochure-bifold",
@@ -955,7 +1090,8 @@
           "bytes": 9100,
           "sha256": "02a5ea37dd4ad918b88e9080671da5816d997e49e8804da0f60e5bc7299d18af",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/web-blog-journal",
@@ -966,7 +1102,8 @@
           "bytes": 9024,
           "sha256": "d9bea52887903b4de2bdbd77579d9f0a747277aeb919fe0835e67ebc899ccf73",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/stationery-business-card",
@@ -977,7 +1114,8 @@
           "bytes": 1821,
           "sha256": "b5e4d7de3e3685098f1e95f64c848e4bc6713ca750ef2292b48ae5603c8c35d6",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/report-business-proposal",
@@ -988,7 +1126,8 @@
           "bytes": 17039,
           "sha256": "b36cc9b39609bc5861695f2d4239698c238901de3d9920d3103d55fdd133dff0",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/print-menu-cafe-board",
@@ -999,7 +1138,8 @@
           "bytes": 9913,
           "sha256": "b8052a724f0f5d07645e0d528032ea5b6ccd888d3a90deb199e9f231df393251",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/report-case-study",
@@ -1010,7 +1150,8 @@
           "bytes": 8879,
           "sha256": "4281b4441010d70c9700098183f4cb6ed42bedec9f03324c69ee29d9073aa325",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/stationery-certificate",
@@ -1021,7 +1162,8 @@
           "bytes": 7098,
           "sha256": "3627b7f9bb1cb041cb9d31e12bdf70b5ad242dc9f2271fc6e21bd79271769e80",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/newsletter-community-bulletin",
@@ -1032,7 +1174,8 @@
           "bytes": 11469,
           "sha256": "f57cd145c0069774770389dd4d313da5b0feef6e627d116ee2b2b971854c497f",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/newsletter-company-quarterly",
@@ -1043,7 +1186,8 @@
           "bytes": 15427,
           "sha256": "da6847e8e4ca3544b8e307413de61a528499e493f0c1bdc7a184e117dc277511",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/web-event-conference",
@@ -1054,7 +1198,8 @@
           "bytes": 13137,
           "sha256": "6c4057d13ca61392bb5e16fde887a8543d349370359416e6a60a05e539ce22f7",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/presentation-keynote-dark",
@@ -1065,7 +1210,8 @@
           "bytes": 9143,
           "sha256": "3a82ea6f64dfb461af52195afa7343f43b21cd6601052789a8c499bf0b5360a9",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/magazine-contents-grid",
@@ -1076,7 +1222,8 @@
           "bytes": 8060,
           "sha256": "4730b9ad48d3f6d2b7c8a5dc7f6ec771da6a525155339083960202bb3f35352a",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/book-cookbook-spread",
@@ -1087,7 +1234,8 @@
           "bytes": 6369,
           "sha256": "e1420586c8d2c62d3c513936e212ca384caab83f330016b0ad448d25ff477172",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/magazine-cover-bold",
@@ -1098,7 +1246,8 @@
           "bytes": 6202,
           "sha256": "a4c49da5cdb8bfdf8f3e457ca59cb5fc19a86eedfcfa34386a424c94822c857d",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/magazine-reviews-culture",
@@ -1109,7 +1258,8 @@
           "bytes": 8012,
           "sha256": "2b399a14bcc1fc1247a2879b2dc1c7075b16432083f01177e413da1dd6a9e6a4",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/magazine-department-news",
@@ -1120,7 +1270,8 @@
           "bytes": 7752,
           "sha256": "71651cb883b3be22fc80ffd73a6d5240d103a7aecf05217d27ddca12fb175d82",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/web-docs-reference",
@@ -1131,7 +1282,8 @@
           "bytes": 8177,
           "sha256": "9e642d6423aef6734e90c43e1b7bb009b5b92fdd147b5020b5e5cdcf28be624e",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/web-email-digest",
@@ -1142,7 +1294,8 @@
           "bytes": 6178,
           "sha256": "5e7347add923e25041f867ba3295f94775f5d355e92569bc8f8308584d5593df",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-event-announcement",
@@ -1153,7 +1306,8 @@
           "bytes": 3746,
           "sha256": "ccedf215f0a0382fd0f02cffa332edcfc13441d88d0c5310a662a7bf14c26559",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/print-poster-event-type",
@@ -1164,7 +1318,8 @@
           "bytes": 3853,
           "sha256": "ac151803842a1cec5ea397efe9590c4049813e5a74f9bded6874cc81067b23aa",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/stationery-event-ticket",
@@ -1175,7 +1330,8 @@
           "bytes": 9182,
           "sha256": "fee7e702b669c92b71f767f348e5e2a3ad33c8ad3f4c60d1bb9c049ebb241b35",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/report-one-pager-summary",
@@ -1186,7 +1342,8 @@
           "bytes": 6674,
           "sha256": "8f95d8c57944e2df0e3556f961e024829e843542dcd7bc9825b28473028427e7",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/print-poster-exhibition-swiss",
@@ -1197,7 +1354,8 @@
           "bytes": 2997,
           "sha256": "ffb70bf158fe3842c8d02ae17265f8332830852a3e1367eecb99905647e1dd6c",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/magazine-feature-spread",
@@ -1208,7 +1366,8 @@
           "bytes": 2556,
           "sha256": "49d1a43956c2efbc664d14cc51a3a7cfe4a52cb07f149e67b398de7efc108867",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/stationery-gift-voucher",
@@ -1219,7 +1378,8 @@
           "bytes": 4339,
           "sha256": "c5ae5c50e99f4b38c6c84710238f8fb1cd451622d113733a12e90498e9761b97",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/print-poster-gig",
@@ -1230,7 +1390,8 @@
           "bytes": 3971,
           "sha256": "7f1d4ec7225f61c3fedb4bc4c88a3ad817ad02ee8916b34d73662f578873710e",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/magazine-interview-spread",
@@ -1241,7 +1402,8 @@
           "bytes": 7507,
           "sha256": "4edeebf836138f061afba4e640f2ba47c37db40c15e8aa4ea8e34f69bb5c041e",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/stationery-invitation",
@@ -1252,7 +1414,8 @@
           "bytes": 3799,
           "sha256": "1485d3259dce333ada7cf0c9760bc3c14cc0db66e3675759cc11fad3f6731989",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/stationery-invoice",
@@ -1263,7 +1426,8 @@
           "bytes": 11008,
           "sha256": "01bb37bec140c3ff0f3eb709ef7f82b0c3186784bc707cf2afd30fc8a7749970",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/web-landing-studio",
@@ -1274,7 +1438,8 @@
           "bytes": 5236,
           "sha256": "83dc6031fd08b272393f085d08f49a87502f2b79892fa84749f5c47d1dce2990",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-banner-leaderboard",
@@ -1285,7 +1450,8 @@
           "bytes": 1813,
           "sha256": "c3f285a853e039d730eb65e6bfaa06efda09dff7370c202ed6779888b11e5693",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/stationery-letterhead",
@@ -1296,7 +1462,8 @@
           "bytes": 5375,
           "sha256": "31dea3a24dd49df451c05db505946b959fd5fcdaee2865b0cb81154452067b90",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-link-landscape",
@@ -1307,7 +1474,8 @@
           "bytes": 2419,
           "sha256": "dca54022a77b0a38361a507a00731f180fd52999aea36066b3d98a746b01ddba",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/print-flyer-local-business",
@@ -1318,7 +1486,8 @@
           "bytes": 5368,
           "sha256": "af8a0a2553736d023c113b670d6c614766611934868340a61b555f1eb925a0d0",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/magazine-longread-swiss",
@@ -1329,7 +1498,8 @@
           "bytes": 9627,
           "sha256": "193a57182c022be92003582d4e89d6e3e0b8f842c49676381b8b06062903e485",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/web-article-longread",
@@ -1340,7 +1510,8 @@
           "bytes": 4984,
           "sha256": "57e4cefd161c460366a2a8d00b27555fe0a7b0c57efd067e4d01ec7da869aa2a",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/presentation-lookbook",
@@ -1351,7 +1522,8 @@
           "bytes": 8984,
           "sha256": "406d3b30c37dfa9b4ac91129a9a831c0622eb35945e90ac020e40f136dfd8bd2",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-print-magazine-page",
@@ -1362,7 +1534,8 @@
           "bytes": 2855,
           "sha256": "c6c0bd4005aa6be4230772132461e5fd92a8a4847f87e0451a6f135e0f50b605",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-banner-medium-rectangle",
@@ -1373,7 +1546,8 @@
           "bytes": 1766,
           "sha256": "af5a2d8e9328bb68f730c63396f78415286417ea4457d00fd1a8b5bd82365ba9",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-banner-mobile",
@@ -1384,7 +1558,8 @@
           "bytes": 1538,
           "sha256": "5743a2e3ec5923843fc870d76fc4d3c48f5cad92fffdf0c0e9cd33f14f95be29",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/book-nonfiction-chapter",
@@ -1395,7 +1570,8 @@
           "bytes": 11705,
           "sha256": "0ae6984cd47f77a5ff2ef4488ca5a0557a91773be4c4501077c8bc28cae40fa4",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/newsletter-nonprofit-four-page",
@@ -1406,7 +1582,8 @@
           "bytes": 18440,
           "sha256": "fda0a77aceb14af6a15cf0e242cee89c3e75e91defa7c12bc895648138811880",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/book-novel-interior",
@@ -1417,7 +1594,8 @@
           "bytes": 10273,
           "sha256": "a3ff4421af48dac2409b684e7b4dbcd5c60dc5ead278c3a36a377e69ea5a9fe6",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/magazine-photo-essay",
@@ -1428,7 +1606,8 @@
           "bytes": 4663,
           "sha256": "d1c546351e109423460a5e49627eee335bf98465ef0c417a5fc3a1f86e6544ee",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/book-photo-monograph",
@@ -1439,7 +1618,8 @@
           "bytes": 4047,
           "sha256": "5041e48c10356cfe99a0d3ed2edc69d7ce18dc3139256dbd6e66be1493c0d0ed",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/book-picture-book",
@@ -1450,7 +1630,8 @@
           "bytes": 4099,
           "sha256": "55f0557dbefe352be409b7492979805cd95930651a03672d7500f6f536afbbc8",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/presentation-pitch-deck",
@@ -1461,7 +1642,8 @@
           "bytes": 15094,
           "sha256": "cac00ff947733ac638ea9518841e965e2f0601478ebe3f1806ab3d341a1fb7aa",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/book-poetry-chapbook",
@@ -1472,7 +1654,8 @@
           "bytes": 5342,
           "sha256": "11337729d499751cfc566a83c960baaffa0befe994982565d422ee1e981fd49c",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/web-portfolio-grid",
@@ -1483,7 +1666,8 @@
           "bytes": 7649,
           "sha256": "723281693a3f9fee8b4baaeeed73402bf6bdb9d2bfc528c6fdbc0717699f1072",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/print-postcard",
@@ -1494,7 +1678,8 @@
           "bytes": 4486,
           "sha256": "f60935e950309c9effb7784b7bfcdacb2664bb5ec61f8b6a93583a387470c569",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/web-press-release",
@@ -1505,7 +1690,8 @@
           "bytes": 9658,
           "sha256": "e7b9453ccca27aa9905acd7797ee8390568fb0556658d2dce791e0865877ead8",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/print-catalog-product-page",
@@ -1516,7 +1702,8 @@
           "bytes": 6817,
           "sha256": "6f8fc1555d82d42a172f5dc7e8dfbf8499be3bfc57204eceb57eef11e3b152cc",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/web-product-detail",
@@ -1527,7 +1714,8 @@
           "bytes": 9849,
           "sha256": "589482de4bc475b23909be772fca274bb234667a5413a1effe3fa6dc9797f41e",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/presentation-quarterly-review",
@@ -1538,7 +1726,8 @@
           "bytes": 18730,
           "sha256": "3bd597b50b2c28b3816e248b5955f5cbf9597cc54a8cbba1a9c4d2fe88d8780d",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/report-research-brief",
@@ -1549,7 +1738,8 @@
           "bytes": 11677,
           "sha256": "5c4add375d745b0651f08b48b6d75203b19089ab862c7002c2bac4d479bba646",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/print-menu-restaurant",
@@ -1560,7 +1750,8 @@
           "bytes": 8861,
           "sha256": "2dbd3686ef5c76f9f55f448934af0b5239c0c8b1e62ef736a01f060b7c0e8654",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/stationery-resume",
@@ -1571,7 +1762,8 @@
           "bytes": 6836,
           "sha256": "e3e013c7d5e25dd6bd1b7baffcbc10c34685bb65bab0704e05b95601523f0901",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-sale-promo",
@@ -1582,7 +1774,8 @@
           "bytes": 2751,
           "sha256": "4c3299f43c30ffa8fb75645e7e539c10e850eb7b5ec708f74fe73efbeacb2cbd",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/newsletter-school-term",
@@ -1593,7 +1786,8 @@
           "bytes": 17133,
           "sha256": "77bc6a3ad4a15d7d26cf71f91511fe62e11beabd6788d38cade5eac6affb6ac0",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-social-portrait-product",
@@ -1604,7 +1798,8 @@
           "bytes": 3078,
           "sha256": "6c014a505bcb371529fc99a1dd93b5076103b67a129aa2453024e5567ee730ea",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-social-square-bold",
@@ -1615,7 +1810,8 @@
           "bytes": 1684,
           "sha256": "2b01c64424f29da7d6e978ad7fc1d38226703be61030f1a0cd53b93b9c10b7fe",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-social-square-minimal",
@@ -1626,7 +1822,8 @@
           "bytes": 2358,
           "sha256": "464bc902342f6df93c60e4ac6770f1585ee3f17f40207d2c388b07156a152407",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-story-stacked",
@@ -1637,7 +1834,8 @@
           "bytes": 2869,
           "sha256": "f9386950ced78872b3efa9791e690b27e5b6afc22b450a3975b5507cb476de21",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/newsletter-studio-update",
@@ -1648,7 +1846,8 @@
           "bytes": 6013,
           "sha256": "b0347f9cbb8e87423691612663429cd20b99dc4e2346d50f02d2b9702d5281be",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/report-infographic-tall",
@@ -1659,7 +1858,8 @@
           "bytes": 10206,
           "sha256": "216d416530a58005ae5f1e29a569f5677dfbec5d99443da94bae27b0e004b4f1",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/print-brochure-trifold",
@@ -1670,7 +1870,8 @@
           "bytes": 12437,
           "sha256": "6033326fdd591254c0f592ed53d659a5a261192c4dc17c8657c721ff20375570",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/report-white-paper",
@@ -1681,7 +1882,8 @@
           "bytes": 9428,
           "sha256": "382b7ffcd6cee26463cffc562ad3d0b022186699b4b717a1f30ecc8297a925d6",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/ad-banner-skyscraper",
@@ -1692,7 +1894,8 @@
           "bytes": 1940,
           "sha256": "a32b9d326dcce59a5e16d0a295e62484f1b50b5ace3003cb3aa0dfd060149695",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formdesign/templates/presentation-workshop-steps",
@@ -1703,7 +1906,8 @@
           "bytes": 16585,
           "sha256": "1e13cd756a9ba342cf38f5d2c84d0671be1f11b2029b04d1bc1f8640fbf3ed65",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         }
       ]
     },
@@ -1711,7 +1915,16 @@
       "id": "formencoder",
       "name": "FormEncoder",
       "licence": "Apache-2.0",
-      "version": "0.18.1",
+      "version": "0.19.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formencoder/demos/broadcast",
@@ -1722,7 +1935,8 @@
           "bytes": 4881285,
           "sha256": "5dbce1bd95f202cdd0a6e68be0e3a3773836d0ae3f26ea7aa4cee28471b30852",
           "licence": "Pexels License; public domain",
-          "credit": "Footage by Pexels creators and public-domain sound, listed in CREDITS.md"
+          "credit": "Footage by Pexels creators and public-domain sound, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formencoder/demos/inspect",
@@ -1733,7 +1947,8 @@
           "bytes": 12477110,
           "sha256": "a61eb418ad7d4adbe29ed88b4e4a6d6a126bf357e8ad983fd3d2345d337b4add",
           "licence": "Pexels License; public domain",
-          "credit": "Footage by Pexels creators and public-domain sound, listed in CREDITS.md"
+          "credit": "Footage by Pexels creators and public-domain sound, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formencoder/demos/queue",
@@ -1744,7 +1959,8 @@
           "bytes": 17905646,
           "sha256": "21f97ea9d392b8a06d58643176efc74eaa033ed01aec4142e10c190b76d45973",
           "licence": "Pexels License; public domain",
-          "credit": "Footage by Pexels creators and public-domain sound, listed in CREDITS.md"
+          "credit": "Footage by Pexels creators and public-domain sound, listed in CREDITS.md",
+          "android": true
         }
       ]
     },
@@ -1753,6 +1969,15 @@
       "name": "form.ext",
       "licence": "GPL-3.0",
       "version": "0.16.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formext/templates/formdeck-command",
@@ -1763,7 +1988,8 @@
           "bytes": 5274,
           "sha256": "627ea20dc736cb2bb7fc906c5ceddae3a4b847209cd953db42c7ab917487dd63",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formmcp-panel",
@@ -1774,7 +2000,8 @@
           "bytes": 6062,
           "sha256": "44a14dab4cf5e8711e61f17bc7231312cf93ebd0649eda94e6c2c72007a40ce9",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formcut-panel-commands",
@@ -1785,7 +2012,8 @@
           "bytes": 6336,
           "sha256": "82a0fab4c96fd87c5afe01879fa05723b0f22bed23f3e7d6e5fe8c80c3a2846e",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formtray-panel",
@@ -1796,7 +2024,8 @@
           "bytes": 6181,
           "sha256": "c1ac1995db94c3c8938a6af11521aba33e7fe6fd5d12f252bf8059b2e17f9fd7",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formmd-command",
@@ -1807,7 +2036,8 @@
           "bytes": 5299,
           "sha256": "46584298d8e1f845ab5f405b331f058b5b4550a13489e7cbf63ff6c6b134c5ff",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formdeck-panel-commands",
@@ -1818,7 +2048,8 @@
           "bytes": 5996,
           "sha256": "bb3e59003ab8b81372918de6254c875a516f937cbb24fdc2cd7450e8abef82e1",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formvfx-command",
@@ -1829,7 +2060,8 @@
           "bytes": 5335,
           "sha256": "3536d24c9fd93d39cf591f7e7e39e0afd27019493234fc041fda786823a1fa42",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formskills-command",
@@ -1840,7 +2072,8 @@
           "bytes": 5350,
           "sha256": "eb905616c24d49ad05fd0fd3ec325cb41fffbccc14b5898f01a9ac4c3f53e6d4",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formvis-panel-commands",
@@ -1851,7 +2084,8 @@
           "bytes": 5948,
           "sha256": "d11e7d494b1b65591188eff39cb70a01fe59c92cae856237f9c17794326c0106",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formtray-panel-commands",
@@ -1862,7 +2096,8 @@
           "bytes": 6048,
           "sha256": "f336d8975460f694349180d8d701e0406f7c711d726981c6c91c700d328d323d",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formmd-panel",
@@ -1873,7 +2108,8 @@
           "bytes": 5769,
           "sha256": "7fbf498972db45912ca8f52ad3c552f3cdce5d5000d86dc25bc39842019365ea",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formlit-command",
@@ -1884,7 +2120,8 @@
           "bytes": 5178,
           "sha256": "ab3a692c90ab22560f195bae7a44a2172ebd8280c0d5a3b90da0dbbc87c1a295",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formlit-panel-commands",
@@ -1895,7 +2132,8 @@
           "bytes": 6251,
           "sha256": "83e1c604faf4ad66bd757ed7224db881e27d0bbc0f849e3f4fd6a347593627bd",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formvis-panel",
@@ -1906,7 +2144,8 @@
           "bytes": 5949,
           "sha256": "f97ad5c6c89e42f8b3d42292ab4778889e6c953213dfd218dcd6dfd0f46b4494",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formvfx-panel",
@@ -1917,7 +2156,8 @@
           "bytes": 6064,
           "sha256": "328e37ccccc975fefeb508828008a88e322409e4f80437e6f6159399b8a8ccc9",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formmcp-command",
@@ -1928,7 +2168,8 @@
           "bytes": 5297,
           "sha256": "63cd2aa4c0c79ea7ab7d824915b526d704c5d3fa56cc50ed8d4d9ee9e32ddce6",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formwav-command",
@@ -1939,7 +2180,8 @@
           "bytes": 5241,
           "sha256": "b2c575a1450b7aaf5bf8ff7758a6741b830946d64b64278824fb62a6b64a9826",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formvfx-panel-commands",
@@ -1950,7 +2192,8 @@
           "bytes": 6087,
           "sha256": "8cb8cbc7178b4be88d9d75ba684d1d931be2438f404733aa32413e5d044e49ad",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formcut-panel",
@@ -1961,7 +2204,8 @@
           "bytes": 6087,
           "sha256": "683053f5fa79e010c06f0a2f69f4180579646411cd16c2d53514a172da5f6aa4",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formwav-panel",
@@ -1972,7 +2216,8 @@
           "bytes": 6000,
           "sha256": "7b687482da04eac30cd6e12d0281215d8c88a57c8c77fcd8ad1ee354ed168563",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formvis-command",
@@ -1983,7 +2228,8 @@
           "bytes": 5245,
           "sha256": "65635e59dc85a173f2b0d9ee4083d78b154214c595d500eba7d67891acd63da3",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formdeck-panel",
@@ -1994,7 +2240,8 @@
           "bytes": 6071,
           "sha256": "c59d60c2c4a19c66d6359bd5257e3c1a6344c1e399a4957d68e9ce184483127b",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formpdf-command",
@@ -2005,7 +2252,8 @@
           "bytes": 5183,
           "sha256": "9368020dbc53b42326b77938f033f287087cda2989f61c903b52dd05c570e4d0",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formpdf-panel",
@@ -2016,7 +2264,8 @@
           "bytes": 5806,
           "sha256": "15116842720f56a03beaa13d56c8cb583defb3ea2cc3808d8d60383cceb75c32",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formtray-command",
@@ -2027,7 +2276,8 @@
           "bytes": 5174,
           "sha256": "64db791c343e9b38c463a2927db90081d3a18b6d4c77b18814ef02394ad59d7c",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formencoder-panel-commands",
@@ -2038,7 +2288,8 @@
           "bytes": 6118,
           "sha256": "266886471d437004b62178afdd1f22e83a1ac611e9e3df0cdd93429c8165ed6d",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formmcp-panel-commands",
@@ -2049,7 +2300,8 @@
           "bytes": 6239,
           "sha256": "cb3d34687c962eae5bb414fbebe74e304586814f03374da3d950a3504ce85b69",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formencoder-panel",
@@ -2060,7 +2312,8 @@
           "bytes": 6033,
           "sha256": "a8aa261049179f68ae16e63669e59e36357c54845068f946d57d05f7c500814b",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formlit-panel",
@@ -2071,7 +2324,8 @@
           "bytes": 6052,
           "sha256": "74e8315bd012a1918d7cf7b2fc42557ee51f6cf4bd5919a947f7b40e4d7958bd",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formmd-panel-commands",
@@ -2082,7 +2336,8 @@
           "bytes": 6296,
           "sha256": "5cccf450fd9c3424e66fd5931ab4ba6125e532cf13767030e255274d98e3b8a8",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formwav-panel-commands",
@@ -2093,7 +2348,8 @@
           "bytes": 6118,
           "sha256": "4f47cf8b104e3701c4b751e59f079ca0be4e1f9786f1a79f6d378cb1240d475e",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formencoder-command",
@@ -2104,7 +2360,8 @@
           "bytes": 5209,
           "sha256": "623d803378ce38cf6f5cdd1918b48e08765527a86791f81bd48d81f82ea46fa2",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formskills-panel-commands",
@@ -2115,7 +2372,8 @@
           "bytes": 5982,
           "sha256": "4470d174da7a2daf8e9760e4b73d97dae06feb245020c0cb612727952d279ff8",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formskills-panel",
@@ -2126,7 +2384,8 @@
           "bytes": 5869,
           "sha256": "1949cfae367cea6369a1199fada476f6c7f927a7e083a151eb751a2b9090add6",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formcut-command",
@@ -2137,7 +2396,8 @@
           "bytes": 5334,
           "sha256": "19aae7d0b6d8a4249663c787dc6cc9d02edb70f118bef6649a6bf112ec188b39",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/templates/formpdf-panel-commands",
@@ -2148,7 +2408,8 @@
           "bytes": 6052,
           "sha256": "f5fc75532c4f6a4ff6caff1264c25bd9c25d4f699fe258d71db30a750e5fe761",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/citations-0.1.1",
@@ -2159,7 +2420,8 @@
           "bytes": 18424,
           "sha256": "ab11d2dcabda8ce3695e3f7c52ad3d93562fe73ef5ed17aa295d5be5a769c1bf",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/focus-timer-0.1.0",
@@ -2170,7 +2432,8 @@
           "bytes": 11100,
           "sha256": "d1e72e664e6bde8b2fe4e7b5c92278d4a6ec7517fc1c532d8fb462c58fbd3804",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/golden-hour-0.1.1",
@@ -2181,7 +2444,8 @@
           "bytes": 14477,
           "sha256": "729dd7e773cbac8b3d212c748b845e08732d9ef0578f02f54ccf2ba205abf3a0",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/halftone-separations-0.1.0",
@@ -2192,7 +2456,8 @@
           "bytes": 16288,
           "sha256": "5bb0a11bd13dfbb63efef8dbcc353fd5b3b7e3f398fe4591926128f480e3fa40",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/handwriting-reveal-0.1.0",
@@ -2203,7 +2468,8 @@
           "bytes": 15768,
           "sha256": "bf196bff396c4f735fd87a124083cdbfd7c4150737f9d037579bd49328e283cb",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/mail-merge-0.1.0",
@@ -2214,7 +2480,8 @@
           "bytes": 27035,
           "sha256": "713fd862d4d7d47469f29fb2b681f5772b742ef134e76ef16a9f61cff72924fa",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/podcast-chapters-0.1.1",
@@ -2225,7 +2492,8 @@
           "bytes": 15753,
           "sha256": "92fdcb063a6f4988156ae3f849d4d44577cb76256c5678fcc0394a6c5ef5d238",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/rehearsal-coach-0.1.1",
@@ -2236,7 +2504,8 @@
           "bytes": 12421,
           "sha256": "5a5577353ddef2bdacba67bc6afc3802d95fbe1733f92a45a995a7861ac91b30",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/scrub-thumbnails-0.1.0",
@@ -2247,7 +2516,8 @@
           "bytes": 12536,
           "sha256": "9af0cb8630d82cf7f44db261f906af755cb33e178f18dec7c8a123847ad12663",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/shot-list-0.1.0",
@@ -2258,7 +2528,8 @@
           "bytes": 16611,
           "sha256": "c3f78896bf9dc0b635d8dd4cd6ca0629e1880d3817c7f5d6b110ec4d286db7b0",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/tool-diff-0.1.1",
@@ -2269,7 +2540,8 @@
           "bytes": 14925,
           "sha256": "bf4d0a4eabff933c6e464535b3cb0fba4794aa1118ef123d3a0df6baf93979d7",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/tool-diff-0.1.2",
@@ -2280,7 +2552,8 @@
           "bytes": 14926,
           "sha256": "99c7f53ef84d2deec4f95c6bb6843d21c31008b304e45408eec87e8117b87935",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formext/demos/trigger-tester-0.1.0",
@@ -2291,7 +2564,8 @@
           "bytes": 17733,
           "sha256": "f47752d1a7768aff8fbefed34b77699482862c2c2debc044fde0d36378b0abfb",
           "licence": "GPL-3.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         }
       ]
     },
@@ -2300,6 +2574,15 @@
       "name": "FormFabric",
       "licence": "Apache-2.0",
       "version": "0.67.2",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formfabric/demos/dress",
@@ -2311,6 +2594,7 @@
           "sha256": "013f710a5918e9732462a44ed21d98b0aae3dea9de206be5fc7cf471406a209c",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formfabric/previews/dress.webp",
           "preview_sha256": "d29a833fd9ad3a1cd830c58eda95fad6d6407d4d2e6fcb6c40ad8150a048d5b0"
         },
@@ -2324,6 +2608,7 @@
           "sha256": "ce006ba2ddd3a668747ba06959dc2b858f8020f6998a0521231611fb238dfc7e",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formfabric/previews/skirt.webp",
           "preview_sha256": "d1da941ee4659d0d5546724648c9d0381105a4452af0e0ec8ffb80eb4f394d78"
         },
@@ -2337,6 +2622,7 @@
           "sha256": "bb9aa9824899650593c275176a72d5bc5b20ce9fdf9545602e61f7d146e41050",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formfabric/previews/tshirt-female.webp",
           "preview_sha256": "40957319b730f8f9d2b1f56da4adbd8e549fd50a382cc820a446566c189e528f"
         },
@@ -2350,6 +2636,7 @@
           "sha256": "be451185d8b04efdf78b1f54e6157921341ce000d874b53e6c80393cd03ebafb",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formfabric/previews/tshirt-male.webp",
           "preview_sha256": "089d0af94ee3106add02a1c4cf1ce8909f311c674f56308e5ef113ce1efa40a2"
         }
@@ -2360,6 +2647,15 @@
       "name": "FormLedger",
       "licence": "Apache-2.0",
       "version": "0.20.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formledger/templates/annual-subscription",
@@ -2370,7 +2666,8 @@
           "bytes": 573,
           "sha256": "10c778f0edac4c0b22b8e4679116c0755b7f216319160ca09acc8c7530270b40",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bakery-wholesale",
@@ -2381,7 +2678,8 @@
           "bytes": 664,
           "sha256": "1947e8dd4e1145126d7ed62d8d8a59f53bae72e9f3268139a82d484b9c821892",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bookkeeping-monthly",
@@ -2392,7 +2690,8 @@
           "bytes": 576,
           "sha256": "f8447b68f16a1891d7e1b45020b4ec4d92ed68c733997fa99dbb41f9f85029ff",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/consulting-day-rate",
@@ -2403,7 +2702,8 @@
           "bytes": 591,
           "sha256": "38ce4c6a01112429b4b2eba67dc499403ea5b491d2a699ffa0fbed5806e19c87",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/design-milestone",
@@ -2414,7 +2714,8 @@
           "bytes": 453,
           "sha256": "966314b0fda6f61eebea6cbdf41c0d981f0e0d2658768f8074f563d477ef5b91",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/electrical-job",
@@ -2425,7 +2726,8 @@
           "bytes": 727,
           "sha256": "d687c0b7c9fbae5eb2bd8d6d5b1aa03bbddb12c8178793e80c8bf59981ffce24",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/equipment-rental",
@@ -2436,7 +2738,8 @@
           "bytes": 682,
           "sha256": "a58310cda1f46bc77188a43c233c5c164d5b98ef18ae2a00f85329b4b211fc6a",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/event-catering",
@@ -2447,7 +2750,8 @@
           "bytes": 701,
           "sha256": "723b3a122d992159c2979cc8a55fe65a5058f3dff0cc5fd6d806dbfb5f6dfdf8",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/freelance-writing",
@@ -2458,7 +2762,8 @@
           "bytes": 567,
           "sha256": "65918c9c250067e6315b05eba3c07bf06cc2089aec15fd2ca24a72a381b4bffc",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/landscaping-visit",
@@ -2469,7 +2774,8 @@
           "bytes": 684,
           "sha256": "1a416eb6bd7458e46853aa3ed6b6615f1256d7f52c54646dcaf2f00e79f324dd",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/craft-stockist",
@@ -2480,7 +2786,8 @@
           "bytes": 677,
           "sha256": "f556e8cfe84ea6d1c7ad2f8daea46e0bd65099b51c2250a55c12c82f0426e78a",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/cleaning-contract-monthly",
@@ -2491,7 +2798,8 @@
           "bytes": 581,
           "sha256": "159f6cc5ee87426d2aa4dccd1e3b3b8ca3bdba76959e263dbb292380e7faf1ab",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/photography-session",
@@ -2502,7 +2810,8 @@
           "bytes": 666,
           "sha256": "2de3adc536afa010e045c79d87db3a5dfb8ae0f5a2165015dba088360dc0ce13",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/plumbing-callout",
@@ -2513,7 +2822,8 @@
           "bytes": 682,
           "sha256": "10ab6d285f47911e966fc31d5c67f1c1c9fd841546018989bb5a25f9dd02a623",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/po-hardware-restock",
@@ -2524,7 +2834,8 @@
           "bytes": 684,
           "sha256": "4e04e174cb9fc88ade80699bae4efd814143c009a9daf5510fe4bc88f64a5229",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/po-wholesale-produce",
@@ -2535,7 +2846,8 @@
           "bytes": 698,
           "sha256": "81fa4eff37cb6b90d5d8488da31f528453a364e8cb3cf070d440096d414550a6",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/po-office-supplies",
@@ -2546,7 +2858,8 @@
           "bytes": 653,
           "sha256": "68a445c87bb5e0fb5f7e8619cbffdf1222e69f538c8d1fe71a866ef809542317",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/po-packaging",
@@ -2557,7 +2870,8 @@
           "bytes": 642,
           "sha256": "bf3c211503d73ba318a5c3433f6b5f74071ac182f78bba7255cfb225ecf81307",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/po-cafe-supplies",
@@ -2568,7 +2882,8 @@
           "bytes": 687,
           "sha256": "3375f4b1fb0b6cc83cf2cf83799429b9fbd22e1b057e766e22508480abfb49be",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/po-workshop-materials",
@@ -2579,7 +2894,8 @@
           "bytes": 693,
           "sha256": "bebf38386643c96405d718f8db60b1cae50dbf97de9c4ac4ad8749500de9da04",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/quote-catering",
@@ -2590,7 +2906,8 @@
           "bytes": 680,
           "sha256": "b7d22b52c750bd473deaa4c52d7d6ab196eab8572d28f5d6d057fbb2976b251c",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/quote-event-photography",
@@ -2601,7 +2918,8 @@
           "bytes": 694,
           "sha256": "2d1732cd7e651d07a505d1442518017b22990ace9148e696f1a8588cf7fe1786",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/quote-garden-design",
@@ -2612,7 +2930,8 @@
           "bytes": 707,
           "sha256": "6ccf577e95ce34a3b52ad7b2efb19cfddbd5771f6da0a6da450d71f67c124f1c",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/quote-moving",
@@ -2623,7 +2942,8 @@
           "bytes": 701,
           "sha256": "7298c0413a473b370207cd88608c3e982a7a74ade56972ee0db0ee28ce883ac4",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/quote-it-support",
@@ -2634,7 +2954,8 @@
           "bytes": 576,
           "sha256": "f07cad3b618a9e128ccfdca460cd68cb2459559f0012a502901482f1d3699dbb",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/quote-kitchen-refit",
@@ -2645,7 +2966,8 @@
           "bytes": 869,
           "sha256": "d925830b64b9e61bd502d8d8fcdd53a6f86c21eb9bd2ae33b196611124fa44fb",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/quote-print-run",
@@ -2656,7 +2978,8 @@
           "bytes": 663,
           "sha256": "18ab7b533f785276aeb7de4b31ba77aa220b5f8e3b789b1205deab8c8a2a0fe9",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/quote-website-build",
@@ -2667,7 +2990,8 @@
           "bytes": 855,
           "sha256": "01e4caa63ae42980fb2d36c307150c5c052aee521243628afb01cdc0404b61ec",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/repair-parts-labour",
@@ -2678,7 +3002,8 @@
           "bytes": 675,
           "sha256": "1f249cc8b20d43acbffb2b7ca57be8bd8f2d1f2eb2dad0be4b5348cf511ca4ab",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/order-print",
@@ -2689,7 +3014,8 @@
           "bytes": 543,
           "sha256": "3f7c3114c59fa3fc24f8080ebf0d509707dffd3349d1647a1ec6dfc39985e4e1",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/order-made-to-order-furniture",
@@ -2700,7 +3026,8 @@
           "bytes": 754,
           "sha256": "52e87b31c008c6acef1c3383637dad46b7e36d73664481fc1463e86a18244721",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/order-subscription-box",
@@ -2711,7 +3038,8 @@
           "bytes": 543,
           "sha256": "1d23d6d97132195b855bf00f8fca8da3056b88f5bc8100202c1d027d45b73b30",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/order-uniforms",
@@ -2722,7 +3050,8 @@
           "bytes": 689,
           "sha256": "cec6da20347030f341eb2b131d993c1fe0f161d10b04c83650921a77fe6c6eda",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/order-wholesale-beans",
@@ -2733,7 +3062,8 @@
           "bytes": 569,
           "sha256": "28e73a8f08eb295f0bc312d265eb16cb270eca6db26124645cd85d73d29ec662",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bill-card-fees",
@@ -2744,7 +3074,8 @@
           "bytes": 519,
           "sha256": "e1fb6ec105829c35caa7a500cbe436ec722faf18cac029a3f6d06b8a88e509e6",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bill-equipment-service",
@@ -2755,7 +3086,8 @@
           "bytes": 520,
           "sha256": "4917d4c0ccce89fc34aec045c631e54bde4330a9721d8a7afa41db11c5588c86",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bill-stock-purchase",
@@ -2766,7 +3098,8 @@
           "bytes": 488,
           "sha256": "a846049dc05a927c26a2f02eeb0decf85db668718fa4b2f06b34badc86f78c9f",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bill-freight",
@@ -2777,7 +3110,8 @@
           "bytes": 489,
           "sha256": "214e45aac951fd45bcd8c72d0d99875d58786c02bc264acc0fdce624d8f6a453",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bill-rent",
@@ -2788,7 +3122,8 @@
           "bytes": 480,
           "sha256": "36f94649dca6ae89d10afbf41fc1f72ec679e363f43c3116fddd4a4613039ee3",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bill-cleaning",
@@ -2799,7 +3134,8 @@
           "bytes": 372,
           "sha256": "9807879c2b8e3cd742516097c0a0d6802ffe62d9c3c9c65fb677acd6c9e9df5f",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bill-software",
@@ -2810,7 +3146,8 @@
           "bytes": 505,
           "sha256": "c03ca889bdac38943614ca11ba7220a044e271456c0c0ff2fe70fbca8f4add50",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bill-subcontractor",
@@ -2821,7 +3158,8 @@
           "bytes": 398,
           "sha256": "a27f1c7def827b1e9e27d232cd1bb205b56cad9e9ae9862743dff1e5c38e0aa0",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/bill-utilities",
@@ -2832,7 +3170,8 @@
           "bytes": 590,
           "sha256": "339429f79360e534d70e78a72db87c0409d7a65b16b510256dd1d439d7329435",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/trade-counter",
@@ -2843,7 +3182,8 @@
           "bytes": 659,
           "sha256": "967d7d76a239a754e93daee560c95d04a2d0cd8e65a931895316c91c5f89c863",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/translation-per-word",
@@ -2854,7 +3194,8 @@
           "bytes": 719,
           "sha256": "74f403651c23256fd35118d0e93601d389796156a602b1b5e8ea87556b0a598e",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/tutoring-package",
@@ -2865,7 +3206,8 @@
           "bytes": 574,
           "sha256": "0e585a4f05aace6e107f8550c2674594244704b761cac35295c5d5d246140008",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/web-care-monthly",
@@ -2876,7 +3218,8 @@
           "bytes": 733,
           "sha256": "87b078cf5c4bcd0875a8dce5eaf241190562d244786571a974a0e58b1edb7acb",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         },
         {
           "id": "formledger/templates/wholesale-coffee",
@@ -2887,7 +3230,8 @@
           "bytes": 692,
           "sha256": "21dd5649e006acf96541182bacdca6a0c732ccc3629c826f07cb8e082ee07519",
           "licence": "Apache-2.0",
-          "credit": "Written for FormLedger by nodemode.ai"
+          "credit": "Written for FormLedger by nodemode.ai",
+          "android": true
         }
       ]
     },
@@ -2896,6 +3240,15 @@
       "name": "FormLit",
       "licence": "Apache-2.0",
       "version": "0.64.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formlit/demos/develop",
@@ -2906,7 +3259,8 @@
           "bytes": 113456,
           "sha256": "b461c2481be0751486a2b978b72890e6fb9d8ab0d0a6e07db78fe75338d3f9a6",
           "licence": "Pexels License; CC0-1.0; NASA media guidelines",
-          "credit": "Photographs by Pexels photographers, a NASA image and a CC0 piano piece, listed in CREDITS.md"
+          "credit": "Photographs by Pexels photographers, a NASA image and a CC0 piano piece, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formlit/demos/library",
@@ -2917,7 +3271,8 @@
           "bytes": 8721956,
           "sha256": "f075b749d07997a90c8d4379c7e50c5c2202a56fb4d6bef0976c2e9151c25a53",
           "licence": "Pexels License; CC0-1.0; NASA media guidelines",
-          "credit": "Photographs by Pexels photographers, a NASA image and a CC0 piano piece, listed in CREDITS.md"
+          "credit": "Photographs by Pexels photographers, a NASA image and a CC0 piano piece, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formlit/demos/share",
@@ -2928,7 +3283,8 @@
           "bytes": 6020339,
           "sha256": "ade767dec39427a73c013b0e635b391b10f0046cbf0eb40b03d4cdf17f95b228",
           "licence": "Pexels License; CC0-1.0; NASA media guidelines",
-          "credit": "Photographs by Pexels photographers, a NASA image and a CC0 piano piece, listed in CREDITS.md"
+          "credit": "Photographs by Pexels photographers, a NASA image and a CC0 piano piece, listed in CREDITS.md",
+          "android": true
         }
       ]
     },
@@ -2937,6 +3293,15 @@
       "name": "FormPDF",
       "licence": "Apache-2.0",
       "version": "0.74.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formpdf/demos/alice-in-wonderland",
@@ -2947,7 +3312,8 @@
           "bytes": 1988619,
           "sha256": "6abb824b9c12025732fa89095ec71c93c3bc6811589ea1765d7e0e89a000e9c4",
           "licence": "Apache-2.0; public domain",
-          "credit": "Public-domain texts and illustrations (Project Gutenberg, NASA), listed in CREDITS.md"
+          "credit": "Public-domain texts and illustrations (Project Gutenberg, NASA), listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formpdf/demos/season-report-final",
@@ -2958,7 +3324,8 @@
           "bytes": 340126,
           "sha256": "6d0a97b8bf9348fa72ee9a956ce96e10dc534a48cf613ba1705f34a195e2ebf5",
           "licence": "Apache-2.0; public domain",
-          "credit": "Public-domain texts and illustrations (Project Gutenberg, NASA), listed in CREDITS.md"
+          "credit": "Public-domain texts and illustrations (Project Gutenberg, NASA), listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formpdf/demos/telescope-loan-agreement",
@@ -2969,7 +3336,8 @@
           "bytes": 26283,
           "sha256": "90ba0eff4841842e12e796d32629183f578ebb61e6809825c23178f02fbb6777",
           "licence": "Apache-2.0; public domain",
-          "credit": "Public-domain texts and illustrations (Project Gutenberg, NASA), listed in CREDITS.md"
+          "credit": "Public-domain texts and illustrations (Project Gutenberg, NASA), listed in CREDITS.md",
+          "android": true
         }
       ]
     },
@@ -2977,7 +3345,16 @@
       "id": "formpromo",
       "name": "FormPromo",
       "licence": "GPL-3.0-only",
-      "version": "2.15.1",
+      "version": "2.17.0",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formpromo/templates/title-3d",
@@ -2989,6 +3366,8 @@
           "sha256": "dd05c68436219db30c6891855b0c3092d5f63022eefcc63649524ead27468651",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/title-3d.webp",
           "preview_sha256": "7abe80935072ec7f46676b734bb08f1fc91460c5bebf2aecfe6ad68686175baf"
         },
@@ -3002,6 +3381,8 @@
           "sha256": "7076908caa8f91403dbaa077192b7bb77e3d69df5229369434957792c00076b2",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/agent-act.webp",
           "preview_sha256": "7e3d7b55e28c7f65d0117ba37e466edbbf9f130c92b4130a1d6a3f55fb736028"
         },
@@ -3015,6 +3396,8 @@
           "sha256": "48fcde9724ca67f550e954712889b2c38c727b4d55fc8d8ca0f417a43ed50068",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/agent-chat.webp",
           "preview_sha256": "9b6a1b0a410dc42b092ea8e326f55fc8f5110dfeebc1c53425ab07fb50404d70"
         },
@@ -3028,6 +3411,8 @@
           "sha256": "24ae76a9e52696ea640e27f76a453c9c3ddb131d618777b057835d091fa30a36",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/annotated-explainer.webp",
           "preview_sha256": "c0e0bb5a3d99d347987c69f1169ec5fd4867dc7e4dfff0bfff454e762d0f8aa7"
         },
@@ -3041,6 +3426,8 @@
           "sha256": "3bad492cd9f15041494c50b0559a792c03a5c911ca886d5bd2e5499b1f04d00c",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/app-store-preview.webp",
           "preview_sha256": "0ce0cd40157e64410e58a908db24233210ad617b1e209c7c078b78dcf904c1a9"
         },
@@ -3054,6 +3441,8 @@
           "sha256": "3f7e74c5ff233537c69f67d9d18111d34ad6714b6715e134cb471a3efa9f6932",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/broll-drift.webp",
           "preview_sha256": "8a2122d8c33199612bcb12d4c38b5d651e546225ae8db4909da926d2acf6efe1"
         },
@@ -3067,6 +3456,8 @@
           "sha256": "52b8b2c987def8cd61f5893ac01422a7aa2bf9e741b9926e95eb2076a21ade93",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/before-after.webp",
           "preview_sha256": "1f24dd3d815bdc566bd89cf353ec7075c2cdef96a1c328352ae2e767d516c3f5"
         },
@@ -3080,6 +3471,8 @@
           "sha256": "ae9af7cc7cff9e8206462ec9d2f7a1857addcb9fb4f2a94c306767ed903fecb8",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/benchmark-race.webp",
           "preview_sha256": "a514e6f45a8e83230f3a61b849410dd73fc668ae6f8a6ed5ea79b3bc84121900"
         },
@@ -3093,6 +3486,8 @@
           "sha256": "3ffe50e5c981197c9d7411343ecc797bf34b201b1289d8ee22a32815db1f8185",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/bento-grid.webp",
           "preview_sha256": "c5e655f0f269dc6ac552454435fb17e83d8667dd59d557b13af247e30d83c99e"
         },
@@ -3106,6 +3501,8 @@
           "sha256": "048c70cb57bf5f24cf69358f17d24261156ee16c508cbbe8efd5d9c0143de38d",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/boot-splash.webp",
           "preview_sha256": "0af5a31451c90d6ca040c99090dc3d3ca9d7f2d25162eca08f42cac7981485d8"
         },
@@ -3119,6 +3516,8 @@
           "sha256": "e3453110b0a5e1b23aaa8fdb1108a74663557386b74d35b1f6ddebb6974d4493",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/brand-manifesto.webp",
           "preview_sha256": "24ed1e567b39569aca1856a415df367a9824de65d151a22ab0dfda38ca927153"
         },
@@ -3132,6 +3531,8 @@
           "sha256": "b2395813be116995ef9ae5e9736b8c03097cdc868ccd304e09c0435ccb416f6a",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/brand-style-reel.webp",
           "preview_sha256": "32f3d2345132364c4d4627701fa757b2350027ed166ba93a8a77977f6cc63704"
         },
@@ -3145,6 +3546,8 @@
           "sha256": "086117a0a8fd51fd6e1fe7e4ee1971d0f18a770ecebc5e64a7b7117830acc92a",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/bumper.webp",
           "preview_sha256": "8c7fe57c4bbbd5202d7fc95317cb2ddbf940c14ffcd000201228d03fd5255538"
         },
@@ -3158,6 +3561,8 @@
           "sha256": "9165676e82ce862ec92b5a0e08826660d7190ca32781ab2aaed12da88207dd64",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/carousel.webp",
           "preview_sha256": "5dfb1e300d27495dd136e03c0b4ad7364e8a2e0979498b9e824db7543e4c759b"
         },
@@ -3171,6 +3576,8 @@
           "sha256": "474be4cdbf775522c1b48a7affd333a8bb4c681ec3de48b48c277116cd5f2493",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/changelog-roll.webp",
           "preview_sha256": "537b70960375a456fdb438e6a3fc26d5783ddc81d65f3af264e04e8ea819fa4c"
         },
@@ -3184,6 +3591,8 @@
           "sha256": "1f4a527bad5407109a23c6aa2cef89d7c8de6a0e35ac058102a7ed7f8b15988f",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/chapter-transitions.webp",
           "preview_sha256": "7a3c29027d34810e9d53deac35c968ad714439d390b299416e0ce2556d8f068a"
         },
@@ -3197,6 +3606,8 @@
           "sha256": "5c247e7b01ca71b54acbcc4436648ebf9c369ec251acf4b61c54b8e1ff8f8b7f",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/cli-demo.webp",
           "preview_sha256": "2a2d00a94e7e47b4c1ded85a28b8f938cb014c1ea7d234d58b6b6ff306cabdc9"
         },
@@ -3210,6 +3621,8 @@
           "sha256": "01abef77fc83a952e698c9c3093c1da6b6e7ef4dcc2e14a7d7c6f4496fbdfca0",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/countdown.webp",
           "preview_sha256": "39b58fb48eac3c4cbfdbe9fbbb0c42a4d9bb12452553bd1e80bafdd47ba9d10a"
         },
@@ -3223,6 +3636,8 @@
           "sha256": "b0dceafcfff967e61b0026a6c0ea9e1b3513eb0eccbce5cd9b1dedd561323f22",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/countdown-launch.webp",
           "preview_sha256": "c48babf9b4550cd8a65aab9416fa057af70d493252d883776aa578230dcf7068"
         },
@@ -3236,6 +3651,8 @@
           "sha256": "9a911949c76589936e83011ee42fdc8e4a16aee9090dbd9c6e4a1b689f0162a9",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/cover-loop.webp",
           "preview_sha256": "d4be78fa3737f9a96438020fc3425a52c3b0184a8c069a7c75299d2c2d82645a"
         },
@@ -3249,6 +3666,8 @@
           "sha256": "a7f1072b1b1f9be3d80546b2ed8e1c09a394a25dc38b0ac536930365f963f126",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/device-turntable.webp",
           "preview_sha256": "b06f7070822582973f56f3430be6b2037a62e8596f6ba6093340a4ea904eee9e"
         },
@@ -3262,6 +3681,8 @@
           "sha256": "6ef59bb88d60d6f86363ea1d1cb2deab0533cb7744382adaddb0453034af1f96",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/end-card-cta.webp",
           "preview_sha256": "b23db8c04c61b9f9792acbc55b9b1455734956b205e2bb3adfcf2d0c57408fe0"
         },
@@ -3275,6 +3696,8 @@
           "sha256": "1e6231d1804dbb9e877840f096bc92491ccb099f81eb3e1f6263606f4907c38f",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/event-promo.webp",
           "preview_sha256": "1689b24415bc07aacc6a95519bcbb2fb9fe278a1761e84c672e7ee13c2a395be"
         },
@@ -3288,6 +3711,8 @@
           "sha256": "f5da75ecd2866e7cde92b2fd99aeb0b9d3aff6220cc97ec30812d7b86311a54f",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/exit-sting.webp",
           "preview_sha256": "c53f135aab45a83a9eb92ad8c0e951f32e0023100499c26627a6d19efaa2f844"
         },
@@ -3301,6 +3726,8 @@
           "sha256": "4cc64f89909a612858cf4afb24ef1a15f63efbacb5760b3c35e9465587a07d4e",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/family-showcase.webp",
           "preview_sha256": "442d125b49f90df6c1964e5ca0faa3d5285d219c1a9e7820daed6473051b04f9"
         },
@@ -3314,6 +3741,8 @@
           "sha256": "0b7db395f3939342be00f39da2135d6f89e678f986dfa3e02c6c103fac9bbb80",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/fast-explainer.webp",
           "preview_sha256": "72b3ce9dec51924db254fa6a80aa3090db628fa3d52b809cf8cc084a4f109db4"
         },
@@ -3327,6 +3756,8 @@
           "sha256": "16d42b6ca16816fc0b2a0cc0e6adffc128eb1d576e416e73fab21328bc6416e2",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/feature-wall.webp",
           "preview_sha256": "4563ccc6c68e4a3034077142c149fef88c7c0de06ff3db5bf1f520abc95c5357"
         },
@@ -3340,6 +3771,8 @@
           "sha256": "82553bd1264026a7ac2e0a20a144a1e3ffbc6455f7e0242bbafa579733df9c3e",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/feature-spotlight.webp",
           "preview_sha256": "e9383ef3fdab072b52d301242d1928ebd2585e475ab8951ea0f90384e5a5ea12"
         },
@@ -3353,6 +3786,8 @@
           "sha256": "9b5d2fd668c2ced98847c9231f4b49879ad1e114c53b1c257269ad71ebd191b1",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/feature-tour-chapters.webp",
           "preview_sha256": "dbd96ed27f5d7423c71ea10aac43bf0b6fc2eb3897c5149f5e18e0a967813094"
         },
@@ -3366,6 +3801,8 @@
           "sha256": "18a32d5d608b4d8dab31a897f34ca84c71f12333570671b104174a589823a346",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/growth-chart.webp",
           "preview_sha256": "8a0c79a175f46dd21c50da6e5751a9365f6a7e08da0d10f3ab6201ab6058b59f"
         },
@@ -3379,6 +3816,8 @@
           "sha256": "0daf21ea670ebac88bc5777eb03f40d40050370037f9303401beff8d61f10a20",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/comparison-table.webp",
           "preview_sha256": "20cb0f28419093c95a115f9aad68a51a77c47073ca7b69bf26c0eb13289eab97"
         },
@@ -3392,6 +3831,8 @@
           "sha256": "572f3773a824fd27db9350d55b20494553e421b5765c05b9fc3131169af85bed",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/icon-showcase.webp",
           "preview_sha256": "ff46c1cf9d03179442e62ff462fad57496ef6a4d1e9f53be5168b19ba2d3ec58"
         },
@@ -3405,6 +3846,8 @@
           "sha256": "ddc9c330ad2067f19a0e68257bc6533e8f6f61d9f211165056fb5993ef6f1f5f",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/keynote-reveal.webp",
           "preview_sha256": "a271b8280e64f4a8bda47bb79240139d523ebe3363033a4a022e99ab5d093ee6"
         },
@@ -3418,6 +3861,8 @@
           "sha256": "1409104cf1cd4438e3f4eb337b501f67296ebc7422bc41f8b0208ac5f1262b5a",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/kinetic-quote.webp",
           "preview_sha256": "be9897b444af8b85971bb241d63e56a031692956cff5af52efe6b02b5cbb611f"
         },
@@ -3431,6 +3876,8 @@
           "sha256": "0ba152dfeaee90b3cc68fe0718d17b7a46d41d3974acfe936c213cc2cdaead3e",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/launch-film.webp",
           "preview_sha256": "836881089fb6f003682941958bf6661e467a8f86b61b386b27e6ec2721b17443"
         },
@@ -3444,6 +3891,8 @@
           "sha256": "ae9b4ee8eb90b397b7ce5689909efa4c51dc603e31dd97814b31b63929bbaa52",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/logo-morph.webp",
           "preview_sha256": "e9d0b195b2419d7306d50ad3d84d42992e4c52bd3421290cb2d9e1d050caed58"
         },
@@ -3457,6 +3906,8 @@
           "sha256": "812d91c5429cd171d98132b970f2d2a1a347a2a280f0dcb33401aefaf0f5de93",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/logo-sting.webp",
           "preview_sha256": "344b515ec9b118672c5ce0e930ab199c7708a8d7cacc00bdf093e66d88c9d0f9"
         },
@@ -3470,6 +3921,8 @@
           "sha256": "a181bf0ff663c43e18578c2a9b949ad7ac037e7c03a820e533db2e4e4fdcd6e8",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/website-hero-loop.webp",
           "preview_sha256": "a1c2d07244ced830ef8a675fe5964a4005155b7c4ee3e0673e35bca6b6a6d3ad"
         },
@@ -3483,6 +3936,8 @@
           "sha256": "8f6c03636b651875c37766e3264140053304f5dcd943e4e77660b7d3e4b43d56",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/lower-thirds.webp",
           "preview_sha256": "e37ac32cf0a75b769a925e0dac7770fd5fffe766607cc01b629e34a3259b7e44"
         },
@@ -3496,6 +3951,8 @@
           "sha256": "b00dd47ed7cf43df3ca164bf7f43b99ef64381c10fd69946a99b32b83b69b00d",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/map-callout.webp",
           "preview_sha256": "27dc6ea59418eb801e742641feafcec2ee5d9d86fcb6f59070c93fd5891b078c"
         },
@@ -3509,6 +3966,8 @@
           "sha256": "89cbed4006e8cbdf88a8257773670f81a6239cfefa67d2c825ed545f88e3065e",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/micro-interactions.webp",
           "preview_sha256": "856e12b3aeb681638e4cda2da8e096720a911b9840d04c16cca449b832be39fa"
         },
@@ -3522,6 +3981,8 @@
           "sha256": "b570a370fc2428fc6459f9d318615060f2a980e04af34aa5f1aff203dfbcb315",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/milestone-celebration.webp",
           "preview_sha256": "fc5d10b991008f997d57c4505274c78e8a27240f42cf344dc2f6f3c2284c04f4"
         },
@@ -3535,6 +3996,8 @@
           "sha256": "27105a98512d9d191668b3cd220a669ec11f8578b487482439524a668ec6cbb9",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/newsletter-promo.webp",
           "preview_sha256": "da693b40ea036071596ab040dc3ee21ac1156edb3697b0411d83488a0cab7965"
         },
@@ -3548,6 +4011,8 @@
           "sha256": "9360693f8663b4c47660c07321a1ceb455e2678e79efb65c8e38672a1e7ae7b7",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/kpi-dashboard.webp",
           "preview_sha256": "b0c51eb0889148fbf5cdcb0707800444a822f489e4a1a3615c9f04cbbc5e6bfc"
         },
@@ -3561,6 +4026,8 @@
           "sha256": "15cd073d50ea8fd6b5444d7ce7b270afbaf21d96f279d01c4f23c56065058168",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/photo-montage.webp",
           "preview_sha256": "bcb7526ad95762c8b1fff2d3158538889b560d06ebcff89e1b5528699787c2d2"
         },
@@ -3574,6 +4041,8 @@
           "sha256": "ab4a69aa54951c0ad0726a8875d4a7ad669ec7a701cb859b96bf2363f1b5ec70",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/podcast-audiogram.webp",
           "preview_sha256": "a010dcd4d06dbd62e58ab02fd7483d97bfad40fedb10421d8927b606428cd63d"
         },
@@ -3587,6 +4056,8 @@
           "sha256": "083a3d9d91e81ae560cad86afd44df8ae0e79768b8985bd1ce27bfa9fd1d4d8a",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/pricing-cards.webp",
           "preview_sha256": "03e9efe00396329f99895154964f768af3ab5aeb187f4ba7e8235b6cb645ca9c"
         },
@@ -3600,6 +4071,8 @@
           "sha256": "751dea930742d0f6810c8aaf3b4df49b55fcd875eb308225596c5d09a82b48aa",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/explainer-problem-solution.webp",
           "preview_sha256": "41af2d1ca3f88fa3b919e8b097231f8a835fc92833c1753632685df3fd9a2c06"
         },
@@ -3613,6 +4086,8 @@
           "sha256": "75da056d53f2c6743388b656ef4fc183b5086d1c8e566c3fbf00df4ad391c715",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/faq-answers.webp",
           "preview_sha256": "ccd82db028508832dbb8c6efd6846861162adfea8c82a4c658d08db55b0a3a52"
         },
@@ -3626,6 +4101,8 @@
           "sha256": "89e9f36f0fc475ae1ca07a4254e9824b2cdc6aeea5773a564a824051aece49c0",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/reel-hook.webp",
           "preview_sha256": "c36373891261ceffb201c6d9b7e73c81860c198e56c0315be7f2387dc08efc19"
         },
@@ -3639,6 +4116,8 @@
           "sha256": "4467e03b15de631a6e93c2e3e50c555767e56d03540600164617b2a6d47ab721",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/roadmap.webp",
           "preview_sha256": "f970eb1954519842c68b8225b9de554fcd8888a4169a844a40bbb41dee223971"
         },
@@ -3652,6 +4131,8 @@
           "sha256": "7bdbcd7ba80c3e2b22d7f696b78f119723d4a7437d0fa2b38eed7cb4c20e3097",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/zoom-tour.webp",
           "preview_sha256": "d8090ae223a63f888b8c7aec64dea8a86517a9f178b78c271ec6f29b989cf7d7"
         },
@@ -3665,6 +4146,8 @@
           "sha256": "bc5c50ab3faf35e24570d14299e85e04d8e201181240ca7fe40e107fc85f6c4b",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/screenshot-showcase.webp",
           "preview_sha256": "8c8bd3f386212b0780ec200c95cab8aec9e7d328bd822010db2734c2ff56d09b"
         },
@@ -3678,6 +4161,8 @@
           "sha256": "45e31c11ab2a25bf6ceafda8d8b55688574a007720f2d41e91d26c6e38ecc03a",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/keyboard-shortcuts.webp",
           "preview_sha256": "5f8d9fd89c0ab40da9acd936fcde4dd019cd19b31e8f05ee4d04f9dcdfa854ce"
         },
@@ -3691,6 +4176,8 @@
           "sha256": "0d3a5b46184d8caf3fa73456cfa55543c61fffb55f46acb7e79327315248eb6f",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/social-teaser.webp",
           "preview_sha256": "d23f031d349103350eea3ed7f5475601b005c468fc24bbeff56d8b605dae48e5"
         },
@@ -3704,6 +4191,8 @@
           "sha256": "c75a75805fe0505ecb7fc717f7d495b81520ae0ce1b46d0ad908b30311307121",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/split-compare.webp",
           "preview_sha256": "1da18a335a3c3271fc52bc74c2391ddbeb28097fa97f40e6033e4bb59293b266"
         },
@@ -3717,6 +4206,8 @@
           "sha256": "d41cf53b77c8419b5a918d9879dad8b0d5e09463c3e0a9704773db28b599907a",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/stat-reveal.webp",
           "preview_sha256": "7b67f696e6d7630d6046beccad34dd3ab2ad089914761220a8d6a3626c6cd656"
         },
@@ -3730,6 +4221,8 @@
           "sha256": "00a97ea9797216c27a488f28fcd22c99b2e023666151879fb2f18af398b7d0b2",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/hero-loop.webp",
           "preview_sha256": "626e156eb047d03538d27397abfd0e275bef5fc54c024c4e1acfb6d191c4623e"
         },
@@ -3743,6 +4236,8 @@
           "sha256": "f812e516d3fa2690b2765491b34f3313e9c1949839202464f752cfbfa13061c9",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/story-sequence.webp",
           "preview_sha256": "706d1261a57712daf497511efdf82970c4e0c27c16c68b9b228c22d8bccb495f"
         },
@@ -3756,6 +4251,8 @@
           "sha256": "b345f770aad7be31dfd86cf0e0ab0d4cc40678b2e5d6c34a36a0993b4e90af65",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/talking-head-captions.webp",
           "preview_sha256": "568d89334348c6f09b94acc0830f6ce9878c5c86bd655866ab40a29452f1a0d2"
         },
@@ -3769,6 +4266,8 @@
           "sha256": "e1e067f232092b3a143318e4bdb34ff9a88a208d885eacca588aec238b67d335",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/maker-intro.webp",
           "preview_sha256": "2a3b6cfe53ff9859939c76855aa8bfc8b2310630433a632466432c73e441396e"
         },
@@ -3782,6 +4281,8 @@
           "sha256": "9cafd31d8d0efc431ebe682a587db19040a65d7991c784d30cdbac8abefe6ffe",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/contributors-thanks.webp",
           "preview_sha256": "5b386799aad1f4731ed9977405f177a357ae2854ad518571855e0455608da4bc"
         },
@@ -3795,6 +4296,8 @@
           "sha256": "591649a37f389d3d279d8a8fa8691cbad365caa7b0ae13b9a3e88c4e3ab8e8b6",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/credits-roll.webp",
           "preview_sha256": "1c4167f963d4fba5823efeb324bd626be6f7416303e13685ad6498046517f8ed"
         },
@@ -3808,6 +4311,8 @@
           "sha256": "3885e2bbc16082dd8a6ef46822e1348c5b9af80cb05d93a8bf6bf111b077e0a3",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/theme-showcase.webp",
           "preview_sha256": "b1aece76db20968b8a214139ee91d9e58dde298e1726895168167c3eb7f78d91"
         },
@@ -3821,6 +4326,8 @@
           "sha256": "792adc18946c1d5218a3e52b1315eb0d1cf52b0ffde1c450574a6c6d6d1a8378",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/this-or-that.webp",
           "preview_sha256": "df012f0b9cd9aa839f765338dcd81cc42224f7e9e2d9479e86cfb356fa75ccc1"
         },
@@ -3834,6 +4341,8 @@
           "sha256": "86e0dd3c0a29b373b5db4fe348be442ef7c06533b8d864ff9051a073a1f52b60",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/use-case-trio.webp",
           "preview_sha256": "19ce316634f30c52b78d5c92a906a8975166926c9e0048246a32782d5768475f"
         },
@@ -3847,6 +4356,8 @@
           "sha256": "32d2d3603a5e6055715c159313f7da6f09599a97c34bb73fa59a7dbbd92be8f0",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/how-it-works.webp",
           "preview_sha256": "2acfd18fc9616272910af056d628ede78023a0bf5ede6ae072efbaa87ed891c2"
         },
@@ -3860,6 +4371,8 @@
           "sha256": "92365c680d6c605674e90636232f3ff88e7e815c6fb7da41674662852631fede",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/milestones-timeline.webp",
           "preview_sha256": "9f54fc13539d6e4427dadee5301e903dd35edbe1f92937bca3f6e26c11f92831"
         },
@@ -3873,6 +4386,8 @@
           "sha256": "ae5e438ed50742afa9b1c3c9c6206248d0a935d95e4d0c1bc005ae1ae77cb513",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/tips-list.webp",
           "preview_sha256": "14cdf6c8944cd9e25d7b5c22be604dab29f75ff1155ad9f10e309c4b2c9254ee"
         },
@@ -3886,6 +4401,8 @@
           "sha256": "519b2aa867e19ce8be5ef30d4f699a612f87c7b3ee23b2fa811841c5531df03c",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/tutorial-opener.webp",
           "preview_sha256": "ffa4cdd5cdcd34ceb234df6fd8283a16ad3100c42c12f97cd3b9f43e3ff22897"
         },
@@ -3899,6 +4416,8 @@
           "sha256": "65489376880061f3e460f2071cd398078e05594782bc4625e28d33afefc728b9",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/type-poster.webp",
           "preview_sha256": "6eeb45e5d0a7132b1b5fb43d9f6c23dcd71338a0bb1a15a5ed0b704070a40079"
         },
@@ -3912,6 +4431,8 @@
           "sha256": "dfbce224366b77a7903deaf51dea753815e7b18f8f35efde611896b8303cb0c5",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/webinar-promo.webp",
           "preview_sha256": "52d1c1308b87b9405424df0f34a8b90897f54311e435921e47f958335df203a1"
         },
@@ -3925,6 +4446,8 @@
           "sha256": "b5a7341ff5e2d88c2fbeb3e43c71b8deb3532b45480fa555e8e1bab4bbb725cb",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/testimonial-quotes.webp",
           "preview_sha256": "3c437a38a47b41d0cf1bb73f63dd0ea805e588996b5ef8d46e4f1953385fca26"
         },
@@ -3938,6 +4461,8 @@
           "sha256": "baff0e368483b2d1277211f7417ad793e136c7e4a0aa66988df840ccfe5eb7f2",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/whats-new.webp",
           "preview_sha256": "9cd5b30d3d922587d1979fb6a31e855dab7318c438903132ccc752a90b0c2317"
         },
@@ -3951,6 +4476,8 @@
           "sha256": "eb674137ab3fd69eff8065a272c455ada71d2a26e6b2bc23f1b74e529eaf1fe0",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/integrations-grid.webp",
           "preview_sha256": "b32b5c46c246b6a4c3a6d785bcc949943f30e36b88c73ec1688ba990b58bf387"
         },
@@ -3964,6 +4491,8 @@
           "sha256": "ed07eee775d5982408ffe5a2766bbb57677a253bf0334ca933e0a7b55e005c16",
           "licence": "GPL-3.0-only",
           "credit": "",
+          "android": true,
+          "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
           "preview": "apps/formpromo/previews/youtube-pair.webp",
           "preview_sha256": "abf6d4f6f061085a21bd235e3d7328b332d80f5183698ab73890383b0ff15989"
         }
@@ -3973,7 +4502,16 @@
       "id": "formref",
       "name": "FormRef",
       "licence": "Apache-2.0",
-      "version": "0.50.2",
+      "version": "0.51.0",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formref/demos/colour",
@@ -3985,6 +4523,7 @@
           "sha256": "2857dd2ddeca1dcb4be518c989b114f66e4efc6619d499971d097a317bb581c4",
           "licence": "Apache-2.0",
           "credit": "Pictures from public-domain and openly licensed sources, listed in CREDITS.md",
+          "android": true,
           "preview": "apps/formref/previews/colour.webp",
           "preview_sha256": "fde102acb7e70b75710cf2549964c499097a782c68fe6a7d24492acbe94a6d76"
         },
@@ -3998,6 +4537,7 @@
           "sha256": "2e1b6b7822c609c87c8b236d1c18c9617321b5862cd6bf0e27a3dcb97771a726",
           "licence": "Apache-2.0",
           "credit": "Pictures from public-domain and openly licensed sources, listed in CREDITS.md",
+          "android": true,
           "preview": "apps/formref/previews/poster.webp",
           "preview_sha256": "3425fd92e0c61270cdef63533fdedbdb0c1db5855f158a04998252aaf95e2801"
         },
@@ -4011,6 +4551,7 @@
           "sha256": "885d0fac587bad4a974c8c1d18b4aff8ce361fd2af6df7d183c0f55eb61f00e0",
           "licence": "Apache-2.0",
           "credit": "Pictures from public-domain and openly licensed sources, listed in CREDITS.md",
+          "android": true,
           "preview": "apps/formref/previews/value.webp",
           "preview_sha256": "f8414ced3bf6ef50809b6442cdafcff6dd41ff95b0e6e46d1503a2bbb9399b0a"
         }
@@ -4021,6 +4562,15 @@
       "name": "FormShot",
       "licence": "Apache-2.0",
       "version": "0.34.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formshot/templates/cad-materials",
@@ -4031,7 +4581,8 @@
           "bytes": 18310,
           "sha256": "1cd43166013fe554dae577eea5ca91f661e31dd4b4921f5042d1fd311fb54b3e",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formshot/templates/colour-plastics",
@@ -4042,37 +4593,8 @@
           "bytes": 5512,
           "sha256": "51cfbdc61c64b888f732d7e8cded65bdcf92d80992aad501e22337152ff3ea27",
           "licence": "Apache-2.0",
-          "credit": ""
-        }
-      ]
-    },
-    {
-      "id": "formslide",
-      "name": "FormDeck",
-      "licence": "Apache-2.0",
-      "version": "0.52.1",
-      "items": [
-        {
-          "id": "formslide/demos/build",
-          "kind": "demo",
-          "name": "Build",
-          "description": "The pictures of a FormDeck demo, without the deck.",
-          "path": "apps/formslide/demos/build.zip",
-          "bytes": 1523914,
-          "sha256": "3016041e60c87894a00493462857b9e9e7515992fced213ea980770e495c2bf0",
-          "licence": "Pexels License; public domain (NASA); CC BY 4.0 (ESA/Hubble)",
-          "credit": "Photographs by Pexels photographers and NASA pictures, listed in CREDITS.md"
-        },
-        {
-          "id": "formslide/demos/nasa",
-          "kind": "demo",
-          "name": "Nasa",
-          "description": "The pictures of a FormDeck demo, without the deck.",
-          "path": "apps/formslide/demos/nasa.zip",
-          "bytes": 1106498,
-          "sha256": "bf76049d2ddf443fe42a2e6a5af78bdaa3b122498f35ca1d737ac5ca0e01482e",
-          "licence": "Pexels License; public domain (NASA); CC BY 4.0 (ESA/Hubble)",
-          "credit": "Photographs by Pexels photographers and NASA pictures, listed in CREDITS.md"
+          "credit": "",
+          "android": true
         }
       ]
     },
@@ -4080,7 +4602,16 @@
       "id": "formsubstrate",
       "name": "FormSubstrate",
       "licence": "GPL-3.0-only",
-      "version": "0.30.1",
+      "version": "0.31.0",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formsubstrate/templates/bench-review",
@@ -4091,7 +4622,9 @@
           "bytes": 2052,
           "sha256": "7562e5feb8ddfe40b500c3b9aafaecc5a9da01d3a0e82d87a4fe8cd942f2bd95",
           "licence": "GPL-3.0-only",
-          "credit": ""
+          "credit": "",
+          "android": true,
+          "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
         },
         {
           "id": "formsubstrate/templates/foreach-review",
@@ -4102,7 +4635,9 @@
           "bytes": 1452,
           "sha256": "14b73651dcf0a5083c1124075b93c39d2c40717e8b668d4a1055aa1c8c01d6b1",
           "licence": "GPL-3.0-only",
-          "credit": ""
+          "credit": "",
+          "android": true,
+          "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
         },
         {
           "id": "formsubstrate/templates/gated-deploy",
@@ -4113,7 +4648,9 @@
           "bytes": 793,
           "sha256": "25f4e677b7d907b3891932a59240f0f9e42b43153b69a0544ebbef0ccdd6d0b3",
           "licence": "GPL-3.0-only",
-          "credit": ""
+          "credit": "",
+          "android": true,
+          "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
         },
         {
           "id": "formsubstrate/templates/producer-critic-revise",
@@ -4124,7 +4661,9 @@
           "bytes": 953,
           "sha256": "0ef0cd09703aa6eabe2e8d9bead81797b32948a052dff7ff72c0d9f784966af2",
           "licence": "GPL-3.0-only",
-          "credit": ""
+          "credit": "",
+          "android": true,
+          "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
         },
         {
           "id": "formsubstrate/templates/watch-pipeline",
@@ -4135,7 +4674,9 @@
           "bytes": 773,
           "sha256": "62dcf43b3b8f3311863af138d71af373a880d10833e1bcccb467c95387b36920",
           "licence": "GPL-3.0-only",
-          "credit": ""
+          "credit": "",
+          "android": true,
+          "android_note": "Its agent steps start Claude Code, which Android reaches only through Termux."
         }
       ]
     },
@@ -4144,6 +4685,15 @@
       "name": "FormTxt",
       "licence": "Apache-2.0",
       "version": "0.42.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formtxt/demos/harbour-trust-annual-report",
@@ -4154,7 +4704,8 @@
           "bytes": 3963,
           "sha256": "36138d7c1e9b8fad1eb1b20d651c43c34b748f92b1ee513a483d1f53470c7ff4",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formtxt/demos/riverside-newsletter",
@@ -4165,7 +4716,8 @@
           "bytes": 53710,
           "sha256": "ff687873f925582fffee2bb9268c0255a0ecc87df955eb075de6b6a2cb4663e0",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formtxt/demos/tidal-flats-paper",
@@ -4176,7 +4728,8 @@
           "bytes": 4568,
           "sha256": "82227a61dbc42a005fb666611a9ac326bc4348945bdbefed0dc2533fb3067e2a",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         }
       ]
     },
@@ -4185,6 +4738,15 @@
       "name": "FormVFX",
       "licence": "Apache-2.0",
       "version": "0.83.2",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formvfx/templates/text-animators",
@@ -4195,7 +4757,8 @@
           "bytes": 114003,
           "sha256": "352a7f5063f9943d3c9ac30a08b29ea1f88108e50b110a9432e453458476f033",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formvfx/demos/coastline",
@@ -4206,7 +4769,8 @@
           "bytes": 9204489,
           "sha256": "eeb69a68de22df8928832cdb455a9f5dc24b9466f86c4cd0169877b6a122addb",
           "licence": "Pexels License",
-          "credit": "Footage and photographs by Pexels creators, listed in CREDITS.md"
+          "credit": "Footage and photographs by Pexels creators, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formvfx/demos/keying",
@@ -4217,7 +4781,8 @@
           "bytes": 1040684,
           "sha256": "4cb1221977efccb853847e98f25c96f7e0c69072e8550a262c9b7ef33d2a7ff2",
           "licence": "Pexels License",
-          "credit": "Footage and photographs by Pexels creators, listed in CREDITS.md"
+          "credit": "Footage and photographs by Pexels creators, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formvfx/demos/motion",
@@ -4228,7 +4793,8 @@
           "bytes": 1924890,
           "sha256": "e2733d3aa6cb2b3e2ad50e3b80e696c353731427c1b99d3432d27434c07a88a3",
           "licence": "Pexels License",
-          "credit": "Footage and photographs by Pexels creators, listed in CREDITS.md"
+          "credit": "Footage and photographs by Pexels creators, listed in CREDITS.md",
+          "android": true
         }
       ]
     },
@@ -4236,7 +4802,16 @@
       "id": "formvis",
       "name": "FormVis",
       "licence": "Apache-2.0",
-      "version": "2.17.1",
+      "version": "2.17.2",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formvis/demos/design",
@@ -4247,7 +4822,8 @@
           "bytes": 856675,
           "sha256": "3b4dd718edea712718f8c38d9b6ade19c9d367996221ea2d50de21bfbc8b321e",
           "licence": "Pexels License",
-          "credit": "Photographs by Pexels photographers, listed in CREDITS.md"
+          "credit": "Photographs by Pexels photographers, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formvis/demos/paint",
@@ -4258,7 +4834,8 @@
           "bytes": 1945156,
           "sha256": "515e84dd43b18aae0e70b1942f6331f30bfa6b3183cfabdd90d5f71a5b87f848",
           "licence": "Pexels License",
-          "credit": "Photographs by Pexels photographers, listed in CREDITS.md"
+          "credit": "Photographs by Pexels photographers, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formvis/demos/retouch",
@@ -4269,7 +4846,8 @@
           "bytes": 651269,
           "sha256": "69d293a977c72580a96c48b174a66a04840dbf67004cca92298c4d523a657305",
           "licence": "Pexels License",
-          "credit": "Photographs by Pexels photographers, listed in CREDITS.md"
+          "credit": "Photographs by Pexels photographers, listed in CREDITS.md",
+          "android": true
         }
       ]
     },
@@ -4278,6 +4856,15 @@
       "name": "FormWav",
       "licence": "Apache-2.0",
       "version": "2.49.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formwav/demos/mix",
@@ -4288,7 +4875,8 @@
           "bytes": 2435806,
           "sha256": "11e5aaa064d967e7beb9111fb92b4b285bfcd4c159324aa596e604067f0cc279",
           "licence": "CC0-1.0; public domain",
-          "credit": "Recordings, stems and loops in the public domain or under CC0, listed in CREDITS.md"
+          "credit": "Recordings, stems and loops in the public domain or under CC0, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formwav/demos/produce",
@@ -4299,7 +4887,8 @@
           "bytes": 4120178,
           "sha256": "b1a3cac8be08b38b7e55871d75d68c9607f3630ea86f224daafafc00314d1b61",
           "licence": "CC0-1.0; public domain",
-          "credit": "Recordings, stems and loops in the public domain or under CC0, listed in CREDITS.md"
+          "credit": "Recordings, stems and loops in the public domain or under CC0, listed in CREDITS.md",
+          "android": true
         },
         {
           "id": "formwav/demos/repair",
@@ -4310,7 +4899,8 @@
           "bytes": 1268887,
           "sha256": "0afa1fb942670fe74d3063db629b41e295b2cb769c29a878ae9010027d634f30",
           "licence": "CC0-1.0; public domain",
-          "credit": "Recordings, stems and loops in the public domain or under CC0, listed in CREDITS.md"
+          "credit": "Recordings, stems and loops in the public domain or under CC0, listed in CREDITS.md",
+          "android": true
         }
       ]
     },
@@ -4319,6 +4909,15 @@
       "name": "FormWeb",
       "licence": "Apache-2.0",
       "version": "0.49.1",
+      "android": {
+        "available": true,
+        "min_sdk": 34,
+        "form_factors": [
+          "desktop",
+          "tablet",
+          "phone"
+        ]
+      },
       "items": [
         {
           "id": "formweb/templates/develop-frame",
@@ -4330,6 +4929,7 @@
           "sha256": "e25e03a8c1d41ccde7f5dedb7ff0f044f14b3995d7ae3084eebe819ef8f9bc6c",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/develop-frame.webp",
           "preview_sha256": "67e929136fd9d83ee3c04a234f2bb02a5f0733fbb25f1ada72a4c0605c99d534"
         },
@@ -4343,6 +4943,7 @@
           "sha256": "5c3c56ad428de7adfc9f8115292dae6474567e66e91691a0257f07578126c10f",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/filmstrip.webp",
           "preview_sha256": "6d6cdb9782a06e812439ca7ee48da1c6de8a07c5d665549fcc31ddde446cd4b4"
         },
@@ -4356,6 +4957,7 @@
           "sha256": "42d1fcb512e55bbfc496793c7a47e943c2757988105ebf3c492aa9f9757fee5e",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/fog-wipe-monitor.webp",
           "preview_sha256": "f1103cd512f63bbf2ff1f2e5de54364a1725698c7e0298a64d0f54776c84060b"
         },
@@ -4369,6 +4971,7 @@
           "sha256": "4aab51b5257e8639e11bff25f3b6bd7ee2ece28b7d717c48c57a2ba2231f411e",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/fold-plan.webp",
           "preview_sha256": "9bb47824907eeda55a03337cf45ba2297b25c061a9f33c794035fa853f898c8e"
         },
@@ -4382,6 +4985,7 @@
           "sha256": "e85db61946961013d63f91c5f29cbc8c1c4fe6f12d32ddce3e0e1ea70f99a75d",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/forecast-chart.webp",
           "preview_sha256": "e0c0f967a647f38c88e3e3bf69fd8cd5a1d154a147246c6dfaa8d3a6fc8aef01"
         },
@@ -4395,6 +4999,7 @@
           "sha256": "0ba2a5a2ff975ffdc6b15128b1ded0f1049e7ae4b099971431b36c5f65a7e9aa",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formmd-prompt.webp",
           "preview_sha256": "d1e11140eea0fc561732353b84a9b5bb36027af81de8af68a613f78f77eca15a"
         },
@@ -4407,7 +5012,8 @@
           "bytes": 12064,
           "sha256": "c54f9285aa8e456863a55d3341c694f0f80315e6b79dc2840af9fa716e2c3ea6",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formweb/templates/formai-footer",
@@ -4419,6 +5025,7 @@
           "sha256": "bf7afd0bb3edbec816ad3afd57253982ff4fdccb76bfa197bd1f150118cb8e16",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formai-footer.webp",
           "preview_sha256": "fc2e67f13cb2b296ebfae6788f038de1793ab6dc82871b06803eaa6a4a635283"
         },
@@ -4432,6 +5039,7 @@
           "sha256": "db11642d1ef189b4df925ac0371bbd846fbae80b9ef0fa178f933cdb80803e94",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formai-header.webp",
           "preview_sha256": "b38e8ec00f60e4fc9af4d6c82a96588c0cf343cf1268be366a332aac75bf9cd4"
         },
@@ -4445,6 +5053,7 @@
           "sha256": "a3986fd5b9b71c36046fd1d8bb8ebd7df820750fbf45bf4f42246c6bbf2b21b5",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/format-casting.webp",
           "preview_sha256": "3ef60ed904136f0fd2b0a584f298effa99b5de681de1c1b202f63211c1fa4d4b"
         },
@@ -4458,6 +5067,7 @@
           "sha256": "4895a58fec5d6bff37f328340020ad1efff2060cb81c45c6dc9098a88f2a14d3",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/format-prompt.webp",
           "preview_sha256": "b2f56e8a1e7c11afc97dad3522c3a5ff17dc265ea7174928b624baec9b3da68c"
         },
@@ -4471,6 +5081,7 @@
           "sha256": "7ce938784e21da701cf5d99a82c0490c639b4febe06d6b4985e0e57d959fe165",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formcel-feature-rows.webp",
           "preview_sha256": "a8c339ec22f18e8910b49c317839b8fe9df4883093256a44bf9f9c124d1818ce"
         },
@@ -4484,6 +5095,7 @@
           "sha256": "2fbe60d573ef6e71339101e91cf44c1e879dbb78846bd32262468a8580ab9c1f",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formcel-foresheet.webp",
           "preview_sha256": "e34234e8a1bb5da6324d9d644d459769e068bfb46f2c7652d9def9c10769d606"
         },
@@ -4497,6 +5109,7 @@
           "sha256": "bcb05e562dafc549a8b196472dc9d40eb182045a77deea0f65d7752fdd279c2a",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formcut-feature-rows.webp",
           "preview_sha256": "631707e9c59b77522cf1a05701c3b4c66e5acc1b96213d602274fb8c5f287b54"
         },
@@ -4510,6 +5123,7 @@
           "sha256": "d12fa586121c0ffbfcd968221f86648f95f43bc297dd03aa47f51a8e62435b00",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formcut-proxy-monitor.webp",
           "preview_sha256": "751c928a9be89d7d09c5bb212f3293518cfd24f4adcfc3a2caab6e0a6dbc8e9b"
         },
@@ -4523,6 +5137,7 @@
           "sha256": "c6f20f78f271666c90d933292496db432ef2022db686598973526e074bdcab22",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formdam-capture-wall.webp",
           "preview_sha256": "67e006e5fcf9ef9728807537b7a3bc0534ad7ad3284f68dddb5d981327c01c14"
         },
@@ -4536,6 +5151,7 @@
           "sha256": "d9ee108f037467e319a90b4a67ff233f8993b2e75c13c5298a14675d41119b86",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formdeck-deckhand.webp",
           "preview_sha256": "c87a4bb87b22b043786a63d59b9d50ef2b89b3104185da7a9a7afa5113a6e646"
         },
@@ -4549,6 +5165,7 @@
           "sha256": "22b22ef2a71427fbe98395540e0adb49f4643f0ecf7c4d39026f41f231d02f57",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formdesign-spreads.webp",
           "preview_sha256": "fc22245307ab8421a098ff9c52bc4616160ba9e67d72d5373497b6aa4db85448"
         },
@@ -4562,6 +5179,7 @@
           "sha256": "7e0f88aaad10db3fddfa89f0e4524d36dc3867acf9264d17afa5d51465febe65",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formencoder-how-it-works.webp",
           "preview_sha256": "bf60d351b182180993147d9d3d742f5de1e9d58d5df3ea62828a58970a6e053a"
         },
@@ -4575,6 +5193,7 @@
           "sha256": "4e0dae088887e0e2da474ea95c4fa638fd52c597b9cf94e9f0c685e6272379db",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formfabric-stories.webp",
           "preview_sha256": "e5cb0227302390a92fa78a141a025730ca317e1b0a18b1571e2f10da75cb399f"
         },
@@ -4588,6 +5207,7 @@
           "sha256": "06b6ec951f25a913687a29dd0a78eef542c2cdc0b274f859cd65c97f27732862",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formmcp-prompt.webp",
           "preview_sha256": "fc6949313d75450c4bb86a05f2961a7cc10203300ddd7cf364e3bc2e14c30e92"
         },
@@ -4601,6 +5221,7 @@
           "sha256": "b871c0a7932bf12478b326ee061789ba8cc5a7bd32503f3593260b90d6ed91d9",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formmcp-faq.webp",
           "preview_sha256": "cc8487d7ad63ad53d3435a282e821ca593cb5557be37ae0860be3777d6c6d996"
         },
@@ -4614,6 +5235,7 @@
           "sha256": "6035f1a125e9e9e59690371479a3f2bf52e58d93846465c718e74c9427ec9fdd",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formpath-knockout.webp",
           "preview_sha256": "dc84089e54f32d646dbfcc63c4055fada34cebf4b8f06587dd64bb6b68afc70b"
         },
@@ -4627,6 +5249,7 @@
           "sha256": "64e81e83a118e697fd802039ad85b0e42f1e4a4fddcb9e41779472bd9794a408",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formref-pinboard.webp",
           "preview_sha256": "0ae798df086586f7842eb61d6594c7820021863d4f1f651b959300ff5fd6ed55"
         },
@@ -4640,6 +5263,7 @@
           "sha256": "974933eb3959803f45eb7eaa9c141f8d7c94a29f1a82e5b06206106b1775162e",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formskills-integrations.webp",
           "preview_sha256": "2587cc69628f8a93c8f57ab4d563d8db454ef47316ca6353f75cb3aaa51edfaf"
         },
@@ -4653,6 +5277,7 @@
           "sha256": "6729d6a65809f5c3776be8b8449870014e632647b18b026cf05e1096a55f67c8",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formsurface-prompt.webp",
           "preview_sha256": "a76d9bcf75728348afb5fb8b815f33e4e95d6c0e294a23e1870da7dcfea81395"
         },
@@ -4666,6 +5291,7 @@
           "sha256": "7fe94324d7e25a63fd6039359a41c12598e76677e3f2af83d17f44c94eae4b03",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formsurface-swatch.webp",
           "preview_sha256": "6a28e8579f044ff3c34e2f37b63788a3166e727cfdcbaa0a53a33dc1a2710e0f"
         },
@@ -4679,6 +5305,7 @@
           "sha256": "ba5c333cb1bc7323a7b23e8b98cc250bb36fa3176226e9153c2cf0284b84bb8c",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formtray-footer.webp",
           "preview_sha256": "6949413a58a05b4544c37fd3533c7e6eac26765a173a5c38543c7f041f83cc7e"
         },
@@ -4692,6 +5319,7 @@
           "sha256": "bbf8c73223bcdd048a40177ed05296769a3be9afec90cd61ca81b6677051aa64",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formtray-panes.webp",
           "preview_sha256": "6f278ff6fe6409f56b7e9b54253a38df5d3e6f0a5f921dd4ccfcba85860bddfc"
         },
@@ -4705,6 +5333,7 @@
           "sha256": "1edf29e1e3acdd1ac29dcd7a55b7d3c13748cc82dca75d03d8dd22e95ec926f2",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formtxt-404.webp",
           "preview_sha256": "d8cecb877e744fab6c3a15484ececd54faeea314733bad6ec2aada64bfe44b6f"
         },
@@ -4718,6 +5347,7 @@
           "sha256": "075325fe684aa74d2873ae5026bb1c9aaa158c50ca3e56da50675ac23b60c5c8",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formvfx-orbit.webp",
           "preview_sha256": "09bd9ad35ea5dae849404046d4a5c2874a903a53883082cd3ea59557b1e074ac"
         },
@@ -4731,6 +5361,7 @@
           "sha256": "4e028fd24943e8a2fbaf3aa687d7c509407db5dfdc52391550e9fe6a92d4dee7",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formvfx-vortex.webp",
           "preview_sha256": "f947221e55a95615f4939f1dea8aa058825ce7dc5b5691fc398332babe830cc8"
         },
@@ -4744,6 +5375,7 @@
           "sha256": "44df7840ec0bf6781ca706ff8e8b4e7e8760a541daae6ed0d9b47089be4f7470",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/formvis-tiles.webp",
           "preview_sha256": "62dea4d8700e342729c4fa1294d2bf0a6141598493f1acf22cb7118b77db521e"
         },
@@ -4757,6 +5389,7 @@
           "sha256": "57846f3aaf1ff4608c7536bfee2bcb0cbfa1fb3b2c7e620c1d0d2acd31ec3e7d",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/glyph-lens.webp",
           "preview_sha256": "a027739554afd4532f608fd2abaa66885104e97a35842e5c194077aae6859fcf"
         },
@@ -4770,6 +5403,7 @@
           "sha256": "92ca555bdb4ecdb1e2088a99d25ef0119029b1594b5b293ddd4f83782648d50a",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/infinite-board.webp",
           "preview_sha256": "476ab04c9d19b0a105844a38542f1c6fa56e531a550c7cdb4825c4acc7ef4f80"
         },
@@ -4783,6 +5417,7 @@
           "sha256": "aef57681ff9b630b7260e446fe15f052578107c6719e0fa5d6aa74b741c3c88c",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/knockout-artboard.webp",
           "preview_sha256": "09ed8b9f8a78d24035e18b8a3aa0606145ec90f4b7c9b1d7d51aaf31bef1d939"
         },
@@ -4796,6 +5431,7 @@
           "sha256": "4121a5e048231034e7c246a9954ddee9029036d44ea93318a6ae9bf6b9433840",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/noise-band.webp",
           "preview_sha256": "7050e831784414dd45392dd05d1dba7479c8d21b19d387fc6af0e84be73a39d3"
         },
@@ -4809,6 +5445,7 @@
           "sha256": "a09c3d37e43f49bcfb913ea2ad44828bedff50a9a276a9f431519491dd831364",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/orbit-constellation.webp",
           "preview_sha256": "f174fd56d38e798aa32372460123cd91f09c5d9079d2bd6846032d558277aff7"
         },
@@ -4822,6 +5459,7 @@
           "sha256": "89e10eb94c39277618e1df12299d3d3d4219c256f0757d3bce9d2902c5bc26c9",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/page-turn.webp",
           "preview_sha256": "abbe4342f210d517808296d14e38e28ce1c2bcd1e80d9eb250a9dd35be284de2"
         },
@@ -4835,6 +5473,7 @@
           "sha256": "d2874f3f42255f743b5a47ac0adee4e4448cf9236267f4fe28dc2c07b0f237d8",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/physics-deck.webp",
           "preview_sha256": "499718cf627691bc4b8dfefe6c8ff766847c272bea84b0a58b70f193873cad5a"
         },
@@ -4848,6 +5487,7 @@
           "sha256": "b2e5ed274103f46a3a58ba8413516f275bbd935a087df32d6c33d186a508564f",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/paint-sim.webp",
           "preview_sha256": "00524006476adad5465ae192acea3c8fc4f043cdcf891b6f2548859f228eb3c1"
         },
@@ -4860,7 +5500,8 @@
           "bytes": 2106,
           "sha256": "a0986ef2d239f96f1bd88d1ade4a2166e0d13afb03b88b2f0a687b3b5df4a9ab",
           "licence": "Apache-2.0",
-          "credit": ""
+          "credit": "",
+          "android": true
         },
         {
           "id": "formweb/templates/receipt-printer",
@@ -4872,6 +5513,7 @@
           "sha256": "e526da8073333d90aba16334617948df53776ef6533d06aed74b42adf6acb018",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/receipt-printer.webp",
           "preview_sha256": "195f693a3680d0913a2963a3515f9e9c2c7b3b7d92f30d706a283ccf92feaea0"
         },
@@ -4885,6 +5527,7 @@
           "sha256": "0007b0ff372be8fa21fd5fddb5f7fe832cd1b4e7fa91b2b26467cfbf740dc82e",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/ruler-slider.webp",
           "preview_sha256": "0f974db9a22f9600a2bcc646627d79d953fdd679aebaf91e6507dc247e35f623"
         },
@@ -4898,6 +5541,7 @@
           "sha256": "082e33ea790ea37a19af46c37ea59e4c88af76e4a369ef8576897f6bed6b162e",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/scripted-desktop.webp",
           "preview_sha256": "d0874d46c11a07df4bd396f0f62d520e7be8d5052dc2144d3d477fef49cabbd2"
         },
@@ -4911,6 +5555,7 @@
           "sha256": "7b0a68d1ff94301328195662e79afa1d5c6f13b9c1bf8bd94b2e500c19f3a4cd",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/specks.webp",
           "preview_sha256": "c7f37211b06da2fa60af34b5026fabaf0e4afc1ceffa6b719e6ad33e0a0adff6"
         },
@@ -4924,6 +5569,7 @@
           "sha256": "75cddf757a591ec79f240112e172ba17f294f57b96029b55960e3a2e7126c7e8",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/starfield.webp",
           "preview_sha256": "3bc88a1db2dc711a64154250adfa9b71001caec2cefbe1c89b52df523e47420e"
         },
@@ -4937,6 +5583,7 @@
           "sha256": "52850cfcdec9839be1fab5ff5a202486502ad361f80fa59e5890d8e167acfbd7",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/tile-cut.webp",
           "preview_sha256": "41ccb853be987fd7d3965b7ecd728f976a8de3357e6a666d599cc411189baa83"
         },
@@ -4950,6 +5597,7 @@
           "sha256": "566d309f3aea5374cc9876def3f1f7f6184ee72655526c3d6fdd6f52dffeb609",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/token-prompt.webp",
           "preview_sha256": "6ab4b40d79c606d65de89ed8a9d0a29c683b56fcd9912aa14459dfc991cabc66"
         },
@@ -4963,6 +5611,7 @@
           "sha256": "73cc2fa265faa1e9ae52940ced189fd81465d30cdf4958f3e063650e7e29ee8f",
           "licence": "Apache-2.0",
           "credit": "",
+          "android": true,
           "preview": "apps/formweb/previews/tube-travel.webp",
           "preview_sha256": "ca2a4c1862e6fe28126e9cae598236fe740487c7019a2dfa527e14df00665593"
         },
@@ -4977,6 +5626,7 @@
           "licence": "Apache-2.0; OFL-1.1 (fonts)",
           "credit": "Pictures drawn for the site, no photographs, listed in CREDITS.md",
           "type": "business",
+          "android": true,
           "preview": "apps/formweb/previews/coldmere-plumbing.webp",
           "preview_sha256": "3ab410efacada747e76b2bd93ec0254fadfabb6972728c9134460a0c975c3b72"
         },
@@ -4991,6 +5641,7 @@
           "licence": "Apache-2.0; OFL-1.1 (fonts)",
           "credit": "Pictures drawn for the site, no photographs, listed in CREDITS.md",
           "type": "shop",
+          "android": true,
           "preview": "apps/formweb/previews/fernhollow-pottery.webp",
           "preview_sha256": "4d047c32b2e7763cc13d2251f58475582e9736a12a3ed35db991067fba6118ea"
         },
@@ -5005,6 +5656,7 @@
           "licence": "Apache-2.0; OFL-1.1 (fonts)",
           "credit": "Pictures drawn for the site, no photographs, listed in CREDITS.md",
           "type": "business",
+          "android": true,
           "preview": "apps/formweb/previews/harbour-ferries.webp",
           "preview_sha256": "617253170dca406f9163413a9b18529b4268635c9cbff8bebea2f35ac9c6a9c3"
         },
@@ -5019,6 +5671,7 @@
           "licence": "Apache-2.0; OFL-1.1 (fonts); NASA media guidelines",
           "credit": "NASA pictures, listed in CREDITS.md",
           "type": "portfolio",
+          "android": true,
           "preview": "apps/formweb/previews/looking-back.webp",
           "preview_sha256": "f288977729c5a5f7196792eabacbda5f80162bd19ed6efb1ee8b3e5eee9313e3"
         },
@@ -5033,6 +5686,7 @@
           "licence": "Apache-2.0; OFL-1.1 (fonts); NASA media guidelines; CC BY 4.0 (ESA/Hubble)",
           "credit": "NASA pictures and the Hubble Ultra Deep Field (NASA, ESA, S. Beckwith (STScI) and the HUDF Team), listed in CREDITS.md",
           "type": "business",
+          "android": true,
           "preview": "apps/formweb/previews/lowlight.webp",
           "preview_sha256": "1566cd947096aaec30c819246431e45766a6201dfae8e42f158d61b0866d1039"
         },
@@ -5047,6 +5701,7 @@
           "licence": "Apache-2.0; OFL-1.1 (fonts)",
           "credit": "Pictures drawn for the site, no photographs, listed in CREDITS.md",
           "type": "portfolio",
+          "android": true,
           "preview": "apps/formweb/previews/northfold-studio.webp",
           "preview_sha256": "43729653b273ad7a8fa959cbad8cdde30e1f863b663156af1027e10589f3c6f9"
         },
@@ -5061,6 +5716,7 @@
           "licence": "Apache-2.0; OFL-1.1 (fonts)",
           "credit": "Pictures drawn for the site, no photographs, listed in CREDITS.md",
           "type": "blog",
+          "android": true,
           "preview": "apps/formweb/previews/slow-allotment.webp",
           "preview_sha256": "774bb486879f463052a6ea5843d31efe175f90439ac258a5fa4a7cb87c99645c"
         },
@@ -5075,6 +5731,7 @@
           "licence": "Apache-2.0; OFL-1.1 (fonts)",
           "credit": "Pictures drawn for the site, no photographs, listed in CREDITS.md",
           "type": "event",
+          "android": true,
           "preview": "apps/formweb/previews/wenlow-type-day.webp",
           "preview_sha256": "9e488ba39e13ce6bfafa89ba98d0330a01c0344479ef799bfcabc1858817fd04"
         }

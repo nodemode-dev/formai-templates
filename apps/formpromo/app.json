@@ -3,7 +3,7 @@
   "name": "FormPromo",
   "repo": "formpromo",
   "licence": "GPL-3.0-only",
-  "version": "2.15.1",
+  "version": "2.17.0",
   "items": [
     {
       "file": "templates/agent-act.zip",
@@ -841,5 +841,14 @@
       "android_note": "Film export renders in headless Chromium, which FormPromo runs on the desktop only.",
       "preview": "previews/zoom-tour.webp"
     }
-  ]
+  ],
+  "android": {
+    "available": true,
+    "min_sdk": 34,
+    "form_factors": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  }
 }
